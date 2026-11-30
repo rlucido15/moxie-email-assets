@@ -101,3 +101,11 @@ T = {
     "Hawaii family reviewing paperwork with their agent outside their new home": "Familia de Hawái revisando documentos con su agente afuera de su nueva casa",
 }
 R = []
+
+# Nov 30 2026: below-hero strip / FAQ answer + band CTAs
+T.update({
+    "See what you qualify for in minutes.": "Descubre para cuánto calificas en minutos.",
+    "Answer a few questions online, with no office visit required.": "Responde unas cuantas preguntas en línea, sin tener que ir a una oficina.",
+    "Start my pre-approval": "Iniciar mi preaprobación",
+    "Get started": "Comienza"
+})

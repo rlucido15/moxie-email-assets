@@ -356,3 +356,13 @@ R += [
     [r"^1 answer for “(.*)”$", r"1 respuesta para “$1”"],
     [r"^(\d+) questions in (.+)$", r"$1 preguntas en $2"],
 ]
+
+# Nov 30 2026: below-hero strip / FAQ answer + band CTAs
+T.update({
+    "Want answers for your own situation?": "¿Quieres respuestas para tu propia situación?",
+    "Start my pre-approval": "Iniciar mi preaprobación",
+    "Ready when you are": "Cuando estés listo",
+    "Get answers for your own numbers.": "Obtén respuestas con tus propios números.",
+    "See what you qualify for in minutes, with no office visit required. A Moxie loan expert will walk you through every option.": "Descubre para cuánto calificas en minutos, sin tener que ir a una oficina. Un experto en préstamos de Moxie te explicará cada opción."
+})
+R = globals().get('R', []) + [["^or call (\\d{3}\\.\\d{3}\\.\\d{4})$", "o llama al $1"]]
