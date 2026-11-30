@@ -1,4 +1,4 @@
-"""Client success hub (/client-success), built from the approved Stories.dc.html design.
+"""Client success hub (/clientsuccess), built from the approved Stories.dc.html design.
 
 Stories live in work/stories.py. To add a story: append a tuple to STORIES (newest first is fine;
 the page orders by list position), rebuild with `python3 cs.py`, and paste the output into Lofty.
@@ -120,7 +120,7 @@ def build():
       <h2 id="mxs-you" class="mx-h2" style="font-size:clamp(30px,3.2vw,40px)">Don’t see your situation?</h2>
       <p>Self-employed, buying before you sell, rebuilding credit, or moving across the country: with 300+ investors, there’s a good chance we’ve solved it before.</p>
     </div>
-    <div class="mx-btns"><a class="mx-btn mx-btn-o" href="/products">Explore loan options</a><a class="mx-btn mx-btn-p" data-mx="call" href="/contact">Talk to a loan expert</a></div>
+    <div class="mx-btns"><a class="mx-btn mx-btn-o" href="/loanoptions">Explore loan options</a><a class="mx-btn mx-btn-p" data-mx="call" href="/contact">Talk to a loan expert</a></div>
   </div>
 </section>
 <section class="mxs-cta" aria-labelledby="mxs-cta">
@@ -183,11 +183,11 @@ MX.region(V.qs, V.override, function (hi) {{
         "@type": "Article", "headline": s[1], "url": SITE + "/blog/" + s[0], "description": s[4],
         "author": {"@type": "Organization", "@id": SITE + "/#org", "name": "Moxie Mortgage"},
         "publisher": {"@id": SITE + "/#org"}, "about": [dict(TAGS)[t] for t in s[5]]}} for i, s in enumerate(STORIES)]
-    page, crumbs = webpage('/client-success', 'Client Success Stories | Moxie Mortgage',
+    page, crumbs = webpage('/clientsuccess', 'Client Success Stories | Moxie Mortgage',
         'Real-world homeownership case studies from Moxie Mortgage clients: first-time buyers, VA loans, self-employed borrowers, refinances, investors, Hawaii buyers, and tough files.',
         'Client success stories', {"@type": "CollectionPage", "mainEntity": {"@type": "ItemList", "numberOfItems": len(STORIES), "itemListElement": items}})
     graph = [ORG, page, crumbs]
-    html = optimize(wrap('mx-stories', body, script, jsonld(graph), 'CLIENT SUCCESS (/client-success)'))
+    html = optimize(wrap('mx-stories', body, script, jsonld(graph), 'CLIENT SUCCESS (/clientsuccess)'))
     open(os.path.join(HERE, 'out', 'moxie-client-success-embed.html'), 'w', encoding='utf-8').write(html)
     print('client success ok:', len(STORIES), 'stories')
 

@@ -43,7 +43,18 @@ HOME_CSS = r"""
 @keyframes mxRiseT{from{transform:translateY(8px)}to{transform:none}}
 .mxh-cv{content-visibility:auto;contain-intrinsic-size:auto 900px}
 .mxh-hero .mx-h1{font-size:clamp(40px,5vw,62px);line-height:1.04}
-.mxh-paths{padding:24px 0 88px}
+.mxh-paths{padding:32px 0 88px}
+.mxh-strip{padding:0 0 8px}
+.mxp .mxh-strip-in{background:var(--navy);color:#fff;border-radius:20px;padding:22px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px}
+.mxh-strip-in p{color:#fff;font-size:17px;line-height:1.4;margin:0 !important;flex:1 1 380px;min-width:0}
+.mxh-strip-in p strong{display:block;font-size:21px;line-height:1.25;color:#fff}
+.mxh-strip-in p span{color:#D3E3EC}
+.mxh-strip-in .mx-dag{color:#7FDCEC;font-size:.7em}
+.mxh-strip-in .mx-btns{margin:0 !important;flex:0 1 auto}
+@media (max-width:640px){.mxp .mxh-strip-in{padding:20px}
+.mxh-strip-in .mx-btns{width:100%}
+.mxh-strip-in .mx-btn{flex:1 1 100%}
+}
 .mxp a.mxh-path{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:28px;color:var(--navy);display:flex;gap:18px;align-items:center;transition:transform .15s,border-color .15s}
 .mxp a.mxh-path:hover{border-color:var(--blue);transform:translateY(-2px);color:var(--navy)}
 .mxh-path .mx-ico{width:56px;height:56px;border-radius:16px;margin:0;flex:none}
@@ -110,6 +121,15 @@ body = f"""
     <div class="mx-hero-media">
       <div class="mx-photo"><img data-mx="img" src="{CDN}buy-hero-1400.webp" srcset="{CDN_M}buy-hero-480.webp 480w, {CDN_M}buy-hero-640.webp 640w, {CDN}buy-hero-800.webp 800w, {CDN}buy-hero-1400.webp 1400w" sizes="(max-width: 900px) calc(92vw - 28px), 532px" width="1400" height="900" alt="Homebuyers shaking hands with their Moxie loan officer after approval" fetchpriority="high" decoding="async"></div>
       <div class="mx-badge"><span class="mx-badge-i">{ICON['trend'].replace('<svg ', '<svg width="22" height="22" ')}</span><span><strong style="display:block;font-size:16px">Wholesale pricing</strong><span style="font-size:13px;color:var(--muted)">No retail markup</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="mxh-strip" aria-label="Get started">
+  <div class="mx-wrap">
+    <div class="mxh-strip-in">
+      <p><strong>See what you qualify for in minutes.<span class="mx-dag">§</span></strong><span>Answer a few questions online, with no office visit required.</span></p>
+      <div class="mx-btns"><a class="mx-btn mx-btn-p" data-mx="strip" href="{A}?src=home_below_hero">Start my pre-approval</a><a class="mx-btn mx-btn-w" data-mx="strip-call" href="tel:{PHONE_TEL}">Call {PHONE}</a></div>
     </div>
   </div>
 </section>
@@ -209,7 +229,7 @@ body = f"""
     <div class="mxh-tools">
       <a class="mx-card" href="/calculators"><h3>Calculators</h3><p>Discover what's possible based on your numbers.</p><span class="mx-more">Try our calculators →</span></a>
       <a class="mx-card" href="/faqs"><h3>Mortgage FAQs</h3><p>Instant answers to the 100 questions we hear most.</p><span class="mx-more">Browse FAQs →</span></a>
-      <a class="mx-card" href="/products"><h3>Loan options</h3><p>Whatever your scenario, we have a product for you.</p><span class="mx-more">Explore our products →</span></a>
+      <a class="mx-card" href="/loanoptions"><h3>Loan options</h3><p>Whatever your scenario, we have a product for you.</p><span class="mx-more">Explore our products →</span></a>
       <a class="mx-card mx-card-dark" href="{SCOTSMAN_URL}" target="_blank" rel="noopener">{badge(88)}<span class="mx-tag">Recognition</span><h3>Scotsman Guide names Moxie a Top Originator</h3><span class="mx-more">Read more →</span></a>
     </div>
   </div>
@@ -315,7 +335,20 @@ graph = [ORG,
     {"@type": "HowToStep", "position": 3, "image": STEPS + "3-800.webp", "name": "Close fast and move in sooner", "text": "Clear to close in 21 days or less from your executed purchase contract."}]},
   faq_schema([("What is a wholesale mortgage?", "A wholesale mortgage is like an insider price for your home loan. Big banks and retail lenders add markups to pay for offices, managers, and ads. A wholesale mortgage broker like Moxie Mortgage skips the retail markup, shops 300+ lenders for the best deal, and passes the savings to the borrower.")] + WS_FAQ)]
 
-html = wrap('mx-home', body, script, jsonld(graph), 'HOMEPAGE (/)')
+STRIP_JS = f"""
+(function () {{
+  var MX = window.MX, root = document.getElementById('mx-home'); if (!MX || !root) return;
+  var s = root.querySelector('[data-mx="strip"]'), c = root.querySelector('[data-mx="strip-call"]'), geo = '';
+  var V = MX.visitor();
+  MX.region(V.qs, V.override, function (hi) {{
+    if (!hi) return; geo = 'HI';
+    c.textContent = 'Call {HI_PHONE}'; c.href = 'tel:{HI_TEL}'; s.href = s.href.replace('src=home_below_hero', 'src=home_below_hero_hi');
+  }});
+  s.addEventListener('click', function () {{ MX.track('hero_cta_click', {{ hero_page: 'home', hero_label: 'below_hero', hero_geo: geo }}); }});
+  c.addEventListener('click', function () {{ MX.track('hero_call_click', {{ hero_page: 'home', hero_label: 'below_hero', hero_geo: geo }}); }});
+}})();
+"""
+html = wrap('mx-home', body, script + STRIP_JS, jsonld(graph), 'HOMEPAGE (/)')
 # hero runs right after its own markup, before first paint, so a returning / refi / B-arm swap never shifts the layout
 early = "<script>\n(function () {\n" + ENGINE.strip() + "\nvar root = document.getElementById('mx-home');\n" + hero_js.strip() + "\n})();\n</script>"
 i = html.index('</section>') + len('</section>')

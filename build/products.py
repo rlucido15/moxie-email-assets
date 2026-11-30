@@ -163,15 +163,15 @@ pos = 0
 for g, intro, prods in GROUPS:
     for name, fact, tags, ideal, desc, typ in prods:
         pos += 1
-        it = {"@type": typ, "name": plain(name), "description": plain(desc), "url": SITE + "/products#" + ID[name],
+        it = {"@type": typ, "name": plain(name), "description": plain(desc), "url": SITE + "/loanoptions#" + ID[name],
               "provider": {"@id": SITE + "/#org"}, "category": g}
         items.append({"@type": "ListItem", "position": pos, "item": it})
 
 DESC = "Compare 18 home loan options, from 3% down conventional and 0% down VA and USDA to bank statement, DSCR, HELOC and bridge loans."
-graph = [ORG] + webpage("/products", "Home Loan Options: FHA, VA, Jumbo, DSCR & Non-QM | Moxie Mortgage", DESC, "Loan options",
-                        {"@type": "CollectionPage", "mainEntity": {"@id": SITE + "/products#loans"}}) + [
-  {"@type": "ItemList", "@id": SITE + "/products#loans", "name": "Moxie Mortgage home loan options", "numberOfItems": pos, "itemListElement": items}]
+graph = [ORG] + webpage("/loanoptions", "Home Loan Options: FHA, VA, Jumbo, DSCR & Non-QM | Moxie Mortgage", DESC, "Loan options",
+                        {"@type": "CollectionPage", "mainEntity": {"@id": SITE + "/loanoptions#loans"}}) + [
+  {"@type": "ItemList", "@id": SITE + "/loanoptions#loans", "name": "Moxie Mortgage home loan options", "numberOfItems": pos, "itemListElement": items}]
 
 open('/home/claude/build/out/moxie-products-embed.html', 'w', encoding='utf-8').write(
-    wrap('mx-products', body, script, jsonld(graph), 'LOAN OPTIONS PAGE (/products)'))
+    wrap('mx-products', body, script, jsonld(graph), 'LOAN OPTIONS PAGE (/loanoptions)'))
 print('products ok', pos)

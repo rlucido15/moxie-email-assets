@@ -55,6 +55,15 @@ EXTRA_CSS = r"""
 .mx-cgroup .mx-faq summary h3{font-size:18px}
 .mx-empty{border:1px dashed #B9C8D2;border-radius:18px;padding:40px;text-align:center}
 .mx-empty strong{display:block;font-size:22px;margin-bottom:6px}
+.mx-acta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin-top:18px !important;padding:16px 18px;border-radius:14px;background:#E3F5F9;border:1px solid #BFE6EE}
+.mxp .mx-acta p{margin:0 !important;font-weight:700;font-size:16px;line-height:1.35;color:var(--navy);flex:1 1 240px}
+.mxp .mx-acta .mx-btn{min-height:44px;padding:10px 20px;font-size:16px}
+.mx-acta a.mx-acta-call{font-weight:700;font-size:15px;white-space:nowrap}
+.mx-fcta{margin-top:48px !important}
+@media (max-width:640px){.mxp .mx-acta .mx-btn{flex:1 1 100%}
+.mx-fcta .mx-btns{width:100%}
+.mx-fcta .mx-btn{flex:1 1 100%}
+}
 mark.mx-hl{background:#FFE3D9;color:inherit;padding:0 2px;border-radius:3px}
 """
 
@@ -96,6 +105,13 @@ body = f"""
     <div class="mx-bar"><p id="mxf-sum" aria-live="polite">{total} questions across {len(data)} topics</p><button type="button" class="mx-clear" id="mxf-clear" hidden>Clear search</button></div>
     {''.join(groups)}
     <div class="mx-empty" id="mxf-empty" hidden><strong>No answers match that search yet</strong><p class="mx-muted">Ask a Moxie loan expert and we'll get back to you. <a href="/contact">Contact us</a> or call <a data-mx-phone href="tel:{PHONE_TEL}">{PHONE}</a>.</p></div>
+    <div class="mx-acta" data-mx="acta" hidden><p>Want answers for your own situation?</p><a class="mx-btn mx-btn-p" data-mx="acta-go" href="{APPLY}?src=faq_answer">Start my pre-approval</a><a class="mx-acta-call" data-mx-phone data-mx="acta-call" href="tel:{PHONE_TEL}">or call {PHONE}</a></div>
+    <div class="mx-cta mx-fcta">
+      <div style="max-width:620px"><p class="mx-eyebrow" style="color:#7FDCEC">Ready when you are</p>
+        <h2 class="mx-h2" style="font-size:clamp(28px,3vw,38px)">Get answers for your own numbers.</h2>
+        <p>See what you qualify for in minutes, with no office visit required. A Moxie loan expert will walk you through every option.</p></div>
+      <div class="mx-btns"><a class="mx-btn mx-btn-p" data-mx="fcta" href="{APPLY}?src=faq_cta">Start my pre-approval</a><a class="mx-btn mx-btn-w" data-mx-phone data-mx="fcta-call" href="tel:{PHONE_TEL}">Call {PHONE}</a></div>
+    </div>
   </div>
 </div>
 """
@@ -134,10 +150,18 @@ clr.addEventListener('click', function () {{ q.value = ''; setCat('all'); run(fa
 items.forEach(function (it) {{ it.d.addEventListener('toggle', function () {{ if (it.d.open) MX.track('faq_open', {{ question: it.q }}); }}); }});
 // Spanish: the page text is swapped in place, so re-read the search index from the page when the language changes
 document.addEventListener('mx:lang', function () {{ setTimeout(function () {{ items.forEach(function (it) {{ it.text = it.d.textContent.toLowerCase(); }}); run(false); }}, 0); }});
+// ---- CTAs: one "next step" card follows whichever answer is open, plus the band under the list
+var acta = root.querySelector('[data-mx="acta"]'), lastQ = '';
+function placeCta(it) {{ var a = it.d.querySelector('.mx-ans'); if (!a) return; a.appendChild(acta); acta.hidden = false; lastQ = it.q; }}
+items.forEach(function (it) {{ it.d.addEventListener('toggle', function () {{ if (it.d.open) placeCta(it); }}); }});
+var first = items.filter(function (it) {{ return it.d.open; }})[0]; if (first) placeCta(first);
+function ctaTrack(sel, name, place) {{ var el = root.querySelector(sel); if (el) el.addEventListener('click', function () {{ MX.track(name, {{ cta_position: place, question: place === 'answer' ? lastQ : '' }}); }}); }}
+ctaTrack('[data-mx="acta-go"]', 'faq_cta_click', 'answer'); ctaTrack('[data-mx="acta-call"]', 'faq_call_click', 'answer');
+ctaTrack('[data-mx="fcta"]', 'faq_cta_click', 'band'); ctaTrack('[data-mx="fcta-call"]', 'faq_call_click', 'band');
 var pre = new URLSearchParams(location.search).get('q'); if (pre) {{ q.value = pre; run(false); }}
 var V = MX.visitor();
 MX.region(V.qs, V.override, function (hi) {{
-  if (hi) root.querySelectorAll('[data-mx-phone]').forEach(function (a) {{ a.textContent = '{HI_PHONE}'; a.href = 'tel:{HI_TEL}'; }});
+  if (hi) root.querySelectorAll('[data-mx-phone]').forEach(function (a) {{ var t = a.getAttribute('data-mx'); a.textContent = t === 'acta-call' ? 'or call {HI_PHONE}' : t === 'fcta-call' ? 'Call {HI_PHONE}' : '{HI_PHONE}'; a.href = 'tel:{HI_TEL}'; }});
 }});
 """
 

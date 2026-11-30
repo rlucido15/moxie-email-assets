@@ -110,7 +110,7 @@ body = f"""
       <p class="mx-lede mx-rise mx-d2" data-mx="sub">Moxie is direct to wholesale, so you skip the retail overhead. Get approved the same day and close in 21 days or less.</p>
       <div class="mx-btns mx-rise mx-d2">
         <a class="mx-btn mx-btn-p" data-mx="cta" href="{A}?src=buy_hero">Get approved today</a>
-        <a class="mx-btn mx-btn-o" data-mx="cta2" href="/products">Explore loan options</a>
+        <a class="mx-btn mx-btn-o" data-mx="cta2" href="/loanoptions">Explore loan options</a>
       </div>
       <ul class="mx-stats mx-rise mx-d2">
         <li><strong>24 hrs</strong><span>Preapproval decision{DAG}</span></li>
@@ -217,8 +217,8 @@ body = f"""
   <div class="mx-wrap">
     <h2 id="mxb-prog" class="mx-h2" style="margin-bottom:32px">Ways to make your purchase easier</h2>
     <div class="mx-grid">
-      <a class="mx-card" href="/products#va"><span class="mx-tag">0% down options</span><h3>Get the home and keep your savings</h3><p>VA and USDA loans let eligible buyers put 0% down. Down payment assistance can cover the rest.</p><span class="mx-more">Explore 0% down →</span></a>
-      <a class="mx-card" href="/products#bridge-loan"><span class="mx-tag">Bridge loans</span><h3>Buy your next home before selling</h3><p>A short-term bridge loan lets you make a non-contingent offer while your current home is still listed.</p><span class="mx-more">Learn about bridge loans →</span></a>
+      <a class="mx-card" href="/loanoptions#va"><span class="mx-tag">0% down options</span><h3>Get the home and keep your savings</h3><p>VA and USDA loans let eligible buyers put 0% down. Down payment assistance can cover the rest.</p><span class="mx-more">Explore 0% down →</span></a>
+      <a class="mx-card" href="/loanoptions#bridge-loan"><span class="mx-tag">Bridge loans</span><h3>Buy your next home before selling</h3><p>A short-term bridge loan lets you make a non-contingent offer while your current home is still listed.</p><span class="mx-more">Learn about bridge loans →</span></a>
       <a class="mx-card mx-card-dark" href="/calculators"><span class="mx-tag">Calculators</span><h3>See what you can afford</h3><p>Run the numbers on payment, affordability, and rent vs. buy in under a minute.</p><span class="mx-more">Get my instant analysis →</span></a>
     </div>
   </div>
