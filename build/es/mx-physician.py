@@ -1,6 +1,17 @@
 # Spanish for /physician-loans-hawaii (root mx-physician). Keys are the English text nodes exactly as rendered.
 # House style: tú; "al por mayor" / "al por menor" (never mayorista/minorista). Have a bilingual reviewer confirm.
 T = {
+ "Physician loans":
+  "Préstamos para médicos",
+ "Hawaii":
+  "Hawái",
+ "Talk to our Hawaii loan team at 808.818.5618 or aloha@moxiemortgage.com. Moxie serves 51 states and territories, so we can help with a":
+  "Habla con nuestro equipo de préstamos de Hawái al 808.818.5618 o en aloha@moxiemortgage.com. Moxie atiende 51 estados y territorios, así que también podemos ayudarte con una",
+ "mainland home":
+  "casa en el continente",
+ "too.":
+  ".",
+
  "Breadcrumb":
   "Ruta de navegación",
  "Home":

@@ -8,6 +8,7 @@ Five paste-in blocks: one per page plus a shared footer. Each is self-contained 
 | `moxie-refinance-embed.html` | /refinance | ~29 KB |
 | `moxie-products-embed.html` | /products | ~38 KB |
 | `moxie-faqs-embed.html` | /faqs | ~101 KB (all 101 Q&As + FAQ schema) |
+| `moxie-physician-loans-embed.html` | /physician-loans | ~69 KB (national physician loans; county limit check; Spanish via es/mx-physician-us.json) |
 | `moxie-physician-hawaii-embed.html` | /physician-loans-hawaii | ~60 KB (Hawaii physician loans; Spanish via es/mx-physician.json) |
 | `moxie-footer-embed.html` | bottom of every page | ~4 KB |
 

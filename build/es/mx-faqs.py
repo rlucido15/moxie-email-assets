@@ -1,8 +1,9 @@
 T = {
+ "Learn more in our": "Obtén más información en nuestra",
+ "physician loan guide": "guía de préstamos para médicos",
+
  "What is a physician loan?": "¿Qué es un préstamo para médicos?",
  "A physician loan, or doctor loan, is a mortgage for physicians, dentists and other medical professionals. With Moxie, you can buy a primary home with as little as 0% down and no PMI, borrow up to $2 million, and close on a signed contract up to 150 days before you start.": "Un préstamo para médicos (physician loan o doctor loan) es una hipoteca para médicos, dentistas y otros profesionales de la salud. Con Moxie, puedes comprar tu residencia principal con tan solo 0% de pago inicial y sin PMI, pedir hasta $2 millones y cerrar con un contrato firmado hasta 150 días antes de empezar.",
- "Buying in the islands? See our guide to": "¿Vas a comprar en las islas? Consulta nuestra guía de",
- "physician loans in Hawaii": "préstamos para médicos en Hawái",
  "Search 101 questions, e.g. “down payment” or “DSCR”": "Busca entre 101 preguntas, p. ej. “pago inicial” o “DSCR”",
 
     "Own with confidence": "Sé dueño con confianza",

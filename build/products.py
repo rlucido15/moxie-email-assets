@@ -67,7 +67,7 @@ EXTRA_CSS = r"""
 
 # cards with their own page: "Learn more →" first, then "Get started" (matches the live page, Dec 2026)
 LEARN = {"bank-statement-loan": "/nonqm", "pl-loan": "/nonqm", "asset-utilization": "/nonqm", "no-ratio-loan": "/nonqm",
-         "dscr": "/dscr", "non-warrantable-condo": "/nonwarrantable", "physician-loan": "/physician-loans-hawaii"}
+         "dscr": "/dscr", "non-warrantable-condo": "/nonwarrantable", "physician-loan": "/physician-loans"}
 
 def card(name, fact, tags, ideal, desc):
     pid = ID[name]

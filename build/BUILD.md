@@ -36,3 +36,9 @@ sideways scroll, clipped text, orphan words and untranslated text.
 
 Note: /loanoptions and the Non-QM pages were also edited outside this repo. products.py was brought back in line with the live page
 on Dec 6, 2026 (Non-Warrantable Condo card, "Learn more" links). Compare with the live page before rebuilding other embeds.
+
+## Physician loans, national (/physician-loans)
+`python3 physician_us.py` writes `out/moxie-physician-loans-embed.html`. Shared styles and icons live in `phys_shared.py`.
+The "Check your area" card picks the visitor's state from MX.region's geo lookup (or `?state=XX`) and shows the county's
+conforming limit from `cll2027.json` (high-cost counties only; built from the 2027 tab of "Database: Conforming Loan Limits
+By County"). Rebuild that file each December. Phones switch to 808.818.5618 when the state is Hawaii. Spanish: `es/mx-physician-us.py`.
