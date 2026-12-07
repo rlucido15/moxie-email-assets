@@ -1,0 +1,580 @@
+<!--
+  MOXIE MORTGAGE · PHYSICIAN LOANS IN HAWAII PAGE (/physician-loans-hawaii)
+  Paste this whole file into ONE Lofty "Custom Code / Embed" block. See README.md for setup.
+  Images load from github.com/rlucido15/moxie-email-assets via jsDelivr (pinned commit 7c56298).
+-->
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:500;font-display:swap;src:url(https://cdn.chime.me/doc/fs/upload/2024124/14/c202c01f-272d-4423-9fd7-72c91e452881/Barlow-Medium.ttf) format('truetype'),url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.chime.me/doc/fs/upload/2024124/14/05cdcc97-1e84-4a7f-ad8a-f81dbe379c1e/Barlow-Bold.ttf) format('truetype'),url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-700-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:800;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-800-normal.woff2) format('woff2')}.mxp{--navy:#0E2A47;--blue:#1C97AE;--bt:#127C8F;--orange:#F46744;--muted:#4A5868;--line:#DCE6EB;--soft:#F4F8FA;
+  font-family:MoxieBarlow,Barlow,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--navy);font-size:17px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;text-align:left;box-sizing:border-box;width:100%}
+.mxp *,.mxp *::before,.mxp *::after{box-sizing:border-box}
+.mxp h1,.mxp h2,.mxp h3,.mxp p,.mxp ul,.mxp ol,.mxp figure,.mxp blockquote{margin:0;padding:0;font-family:inherit;text-transform:none;letter-spacing:normal}
+.mxp h1,.mxp h2,.mxp h3{color:inherit;text-wrap:balance}
+.mxp p{text-wrap:pretty}
+.mxp ul,.mxp ol{list-style:none !important;padding:0 !important;margin:0}
+.mxp.mxp li{list-style:none !important;margin:0 !important;padding:0 !important;background-image:none !important;text-indent:0 !important}
+.mxp li::before{content:none !important;display:none !important}
+.mxp.mxp .mx-ans li{list-style:disc !important;margin:0 0 4px 22px !important}
+.mxp.mxp .mx-ans ol li,.mxp.mxp .mx-box ol li{list-style:decimal !important;margin-left:22px !important}
+.mxp [hidden]{display:none !important}
+.mxp img{max-width:100%;height:auto;display:block}
+.mxp a{color:var(--bt);text-decoration:none}
+.mxp a:hover{color:#0F5F6E}
+.mxp a:focus-visible,.mxp button:focus-visible,.mxp summary:focus-visible,.mxp input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.mx-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mx-sec{padding:88px 0}
+.mx-soft{background:var(--soft)}
+.mx-eyebrow{font-weight:700;letter-spacing:.14em !important;text-transform:uppercase !important;font-size:14px;color:var(--bt);margin-bottom:12px !important}
+.mx-h1{font-size:clamp(38px,5vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.02em !important}
+.mx-h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.015em !important}
+.mx-lede{font-size:20px;color:var(--muted);max-width:580px;margin-top:20px !important}
+.mx-muted{color:var(--muted)}
+.mx-dag{font-weight:400;font-size:.5em;vertical-align:super;line-height:0;margin-left:1px}
+.mx-h1 .mx-dag{font-size:16px;vertical-align:top;position:relative;top:.5em;margin-left:2px}
+.mx-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.mxp .mx-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:17px;line-height:1.2;transition:background .15s,color .15s;border:2px solid transparent;cursor:pointer;text-align:center}
+.mxp .mx-btn-p{background:var(--orange);color:var(--navy)}
+.mxp .mx-btn-p:hover{background:#ff7a59;color:var(--navy)}
+.mxp .mx-btn-o{border-color:var(--navy);color:var(--navy)}
+.mxp .mx-btn-o:hover{background:var(--navy);color:#fff}
+.mxp .mx-btn-w{border-color:#fff;color:#fff}
+.mxp .mx-btn-w:hover{background:#fff;color:var(--navy)}
+.mx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.mx-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .15s,border-color .15s;display:flex;flex-direction:column;gap:10px}
+.mx-card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.mx-card h3{font-size:22px;line-height:1.2;font-weight:700}
+.mx-card p{color:var(--muted);font-size:16px}
+.mx-ico{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--blue);display:inline-flex;align-items:center;justify-content:center;margin-bottom:8px}
+.mx-ico svg{width:26px;height:26px}
+.mx-more{margin-top:auto !important;font-weight:700}
+.mx-head{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-end;margin-bottom:36px}
+.mx-head>p{max-width:440px}
+.mx-dark{background:linear-gradient(315deg,#1C97AE 0%,#0D4E66 42%,#0E2A47 100%);color:#fff}
+.mx-dark .mx-eyebrow{color:#7FDCEC}
+.mx-dark p{color:#D3E3EC}
+.mx-hero{padding:56px 0 64px}
+.mx-hero .mx-wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.mx-hero-copy{flex:1 1 470px;min-width:0}
+.mx-hero-media{flex:1 1 420px;min-width:0;position:relative}
+.mx-photo{border-radius:28px;padding:14px;background:linear-gradient(135deg,#1C97AE 0%,#0E2A47 100%)}
+.mx-photo img{width:100%;aspect-ratio:14/9;object-fit:cover;border-radius:18px}
+.mx-badge{position:absolute;left:-18px;bottom:34px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(14,42,71,.18);display:flex;gap:12px;align-items:center}
+.mx-badge-i{width:40px;height:40px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.mx-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 48px;margin-top:36px !important}
+@media (max-width:520px){.mx-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}.mxp .mx-stats li>span{white-space:normal}}
+
+.mx-stats strong{display:block;font-size:28px;line-height:1.1;font-weight:800}
+.mx-stats li>span{display:block;margin-top:4px;font-size:14px;color:var(--muted);white-space:nowrap}
+.mx-checks{display:flex;flex-direction:column;gap:12px;margin-top:28px !important}
+.mx-checks li{display:flex;gap:12px;align-items:center}
+.mx-ck{width:28px;height:28px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.mx-faq{display:flex;flex-direction:column;gap:12px}
+.mx-faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 24px}
+.mx-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;min-height:60px}
+.mx-faq summary::-webkit-details-marker{display:none}
+.mx-faq summary h3{font-size:19px;line-height:1.35;font-weight:700}
+.mx-pm{flex:none;width:32px;height:32px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:transform .15s}
+.mx-faq details[open] .mx-pm{transform:rotate(45deg);background:var(--navy);color:#fff}
+.mx-ans{padding:0 0 20px;color:#344455;font-size:16px;display:flex;flex-direction:column;gap:8px}
+.mx-ans ul,.mx-ans ol{padding-left:22px !important;display:flex;flex-direction:column;gap:4px}
+.mx-ans ul{list-style:disc}.mx-ans ol{list-style:decimal}
+.mx-cta{background:var(--navy);color:#fff;border-radius:28px;padding:56px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.mx-cta p{color:#C9D6DF;margin-top:14px !important}
+.mx-cta .mx-btns{margin-top:0}
+.mx-fine{font-size:13px;line-height:1.6;color:var(--muted)}
+.mx-rise{animation:mxRise .5s ease-out both}
+.mx-d2{animation-delay:.12s}
+.mx-fade{animation:mxFade .6s .1s ease-out both}
+@keyframes mxRise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes mxFade{from{opacity:0}to{opacity:1}}
+@media (max-width:640px){.mx-sec{padding:64px 0}.mx-cta{padding:36px 24px}.mx-badge{left:8px;bottom:16px}.mx-hero{padding:32px 0 48px}}
+@media (prefers-reduced-motion:reduce){.mxp *,.mxp *::before,.mxp *::after{animation:none !important;transition:none !important}}.mx-es-wait{visibility:hidden}</style>
+<div class="mxp" id="mx-physician">
+<style>.mxp .mx-tl{display:none}@media (max-width:700px){.mxp .mx-stk-box{overflow:visible !important}.mxp table.mx-stk{display:block;min-width:0 !important;width:100% !important}.mxp .mx-stk caption{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.mxp .mx-stk thead{display:none}.mxp .mx-stk tbody,.mxp .mx-stk tr,.mxp .mx-stk th,.mxp .mx-stk td{display:block;width:auto !important;text-align:left}.mxp .mx-stk tr{padding:18px 18px 16px !important;border-top:1px solid #DCE6EB}.mxp .mx-stk tbody tr:first-child{border-top:0}.mxp .mx-stk th[scope=row]{padding:0 0 6px !important;font-size:18px;font-weight:700;color:#0E2A47;background:none !important}.mxp .mx-stk td{padding:10px 12px !important;margin-top:6px;border-radius:10px;overflow-wrap:anywhere}.mxp .mx-tl{display:block;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A5868;margin-bottom:2px}}</style>
+
+<style>.mx-crumb{font-size:14px;color:var(--muted);padding-top:20px}
+.mx-crumb ol{display:flex;flex-wrap:wrap;gap:6px}
+.mx-crumb li+li::before{content:"›" !important;display:inline !important;margin-right:6px;color:#8A97A3}
+.mx-crumb a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.mx-note{font-size:14px;color:var(--muted);margin-top:14px !important}
+.mx-confirm{background:#FFF1A8;color:#5C4400;font-weight:700;font-size:.85em;padding:1px 6px;border-radius:5px;letter-spacing:0}
+.mx-two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start}
+.mx-two-faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr)}
+@media (max-width:860px){.mx-two,.mx-two-faq{grid-template-columns:minmax(0,1fr);gap:28px}}
+.mx-prose{display:flex;flex-direction:column;gap:16px;color:#344455}
+.mx-prose p{font-size:18px}
+.mx-box{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:28px}
+.mx-box h3{font-size:22px;font-weight:700;margin-bottom:14px !important}
+.mxp.mxp .mx-dlist li{display:flex;gap:12px;align-items:flex-start;padding:10px 0 !important;border-top:1px solid var(--line)}
+.mx-dlist li:first-child{border-top:0}
+.mx-dlist .mx-ck{margin-top:1px}
+.mx-feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.mx-feat .mx-card:hover{transform:none}
+.mx-tbl-box{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff;-webkit-overflow-scrolling:touch}
+.mxp table{width:100%;border-collapse:collapse;min-width:720px;font-size:16px;margin:0}
+.mxp th,.mxp td{padding:14px 16px;text-align:left;border:0;border-bottom:1px solid var(--line);vertical-align:top;background:none;color:var(--navy)}
+.mxp thead th{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--muted);background:var(--soft)}
+.mxp tbody tr:last-child th,.mxp tbody tr:last-child td{border-bottom:0}
+.mxp tbody th{font-weight:700}
+.mxp tr.mx-hl th,.mxp tr.mx-hl td{background:#EAF7FA}
+.mx-src{font-size:13px;color:var(--muted);margin-top:12px !important}
+.mx-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+.mx-points h3{font-size:20px;font-weight:700;margin-bottom:6px !important}
+.mx-points p{color:var(--muted);font-size:16px}
+.mx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px !important}
+.mxp.mxp .mx-steps li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px !important;position:relative}
+.mx-steps li::before{counter-increment:s;content:counter(s) !important;display:inline-flex !important;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+.mx-steps h3{font-size:19px;font-weight:700;margin-bottom:6px !important}
+.mx-steps p{color:var(--muted);font-size:16px}
+.mx-tenure{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.mx-tenure .mx-card:hover{transform:none}
+.mx-tag{align-self:flex-start;background:#E3F5F9;color:#0F5F6E;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.mx-callout{margin-top:20px;border-left:4px solid var(--orange);background:#FFF6F3;border-radius:0 16px 16px 0;padding:20px 24px}
+.mx-callout p{color:#3A2A24}
+.mx-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+@media (max-width:860px){.mx-story{grid-template-columns:minmax(0,1fr);gap:28px}}
+.mxp .mx-quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:32px}
+.mx-quote blockquote p{color:#fff !important;font-size:21px;line-height:1.45;font-weight:500}
+.mx-quote figcaption{margin-top:16px;color:#BFE6EE;font-size:15px;font-weight:600}
+.mx-stars{color:#FFC94D;letter-spacing:2px;font-size:18px;margin-bottom:12px}
+.mxp .mx-dark a.mx-lnk{color:#7FDCEC;font-weight:700}
+.mx-mainland{font-size:15px;margin-top:16px !important;color:#C9D6DF}
+.mx-fineprint{display:flex;flex-direction:column;gap:10px;margin-top:40px}
+.mxp .mx-nowrap{white-space:nowrap}
+@media (max-width:420px){.mxp .mx-btns .mx-btn{width:100%}}</style>
+<nav class="mx-crumb" aria-label="Breadcrumb"><div class="mx-wrap"><ol><li><a href="/">Home</a></li><li><a href="/loanoptions">Loan options</a></li><li><span aria-current="page">Physician loans in Hawaii</span></li></ol></div></nav>
+
+<section class="mx-hero" aria-labelledby="mxd-h1">
+  <div class="mx-wrap">
+    <div class="mx-hero-copy">
+      <p class="mx-eyebrow mx-rise">Doctor loans · Oahu, Maui, Kauai, Hawaii Island</p>
+      <h1 id="mxd-h1" class="mx-h1 mx-rise">Physician home loans in&nbsp;Hawaii</h1>
+      <p class="mx-lede mx-rise mx-d2">Buy your island home with as little as 0% down and no PMI, and close on your signed contract before your first day.</p>
+      <div class="mx-btns mx-rise mx-d2"><a class="mx-btn mx-btn-p" data-cta="hero" href="https://apply.moxiemortgage.com/?src=physician-loans-hawaii_hero">Get pre-approved</a><a class="mx-btn mx-btn-o" data-call="hero" href="tel:+18088185618">Call 808.818.5618</a></div>
+      <ul class="mx-stats mx-rise mx-d2">
+        <li><strong>0%–10%</strong><span>Typical down payment</span></li>
+        <li><strong>$0</strong><span>Monthly PMI</span></li>
+        <li><strong>150 days</strong><span>Close up to this early</span></li>
+      </ul>
+      <p class="mx-note">Typical terms across lenders. Yours depend on your credit, loan size and lender.</p>
+    </div>
+    <div class="mx-hero-media mx-fade">
+      <div class="mx-photo"><img src="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/hawaii-hero-800.webp" srcset="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@f1af2af/website/hawaii-hero-480.webp 480w, https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@f1af2af/website/hawaii-hero-640.webp 640w, https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/hawaii-hero-800.webp 800w, https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/hawaii-hero-1400.webp 1400w" sizes="(max-width:900px) 100vw, 560px" width="1400" height="900" fetchpriority="high" alt="Hawaii family reviewing paperwork with their agent outside their new home"></div>
+      <div class="mx-badge"><span class="mx-badge-i"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><strong style="display:block;font-size:16px">Hawaii loan team</strong><a data-call="badge" href="tel:+18088185618" style="font-weight:700">808.818.5618</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxd-what">
+  <div class="mx-wrap mx-two">
+    <div class="mx-prose">
+      <p class="mx-eyebrow">The basics</p>
+      <h2 id="mxd-what" class="mx-h2">What is a physician&nbsp;loan?</h2>
+      <p class="mx-speak">A physician loan, often called a doctor loan, is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump. Most are portfolio loans, meaning the lender keeps the loan instead of selling it to Fannie Mae or Freddie Mac, so it can set its own rules.</p>
+      <p>That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
+    </div>
+    <div class="mx-box">
+      <h3>Who usually&nbsp;qualifies</h3>
+      <ul class="mx-dlist">
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>MD and DO physicians</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>DDS and DMD dentists</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Residents and fellows, with many lenders</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>With some programs: DPM, OD, DVM, PharmD and CRNA</span></li>
+      </ul>
+      <p class="mx-note">Each lender sets its own list of eligible degrees, so ask us about yours.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxd-feat">
+  <div class="mx-wrap">
+    <div class="mx-head">
+      <div><p class="mx-eyebrow">Typical features</p><h2 id="mxd-feat" class="mx-h2">What physician loans usually&nbsp;offer</h2></div>
+      <p class="mx-muted">Ranges come from lenders' published guidelines as of December 2026. Terms change often, so we'll confirm today's options for you. <span class="mx-confirm" data-mx-noi18n>[CONFIRM: current physician loan tiers available through Moxie's wholesale lenders]</span></p>
+    </div>
+    <div class="mx-feat">
+      <article class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></span><h3>Little or nothing&nbsp;down</h3><p>Many programs finance up to 100% on loans of $1.5M to $2M for credit scores of 680–720 and up, and about 90%–95% on larger loans up to $2M–$2.5M.</p></article>
+      <article class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>No&nbsp;PMI</h3><p>No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.</p></article>
+      <article class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><h3>Student loans, counted&nbsp;fairly</h3><p>Depending on the lender, loans deferred 12+ months may be left out of your debt-to-income ratio, your documented income-driven payment may be used, or a small share of the balance, such as 0.5%, is counted.</p></article>
+      <article class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><h3>Close before you&nbsp;start</h3><p>Qualify with a fully signed employment contract and close before day one: commonly 60–90 days ahead, and up to 150 days with some lenders.</p></article>
+      <article class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span><h3>Bigger loan&nbsp;amounts</h3><p>Loan amounts commonly reach $2M or more, well past Hawaii's 2027 conforming limit of $1,283,100, without the 10%–20% down most jumbo loans ask for.</p></article>
+      <article class="mx-card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3>See what you qualify&nbsp;for</h3><p style="color:#C9D6DF">Send us your contract and we'll show you every physician program that fits, side by side.</p><div class="mx-btns" style="margin-top:auto"><a class="mx-btn mx-btn-p" data-cta="features" href="https://apply.moxiemortgage.com/?src=physician-loans-hawaii_features">Get pre-approved</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxd-hi">
+  <div class="mx-wrap">
+    <p class="mx-eyebrow">Island prices</p>
+    <h2 id="mxd-hi" class="mx-h2">Why physician loans matter in&nbsp;Hawaii</h2>
+    <p class="mx-lede" style="max-width:720px;margin-bottom:28px !important">Island prices push even well-paid doctors past standard limits fast. Here's what 20% down looks like on a median-priced home.</p>
+    <div class="mx-tbl-box mx-stk-box" role="region" aria-labelledby="mxd-hi" tabindex="0">
+      <table class="mx-stk">
+        <caption style="position:absolute;left:-9999px">Hawaii median single-family home prices, 20% down payment and 2027 conforming loan limits by county</caption>
+        <thead><tr><th scope="col">Island</th><th scope="col">Median single-family price, Oct 2026</th><th scope="col">20% down on the median</th><th scope="col">2027 conforming limit, 1 unit</th></tr></thead>
+        <tbody><tr><th scope="row">Oahu<br><span class="mx-muted" style="font-weight:400;font-size:14px">Honolulu County</span></th><td><span class="mx-tl">Median single-family price, Oct 2026</span>$1,150,000</td><td><span class="mx-tl">20% down on the median</span>$230,000</td><td><span class="mx-tl">2027 conforming limit, 1 unit</span>$1,283,100</td></tr><tr><th scope="row">Maui County<br><span class="mx-muted" style="font-weight:400;font-size:14px">Maui, Molokai, Lanai</span></th><td><span class="mx-tl">Median single-family price, Oct 2026</span>$1,179,000</td><td><span class="mx-tl">20% down on the median</span>$235,800</td><td><span class="mx-tl">2027 conforming limit, 1 unit</span>$1,299,500</td></tr><tr><th scope="row">Kauai<br><span class="mx-muted" style="font-weight:400;font-size:14px">Kauai County</span></th><td><span class="mx-tl">Median single-family price, Oct 2026</span>$1,300,000</td><td><span class="mx-tl">20% down on the median</span>$260,000</td><td><span class="mx-tl">2027 conforming limit, 1 unit</span>$1,283,100</td></tr><tr><th scope="row">Hawaii Island<br><span class="mx-muted" style="font-weight:400;font-size:14px">Hawaii County</span></th><td><span class="mx-tl">Median single-family price, Oct 2026</span>$509,000</td><td><span class="mx-tl">20% down on the median</span>$101,800</td><td><span class="mx-tl">2027 conforming limit, 1 unit</span>$1,283,100</td></tr></tbody>
+      </table>
+    </div>
+    <p class="mx-src">Sources: Honolulu Board of REALTORS (Oahu), REALTORS Association of Maui, Title Guaranty (Kauai), Hawaii Information Service (Hawaii Island) and FHFA 2027 conforming loan limits.</p>
+    <div class="mx-points">
+      <div><h3>Keep your&nbsp;cash</h3><p>On Oahu, 20% down on the median home is $230,000 before closing costs. A physician loan can bring that to between $0 and $115,000, with no PMI.</p></div>
+      <div><h3>Go past the conforming&nbsp;limit</h3><p>Fannie Mae and Freddie Mac cap one-unit loans at $1,283,100 in Honolulu, Kauai and Hawaii counties and $1,299,500 in Maui County for 2027. Kauai's October median, $1.3 million, is already above it.</p></div>
+      <div><h3>Budget for island&nbsp;costs</h3><p>Condo HOA dues, ground rent on leasehold homes and hurricane or flood insurance all count toward your debt-to-income ratio.</p></div>
+    </div>
+
+    <h3 class="mx-h2" style="font-size:clamp(24px,2.6vw,32px);margin-top:64px !important">Buying from the mainland before you&nbsp;move</h3>
+    <ol class="mx-steps">
+      <li><h3>Get pre-approved on your&nbsp;contract</h3><p>Send your signed employment contract and we'll match you with programs whose start-date window fits your move.</p></li>
+      <li><h3>Pick an island and a&nbsp;tenure</h3><p>Decide between fee simple and leasehold, house or condo, before you tour. It changes which loans fit.</p></li>
+      <li><h3>Shop with a Hawaii&nbsp;agent</h3><p>Your agent can tour homes for you by video while we keep your approval current as you write offers.</p></li>
+      <li><h3>Close before you&nbsp;land</h3><p>We coordinate signing with your Hawaii escrow company, so you may not need to fly in to close. <span class="mx-confirm" data-mx-noi18n>[CONFIRM: remote or mail-away signing with Moxie's Hawaii escrow partners]</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxd-cmp">
+  <div class="mx-wrap">
+    <p class="mx-eyebrow">Compare</p>
+    <h2 id="mxd-cmp" class="mx-h2">Physician loan vs. conventional, VA and&nbsp;jumbo</h2>
+    <p class="mx-muted" style="margin:10px 0 28px !important;max-width:720px">How the four most common choices for Hawaii doctors stack up for a primary home in 2027.</p>
+    <div class="mx-tbl-box mx-stk-box" role="region" aria-labelledby="mxd-cmp" tabindex="0">
+      <table class="mx-stk">
+        <caption style="position:absolute;left:-9999px">Physician loan compared with conventional, VA and jumbo loans</caption>
+        <thead><tr><th scope="col">Loan</th><th scope="col">Down payment</th><th scope="col">Mortgage insurance</th><th scope="col">Student loans</th><th scope="col">Loan size in Hawaii</th></tr></thead>
+        <tbody><tr class="mx-hl"><th scope="row"><a href="/loanoptions#physician-loan">Physician loan</a></th><td><span class="mx-tl">Down payment</span>0%–10%, by lender and loan size</td><td><span class="mx-tl">Mortgage insurance</span>None</td><td><span class="mx-tl">Student loans</span>Flexible: deferred loans may be left out or counted at a reduced amount</td><td><span class="mx-tl">Loan size in Hawaii</span>Commonly up to $2M–$2.5M</td></tr><tr><th scope="row"><a href="/loanoptions#conventional-30">Conventional</a></th><td><span class="mx-tl">Down payment</span>As little as 3%</td><td><span class="mx-tl">Mortgage insurance</span>PMI if under 20% down</td><td><span class="mx-tl">Student loans</span>Payment on your credit report; deferred loans count at 1% of the balance or a full payment</td><td><span class="mx-tl">Loan size in Hawaii</span>Up to $1,283,100 ($1,299,500 in Maui County)</td></tr><tr><th scope="row"><a href="/loanoptions#va">VA</a></th><td><span class="mx-tl">Down payment</span>0%</td><td><span class="mx-tl">Mortgage insurance</span>None; one-time funding fee of 2.15% on first use with under 5% down</td><td><span class="mx-tl">Student loans</span>Left out if deferred 12+ months past closing; otherwise the higher of your payment or 5% of the balance divided by 12</td><td><span class="mx-tl">Loan size in Hawaii</span>No VA limit with full entitlement</td></tr><tr><th scope="row"><a href="/loanoptions#jumbo">Jumbo</a></th><td><span class="mx-tl">Down payment</span>Often 10%–20%</td><td><span class="mx-tl">Mortgage insurance</span>Usually none</td><td><span class="mx-tl">Student loans</span>Standard rules: your payment counts</td><td><span class="mx-tl">Loan size in Hawaii</span>Above $1,283,100 ($1,299,500 in Maui County)</td></tr></tbody>
+      </table>
+    </div>
+    <p class="mx-note">Veteran and physician? Compare both. VA's funding fee is waived if you receive VA disability compensation. <a href="/loanoptions">See all loan options</a>.</p>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxd-lease">
+  <div class="mx-wrap">
+    <p class="mx-eyebrow">Land tenure</p>
+    <h2 id="mxd-lease" class="mx-h2" style="margin-bottom:28px !important">Leasehold vs. fee simple: know before you&nbsp;offer</h2>
+    <div class="mx-tenure">
+      <article class="mx-card"><span class="mx-tag">Fee simple</span><h3>You own the land and the&nbsp;home</h3><p>No end date and no ground rent. This is how most mainland homes are owned, and every loan type works with it.</p></article>
+      <article class="mx-card"><span class="mx-tag">Leasehold</span><h3>You own the home, not the&nbsp;land</h3><p>You lease the land for a set term. Hawaii residential leases often run 40 to 60 years, with rent fixed for the first 20 to 30 before it's renegotiated. Leasehold units often list for less than similar fee simple ones.</p></article>
+    </div>
+    <div class="mx-callout"><p><strong>Check the years left on the lease.</strong> Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. Physician programs set their own rules, and some don't lend on leasehold at all, so send us the listing before you write an offer.</p></div>
+  </div>
+</section>
+
+<section class="mx-sec mx-dark" aria-labelledby="mxd-story">
+  <div class="mx-wrap mx-story">
+    <div>
+      <p class="mx-eyebrow">Client story</p>
+      <h2 id="mxd-story" class="mx-h2">How a Kona physician made Hawaii&nbsp;home</h2>
+      <p style="margin-top:18px !important;font-size:18px">After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.</p>
+      <p style="margin-top:14px !important;font-size:18px">We realigned how her debt-to-income ratio was calculated, placed her in a physician loan program and closed on her Kona home at a rate lower than she expected.</p>
+      <p style="margin-top:22px !important"><a class="mx-lnk" href="/blog/nominated-for-hawaii-s-doctor-of-the-year-we-helped-her-make-hawaii-home">Read Dr. Danesh's story →</a></p>
+    </div>
+    <figure class="mx-quote">
+      <div class="mx-stars" aria-hidden="true">★★★★★</div>
+      <blockquote><p>“Roberts team at Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
+      <figcaption>Leana Danesh · Google review</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxd-why">
+  <div class="mx-wrap">
+    <p class="mx-eyebrow">Why Moxie</p>
+    <h2 id="mxd-why" class="mx-h2" style="margin-bottom:28px !important">Why use a broker for a physician&nbsp;loan</h2>
+    <div class="mx-grid">
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><h3>More than one&nbsp;rulebook</h3><p>Physician programs differ on degrees, student loans, start dates and leasehold. As a broker, we compare programs from the wholesale lenders we work with instead of offering one bank's version. <span class="mx-confirm" data-mx-noi18n>[CONFIRM: number of wholesale lenders with physician programs]</span></p></div>
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><h3>Wholesale&nbsp;pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.<span class="mx-dag">†</span></p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><h3>A Hawaii&nbsp;team</h3><p>Talk to our Hawaii loan team at 808.818.5618 or aloha@moxiemortgage.com. Moxie serves 51 states and territories, so we can help with a mainland home too.</p><a class="mx-more" href="mailto:aloha@moxiemortgage.com">Email our Hawaii team →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxd-faq">
+  <div class="mx-wrap mx-two mx-two-faq">
+    <div>
+      <p class="mx-eyebrow">FAQs</p>
+      <h2 id="mxd-faq" class="mx-h2">Physician loan&nbsp;questions</h2>
+      <p class="mx-muted" style="margin-top:14px !important">Don't see yours? Call our Hawaii team at <a data-call="faq" href="tel:+18088185618" class="mx-nowrap">808.818.5618</a>.</p>
+    </div>
+    <div class="mx-faq"><details open><summary><h3>Who qualifies for a physician loan in&nbsp;Hawaii?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Most programs accept MD and DO physicians and DDS and DMD dentists, including residents and fellows. Some lenders also include podiatrists (DPM), optometrists (OD), veterinarians (DVM), pharmacists (PharmD) and nurse anesthetists (CRNA).</p><p>The home has to be your primary residence, and you'll need to meet the lender's credit score minimum, often 680 to 720 or higher for the lowest down payments.</p></div></details><details><summary><h3>Can residents and fellows get a physician&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Yes, many programs are open to residents and fellows. Lenders usually qualify you on your current salary, or on a signed contract for your next position if it starts within their window.</p></div></details><details><summary><h3>How much do I need to put&nbsp;down?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Often 0% to 10%. Many lenders finance 100% up to about $1.5 million to $2 million, depending on your credit score, and 90% to 95% on larger loans. You'll still need money for closing costs and, with some lenders, reserves.</p></div></details><details><summary><h3>Do physician loans have&nbsp;PMI?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>No. Physician loans generally don't charge private mortgage insurance, even with less than 20% down. That's the biggest difference from a low down payment conventional loan.</p></div></details><details><summary><h3>How are my student loans&nbsp;counted?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>It depends on the lender. Some leave out loans deferred for 12 months or more, some use your documented income-driven repayment amount, and some count a small share of the balance, such as 0.5%.</p><p>Standard conventional guidelines count a deferred loan at 1% of the balance, which is why a physician program can often qualify you for more.</p></div></details><details><summary><h3>Can I close before I start my job in&nbsp;Hawaii?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Usually, yes. With a fully signed employment contract, many physician programs let you close 60 to 90 days before your start date, and some allow up to 150 days.</p><p>Conventional loans also accept an offer letter, but your start date has to fall within 90 days after closing.</p></div></details><details><summary><h3>Is a physician loan better than a conventional or VA&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Not always. With 20% down, a conventional loan may price better. Veterans with full entitlement can buy with 0% down and no VA loan limit.</p><p>A physician loan tends to win when you want to keep your cash, skip PMI, or need a loan above the conforming limit. We'll price your options side by side.</p></div></details><details><summary><h3>Can I use a physician loan on a leasehold home or&nbsp;condo?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Sometimes. Each physician program sets its own property rules, and some exclude leasehold homes, condotels or non-warrantable condos. For leasehold, lenders typically want the lease to run at least five years past the end of the loan.</p><p>Send us the listing early and we'll confirm which programs fit. If the building is non-warrantable, see our <a href="/nonwarrantable">non-warrantable condo loans</a>.</p></div></details><details><summary><h3>What's the most I can borrow with a physician loan in&nbsp;Hawaii?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Many programs go to $2 million, and some to $2.5 million or more, usually with a bigger down payment as the loan grows. Your income, debts and credit score set the final number.</p></div></details><details><summary><h3>Can I buy in Hawaii before I move from the&nbsp;mainland?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Yes. Get pre-approved on your contract, tour with a Hawaii agent by video, and time your closing inside your lender's start-date window. Call our Hawaii team at 808.818.5618 to map out your timeline.</p></div></details></div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxd-cta" style="padding-top:24px">
+  <div class="mx-wrap">
+    <div class="mx-cta">
+      <div style="flex:1 1 420px">
+        <h2 id="mxd-cta" class="mx-h2" style="color:#fff">Moving to the islands for&nbsp;medicine?</h2>
+        <p>Send us your contract and we'll show you every physician program you qualify for, side by side.</p>
+        <p class="mx-mainland" data-mx-mainland hidden>On the mainland? Our main line is <a data-call="mainland" href="tel:+14806602518" style="color:#7FDCEC;font-weight:700">480.660.2518</a>.</p>
+      </div>
+      <div class="mx-btns"><a class="mx-btn mx-btn-p" data-cta="cta" href="https://apply.moxiemortgage.com/?src=physician-loans-hawaii_cta">Get pre-approved</a><a class="mx-btn mx-btn-w" data-call="cta" href="tel:+18088185618">Call 808.818.5618</a></div>
+    </div>
+    <div class="mx-fineprint mx-fine">
+      <p><span class="mx-dag">†</span> Moxie Mortgage's 30-year fixed rates averaged 0.688% lower than Rocket Mortgage's across 98 weeks from April 2024 to November 2026, comparing the same scenario each week: a $275,000 loan, 740 credit score and 80% loan-to-value. Your rate depends on your credit, loan and market conditions. <a href="/rate-study">See the full rate study</a>.</p>
+      <p>Program terms are typical ranges from lenders' published guidelines as of December 2026 and can change. Median prices are for October 2026. This is not a commitment to lend; all loans are subject to credit approval.</p>
+      <p>Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["FinancialService","Organization"],"@id":"https://moxiemortgage.com/#org","name":"Moxie Mortgage","url":"https://moxiemortgage.com/","logo":"https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/moxie-wordmark-white-640.png","telephone":"+1-480-660-2518","email":"hello@moxiemortgage.com","address":{"@type":"PostalAddress","streetAddress":"5559 S Sossaman Rd, Bldg 1 Ste 101","addressLocality":"Mesa","addressRegion":"AZ","postalCode":"85212","addressCountry":"US"},"areaServed":{"@type":"Country","name":"United States"},"slogan":"Wholesale mortgage pricing without the retail markup","award":"Scotsman Guide Top Originator","knowsAbout":["Wholesale mortgages","Home purchase loans","Mortgage refinancing","Home equity lines of credit (HELOC)","FHA loans","VA loans","Jumbo loans","Non-QM loans","Mortgage rate locks"],"identifier":{"@type":"PropertyValue","propertyID":"NMLS","value":"1660690"},"parentOrganization":{"@type":"Organization","name":"NEXA Lending"},"contactPoint":[{"@type":"ContactPoint","telephone":"+1-480-660-2518","contactType":"customer service","areaServed":"US"},{"@type":"ContactPoint","telephone":"+1-808-818-5618","contactType":"customer service","areaServed":"US-HI","email":"aloha@moxiemortgage.com"}]},{"@type":"WebPage","@id":"https://moxiemortgage.com/physician-loans-hawaii#webpage","url":"https://moxiemortgage.com/physician-loans-hawaii","name":"Physician Loans in Hawaii: Doctor Home Loans | Moxie","description":"Hawaii physician and doctor home loans with 0–10% down, no PMI and closing on your signed contract. See 2027 county limits. Call 808.818.5618.","isPartOf":{"@type":"WebSite","@id":"https://moxiemortgage.com/#website","url":"https://moxiemortgage.com/","name":"Moxie Mortgage","publisher":{"@id":"https://moxiemortgage.com/#org"}},"about":{"@id":"https://moxiemortgage.com/#org"},"inLanguage":"en-US","breadcrumb":{"@id":"https://moxiemortgage.com/physician-loans-hawaii#breadcrumb"},"primaryImageOfPage":"https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/hawaii-hero-1400.webp","dateModified":"2026-12-06","speakable":{"@type":"SpeakableSpecification","cssSelector":[".mx-h1",".mx-lede",".mx-speak"]}},{"@type":"BreadcrumbList","@id":"https://moxiemortgage.com/physician-loans-hawaii#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moxiemortgage.com/"},{"@type":"ListItem","position":2,"name":"Loan options","item":"https://moxiemortgage.com/loanoptions"},{"@type":"ListItem","position":3,"name":"Physician loans in Hawaii","item":"https://moxiemortgage.com/physician-loans-hawaii"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Who qualifies for a physician loan in Hawaii?","acceptedAnswer":{"@type":"Answer","text":"Most programs accept MD and DO physicians and DDS and DMD dentists, including residents and fellows. Some lenders also include podiatrists (DPM), optometrists (OD), veterinarians (DVM), pharmacists (PharmD) and nurse anesthetists (CRNA). The home has to be your primary residence, and you'll need to meet the lender's credit score minimum, often 680 to 720 or higher for the lowest down payments."}},{"@type":"Question","name":"Can residents and fellows get a physician loan?","acceptedAnswer":{"@type":"Answer","text":"Yes, many programs are open to residents and fellows. Lenders usually qualify you on your current salary, or on a signed contract for your next position if it starts within their window."}},{"@type":"Question","name":"How much do I need to put down?","acceptedAnswer":{"@type":"Answer","text":"Often 0% to 10%. Many lenders finance 100% up to about $1.5 million to $2 million, depending on your credit score, and 90% to 95% on larger loans. You'll still need money for closing costs and, with some lenders, reserves."}},{"@type":"Question","name":"Do physician loans have PMI?","acceptedAnswer":{"@type":"Answer","text":"No. Physician loans generally don't charge private mortgage insurance, even with less than 20% down. That's the biggest difference from a low down payment conventional loan."}},{"@type":"Question","name":"How are my student loans counted?","acceptedAnswer":{"@type":"Answer","text":"It depends on the lender. Some leave out loans deferred for 12 months or more, some use your documented income-driven repayment amount, and some count a small share of the balance, such as 0.5%. Standard conventional guidelines count a deferred loan at 1% of the balance, which is why a physician program can often qualify you for more."}},{"@type":"Question","name":"Can I close before I start my job in Hawaii?","acceptedAnswer":{"@type":"Answer","text":"Usually, yes. With a fully signed employment contract, many physician programs let you close 60 to 90 days before your start date, and some allow up to 150 days. Conventional loans also accept an offer letter, but your start date has to fall within 90 days after closing."}},{"@type":"Question","name":"Is a physician loan better than a conventional or VA loan?","acceptedAnswer":{"@type":"Answer","text":"Not always. With 20% down, a conventional loan may price better. Veterans with full entitlement can buy with 0% down and no VA loan limit. A physician loan tends to win when you want to keep your cash, skip PMI, or need a loan above the conforming limit. We'll price your options side by side."}},{"@type":"Question","name":"Can I use a physician loan on a leasehold home or condo?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. Each physician program sets its own property rules, and some exclude leasehold homes, condotels or non-warrantable condos. For leasehold, lenders typically want the lease to run at least five years past the end of the loan. Send us the listing early and we'll confirm which programs fit. If the building is non-warrantable, see our non-warrantable condo loans."}},{"@type":"Question","name":"What's the most I can borrow with a physician loan in Hawaii?","acceptedAnswer":{"@type":"Answer","text":"Many programs go to $2 million, and some to $2.5 million or more, usually with a bigger down payment as the loan grows. Your income, debts and credit score set the final number."}},{"@type":"Question","name":"Can I buy in Hawaii before I move from the mainland?","acceptedAnswer":{"@type":"Answer","text":"Yes. Get pre-approved on your contract, tour with a Hawaii agent by video, and time your closing inside your lender's start-date window. Call our Hawaii team at 808.818.5618 to map out your timeline."}}]}]}</script>
+<script>
+(function () {
+  var MX = window.MX || (window.MX = {});
+  if (MX.i18n && MX.i18n.v >= 3) return;   // an older embed's engine is replaced by this newer one
+  var KEY = 'mx_lang', ATTRS = ['aria-label', 'title', 'placeholder', 'alt'];
+  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(l) { try { localStorage.setItem(KEY, l); } catch (e) {} }
+  var q = null; try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  var lang = (q === 'es' || q === 'en') ? q : (saved() === 'es' ? 'es' : 'en');
+  if (q === 'es' || q === 'en') save(lang);
+  function withLang(href) {
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin || /^(mailto|tel):/.test(href)) return null;
+      if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
+      return u.pathname + u.search + u.hash;
+    } catch (e) { return null; }
+  }
+  function links(scope) {
+    (scope || document).querySelectorAll('a[href]').forEach(function (a) {
+      var h = a.getAttribute('href'); if (!h || h.charAt(0) === '#' || a.hasAttribute('data-mx-nolang')) return;
+      var n = withLang(h); if (n !== null && n !== h) a.setAttribute('href', n);
+    });
+  }
+  function apply(scope) {
+    scope = scope || document;
+    scope.querySelectorAll('[data-es]').forEach(function (el) {
+      if (!el.hasAttribute('data-en')) el.setAttribute('data-en', el.innerHTML);
+      el.innerHTML = lang === 'es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
+    });
+    ATTRS.forEach(function (a) {
+      scope.querySelectorAll('[data-es-' + a.replace('aria-label', 'aria') + ']').forEach(function (el) {
+        var k = 'data-es-' + a.replace('aria-label', 'aria'), ke = 'data-en-' + a.replace('aria-label', 'aria');
+        if (!el.hasAttribute(ke)) el.setAttribute(ke, el.getAttribute(a) || '');
+        el.setAttribute(a, lang === 'es' ? el.getAttribute(k) : el.getAttribute(ke));
+      });
+    });
+    links(scope);
+  }
+  // Whole-body swap for page embeds: <template data-mx-es> holds the Spanish markup for that root.
+  function swap(root) {
+    var t = root && root.querySelector('template[data-mx-es]');
+    if (!t) return false;
+    var host = root.querySelector('[data-mx-body]');
+    if (!host) return false;
+    if (!host.__en) host.__en = host.innerHTML;
+    host.innerHTML = lang === 'es' ? t.innerHTML : host.__en;
+    return true;
+  }
+
+  // ---- dictionary translation: swaps text nodes / attributes in place, so every listener, form and calculator keeps working.
+  // D = { t: { "English text": "Spanish text", ... }, r: [ ["^regex source$", "Spanish with $1"], ... ] }
+  var REGS = [], TATTR = ['placeholder', 'aria-label', 'title', 'alt'];
+  var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, NOSCRIPT: 1, TEMPLATE: 1, CODE: 1 };
+  function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
+  function look(reg, raw) {
+    var k = norm(raw); if (!k) return null;
+    var v = reg.t[k]; if (v != null) return v;
+    for (var i = 0; i < reg.rx.length; i++) { if (reg.rx[i][0].test(k)) return k.replace(reg.rx[i][0], reg.rx[i][1]); }
+    return null;
+  }
+  function skipEl(el) { for (; el && el !== document; el = el.parentNode) { if (el.nodeType === 1 && (SKIP[el.tagName] || el.hasAttribute('data-mx-noi18n'))) return true; } return false; }
+  function doText(reg, n) {
+    if (lang === 'es') {
+      var cur = n.nodeValue;
+      if (n.__mxEs != null && cur === n.__mxEs) return;
+      var es = look(reg, cur); if (es == null) return;
+      n.__mxEn = cur; var m = cur.match(/^(\s*)[\s\S]*?(\s*)$/);
+      n.__mxEs = m[1] + es + m[2]; n.nodeValue = n.__mxEs;
+    } else if (n.__mxEn != null) {
+      if (n.nodeValue === n.__mxEs) n.nodeValue = n.__mxEn;
+      n.__mxEn = n.__mxEs = null;
+    }
+  }
+  function doAttrs(reg, el) {
+    var list = TATTR.slice(); if (el.tagName === 'INPUT' && /^(submit|button)$/i.test(el.type)) list.push('value');
+    for (var i = 0; i < list.length; i++) {
+      var a = list[i]; if (!el.hasAttribute(a) || el.hasAttribute('data-es-' + a.replace('aria-label', 'aria'))) continue;
+      var store = el.__mxA || (el.__mxA = {}), cur = el.getAttribute(a);
+      if (lang === 'es') {
+        if (store[a] && cur === store[a].es) continue;
+        var es = look(reg, cur); if (es == null) continue;
+        store[a] = { en: cur, es: es }; el.setAttribute(a, es);
+      } else if (store[a]) { if (cur === store[a].es) el.setAttribute(a, store[a].en); delete store[a]; }
+    }
+  }
+  function walk(reg, node) {
+    if (node.nodeType === 3) { if (!skipEl(node.parentNode)) doText(reg, node); return; }
+    if (node.nodeType !== 1 || SKIP[node.tagName] || node.hasAttribute('data-mx-noi18n')) return;
+    doAttrs(reg, node);
+    if (node.tagName === 'TEMPLATE') return;
+    var tw = document.createTreeWalker(node, 5, null), n;
+    while ((n = tw.nextNode())) {
+      if (n.nodeType === 1) { if (SKIP[n.tagName] || n.hasAttribute('data-mx-noi18n')) continue; doAttrs(reg, n); }
+      else if (!skipEl(n.parentNode)) doText(reg, n);
+    }
+  }
+  function run(reg) {
+    reg.busy = true; walk(reg, reg.root); reg.busy = false;
+    if (lang === 'es' && !reg.obs && window.MutationObserver) {
+      reg.obs = new MutationObserver(function (ms) {
+        if (reg.busy || lang !== 'es') return; reg.busy = true;
+        ms.forEach(function (m) {
+          if (m.type === 'characterData') doText(reg, m.target);
+          else if (m.type === 'attributes') doAttrs(reg, m.target);
+          else m.addedNodes.forEach(function (x) { walk(reg, x); });
+        });
+        reg.busy = false;
+      });
+      reg.obs.observe(reg.root, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: TATTR.concat('value') });
+    }
+  }
+  function dict(root, D) {
+    if (!root || !D) return;
+    var rx = (D.r || []).map(function (p) { return [new RegExp(p[0]), p[1]]; });
+    var t = {}; for (var k in D.t) if (Object.prototype.hasOwnProperty.call(D.t, k)) t[norm(k)] = D.t[k];
+    var reg = { root: root, t: t, rx: rx }; REGS.push(reg); run(reg); return reg;
+  }
+  // lazy dictionaries: English visitors never download them; Spanish visitors fetch once (cached by the CDN)
+  var PEND = [];
+  function fire(root) { try { document.dispatchEvent(new CustomEvent('mx:lang', { detail: { lang: lang, root: root } })); } catch (e) {} }
+  function fetchDict(p) {
+    if (p.state) return; p.state = 'loading';
+    if (lang === 'es') p.root.classList.add('mx-es-wait');
+    var done = function () { p.root.classList.remove('mx-es-wait'); };
+    var t = setTimeout(done, 2500);
+    fetch(p.url).then(function (r) { return r.json(); }).then(function (D) {
+      p.state = 'ok'; dict(p.root, D); clearTimeout(t); done(); fire(p.root);
+    }).catch(function () { p.state = null; clearTimeout(t); done(); });
+  }
+  function load(root, url) {
+    if (!root || !url) return;
+    var p = { root: root, url: url }; PEND.push(p);
+    if (lang === 'es') fetchDict(p);
+  }
+  // translate / un-translate a single string with the page dictionaries (for scripts that rebuild text themselves)
+  function lookAny(s) { for (var i = 0; i < REGS.length; i++) { var v = look(REGS[i], s); if (v != null) return v; } return null; }
+  function rev(s) {
+    var k = norm(s);
+    for (var i = 0; i < REGS.length; i++) {
+      var r = REGS[i]; if (!r.rv) { r.rv = {}; for (var e in r.t) r.rv[norm(r.t[e])] = e; }
+      if (r.rv[k] != null) return r.rv[k];
+    }
+    return null;
+  }
+  function syncUrl() {
+    try {
+      var u = new URL(location.href);
+      if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
+      if (u.href !== location.href) history.replaceState(history.state, '', u.href);
+    } catch (e) {}
+  }
+  MX.i18n = {
+    v: 3,
+    get lang() { return lang; },
+    t: function (en, es) { return lang === 'es' ? es : en; },
+    apply: apply, swap: swap, links: links, dict: dict, load: load,
+    text: function (en) { return lang === 'es' ? (lookAny(en) || en) : en; },
+    en: function (s) { return rev(s) || s; },
+    set: function (l) {
+      l = l === 'es' ? 'es' : 'en'; if (l === lang) return;
+      lang = l; save(l); syncUrl(); document.documentElement.lang = l === 'es' ? 'es' : 'en-US';
+      apply(document);
+      REGS.forEach(run); PEND.forEach(function (p) { if (l === 'es') fetchDict(p); });
+      try { document.dispatchEvent(new CustomEvent('mx:lang', { detail: { lang: l } })); } catch (e) {}
+      if (MX.track) MX.track('language_switch', { lang: l });
+    }
+  };
+  syncUrl();
+  if (lang === 'es') document.documentElement.lang = 'es';
+  function ready() { apply(document); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+(function () {
+var MX = window.MX || (window.MX = {});
+MX.store = {
+  get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  del: function (k) { try { localStorage.removeItem(k); } catch (e) {} },
+  sget: function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+  sset: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+};
+MX.track = function (name, data) {
+  var p = Object.assign({ event: name }, data || {});
+  window.dataLayer = window.dataLayer || []; window.dataLayer.push(p);
+  /* send to Moxie's own GA4 property (G-QK728GG22P); without send_to, Lofty's gtag routes events to its own property only */
+  if (typeof window.gtag === 'function') window.gtag('event', name, Object.assign({}, data || {}, { send_to: 'G-QK728GG22P' }));
+};
+MX.fullBleed = function (root) {
+  function fit() {
+    for (var el = root.parentElement; el && el !== document.body; el = el.parentElement) {
+      var cs = getComputedStyle(el);
+      if (/(hidden|clip)/.test(cs.overflowX + cs.overflow)) { el.style.overflow = 'visible'; el.style.overflowX = 'visible'; }
+    }
+    root.style.marginLeft = '0px'; root.style.width = 'auto'; root.style.maxWidth = 'none';
+    var left = root.getBoundingClientRect().left;
+    root.style.width = document.documentElement.clientWidth + 'px';
+    root.style.marginLeft = (-left) + 'px';
+  }
+  fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  document.documentElement.style.overflowX = 'hidden';
+};
+MX.visitor = function () {
+  var qs = new URLSearchParams(location.search), S = MX.store;
+  var override = (qs.get('hero') || '').toLowerCase();
+  if (override === 'reset') { S.del('mx_visits'); S.del('mx_ab'); override = ''; }
+  var visits = parseInt(S.get('mx_visits') || '0', 10);
+  if (!S.sget('mx_counted')) { visits += 1; S.set('mx_visits', String(visits)); S.sset('mx_counted', '1'); }
+  return { qs: qs, override: override, returning: override === 'returning' || (override !== 'default' && override !== 'hawaii' && visits > 1) };
+};
+MX.region = function (qs, override, cb) {
+  if (override === 'hawaii' || (qs.get('geo') || '').toUpperCase() === 'HI') return cb(true);
+  if (override === 'default') return cb(false);
+  try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Pacific/Honolulu') return cb(true); } catch (e) {}
+  var cached = MX.store.sget('mx_region');
+  if (cached !== null) return cb(/^hawaii$/i.test(cached));
+  var done = false;
+  var finish = function (r) { if (done) return; done = true; MX.store.sset('mx_region', r || ''); cb(/^hawaii$/i.test(r || '')); };
+  setTimeout(function () { finish(''); }, 2500);
+  fetch('https://get.geojs.io/v1/ip/geo.json').then(function (r) { return r.json(); })
+    .then(function (d) { finish(d && d.region); })
+    .catch(function () {
+      fetch('https://ipapi.co/json/').then(function (r) { return r.json(); })
+        .then(function (d) { finish(d && d.region); }).catch(function () { finish(''); });
+    });
+};
+MX.applyHero = function (root, v) {
+  Object.keys(v).forEach(function (k) {
+    var el = root.querySelector('[data-mx="' + k + '"]');
+    if (!el) return;
+    if (k === 'img') { el.srcset = v.img.srcset; el.src = v.img.src; el.alt = v.img.alt; }
+    else if (k === 'cta2') { el.textContent = v.cta2.text; el.href = v.cta2.href; }
+    else if (k === 'cta') { el.textContent = v.cta.text; el.href = v.cta.href; }
+    else if (k === 'dag') { el.hidden = !v.dag; }
+    else el.textContent = v[k];
+  });
+};
+var root = document.getElementById('mx-physician');
+MX.fullBleed(root);
+MX.i18n.load(root, 'https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@a17dd41/website/es/mx-physician.json');
+
+var PAGE = 'physician-loans-hawaii';
+root.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a'); if (!a || !root.contains(a)) return;
+  if (a.hasAttribute('data-cta')) MX.track('cta_click', { page: PAGE, position: a.getAttribute('data-cta'), cta: a.textContent.trim() });
+  else if (a.hasAttribute('data-call')) MX.track('call_click', { page: PAGE, position: a.getAttribute('data-call'), phone: a.getAttribute('href').replace('tel:', '') });
+});
+root.querySelectorAll('.mx-faq details').forEach(function (d) {
+  d.addEventListener('toggle', function () { if (d.open) MX.track('faq_open', { page: PAGE, question: d.querySelector('h3').textContent }); });
+});
+// Hawaii line is this page's default; visitors outside Hawaii also see the main line.
+var V = MX.visitor();
+MX.region(V.qs, V.override, function (hi) {
+  root.querySelectorAll('[data-mx-mainland]').forEach(function (el) { el.hidden = !!hi; });
+});
+})();
+</script>

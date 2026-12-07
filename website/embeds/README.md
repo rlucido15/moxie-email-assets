@@ -7,7 +7,8 @@ Five paste-in blocks: one per page plus a shared footer. Each is self-contained 
 | `moxie-buy-embed.html` | /buy | ~37 KB |
 | `moxie-refinance-embed.html` | /refinance | ~29 KB |
 | `moxie-products-embed.html` | /products | ~38 KB |
-| `moxie-faqs-embed.html` | /faqs | ~101 KB (all 100 Q&As + FAQ schema) |
+| `moxie-faqs-embed.html` | /faqs | ~101 KB (all 101 Q&As + FAQ schema) |
+| `moxie-physician-hawaii-embed.html` | /physician-loans-hawaii | ~60 KB (Hawaii physician loans; Spanish via es/mx-physician.json) |
 | `moxie-footer-embed.html` | bottom of every page | ~4 KB |
 
 ## Before you start
