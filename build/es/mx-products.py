@@ -5,7 +5,7 @@ T = {
  "Physician Loan": "Préstamo para médicos",
  "As low as 0% down": "Desde 0% de pago inicial",
  "Physicians, dentists, residents and fellows": "Médicos, dentistas, residentes y fellows",
- "Buy with little or no money down and no PMI, qualify on a signed employment contract before you start, and get more flexible treatment of student loans and higher loan amounts.": "Compra con poco o nada de pago inicial y sin PMI, califica con un contrato de trabajo firmado antes de empezar y obtén un trato más flexible de los préstamos estudiantiles y montos más altos.",
+ "Buy a primary home with as little as 0% down and no PMI, borrow up to $2 million, and qualify on a signed employment contract up to 150 days before you start.": "Compra tu residencia principal con tan solo 0% de pago inicial y sin PMI, pide hasta $2 millones y califica con un contrato de trabajo firmado hasta 150 días antes de empezar.",
 
     "Home loan options to fit your future": "Opciones de préstamo hipotecario para tu futuro",
     "From first-time homebuyer programs to self-employed bank statement loans, we provide the expert guidance and diverse loan options you need to secure your home with confidence.": "Desde programas para compradores de primera vez hasta préstamos con estados de cuenta bancarios para trabajadores independientes, te damos la orientación experta y las opciones de préstamo que necesitas para conseguir tu casa con confianza.",

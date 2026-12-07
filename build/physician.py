@@ -9,7 +9,7 @@ from common import *
 PAGE = "physician-loans-hawaii"
 PATH = "/" + PAGE
 TITLE = "Physician Loans in Hawaii: Doctor Home Loans | Moxie"
-DESC = ("Hawaii physician and doctor home loans with 0–10% down, no PMI and closing on your signed contract. "
+DESC = ("Hawaii physician and doctor home loans with 0–5% down, no PMI and closing on your signed contract. "
         "See 2027 county limits. Call 808.818.5618.")
 STORY = "/blog/nominated-for-hawaii-s-doctor-of-the-year-we-helped-her-make-hawaii-home"
 HCDN, HCDN_M = "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/", "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@f1af2af/website/"
@@ -60,7 +60,7 @@ EXTRA_CSS = r"""
 .mxp tbody th{font-weight:700}
 .mxp tr.mx-hl th,.mxp tr.mx-hl td{background:#EAF7FA}
 .mx-src{font-size:13px;color:var(--muted);margin-top:12px !important}
-.mx-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:32px}
+.mx-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:32px}
 .mx-points h3{font-size:20px;font-weight:700;margin-bottom:6px !important}
 .mx-points p{color:var(--muted);font-size:16px}
 .mx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px !important}
@@ -97,30 +97,32 @@ money = lambda n: "${:,.0f}".format(n)
 
 FAQS = [
  ("Who qualifies for a physician loan in Hawaii?",
-  "<p>Most programs accept MD and DO physicians and DDS and DMD dentists, including residents and fellows. Some lenders also include podiatrists (DPM), optometrists (OD), veterinarians (DVM), pharmacists (PharmD) and nurse anesthetists (CRNA).</p>"
-  "<p>The home has to be your primary residence, and you'll need to meet the lender's credit score minimum, often 680 to 720 or higher for the lowest down payments.</p>"),
+  "<p>Our physician programs accept MD and DO physicians, DDS and DMD dentists, pharmacists (PharmD), podiatrists (DPM), veterinarians (DVM), nurse anesthetists (CRNA) and nurse practitioners, plus residents, fellows and interns with one of those degrees. One program also accepts optometrists (OD) and physician assistants (PA). Chiropractors aren't eligible.</p>"
+  "<p>The home has to be a one-unit primary residence, and you'll need a credit score of at least 680.</p>"),
  ("Can residents and fellows get a physician loan?",
-  "<p>Yes, many programs are open to residents and fellows. Lenders usually qualify you on your current salary, or on a signed contract for your next position if it starts within their window.</p>"),
+  "<p>Yes. Residents, fellows and interns with an eligible degree can qualify on their current salary or on a signed contract for their next position. A housing allowance paid to you in cash can count as income.</p>"
+  "<p>Residents and fellows can also leave deferred student loans out of their debt-to-income ratio.</p>"),
  ("How much do I need to put down?",
-  "<p>Often 0% to 10%. Many lenders finance 100% up to about $1.5 million to $2 million, depending on your credit score, and 90% to 95% on larger loans. You'll still need money for closing costs and, with some lenders, reserves.</p>"),
+  "<p>As little as 0%. You can finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 or higher, and 95% up to $2 million. Gifts from family can cover the full down payment and closing costs.</p>"
+  "<p>Depending on your loan size, you may need a few months of payments in reserve.</p>"),
  ("Do physician loans have PMI?",
-  "<p>No. Physician loans generally don't charge private mortgage insurance, even with less than 20% down. That's the biggest difference from a low down payment conventional loan.</p>"),
+  "<p>No. Our physician loans don't require mortgage insurance, even with 0% down. That's the biggest difference from a low down payment conventional loan.</p>"),
  ("How are my student loans counted?",
-  "<p>It depends on the lender. Some leave out loans deferred for 12 months or more, some use your documented income-driven repayment amount, and some count a small share of the balance, such as 0.5%.</p>"
-  "<p>Standard conventional guidelines count a deferred loan at 1% of the balance, which is why a physician program can often qualify you for more.</p>"),
+  "<p>If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be left out of your debt-to-income ratio.</p>"
+  "<p>Otherwise, we use the payment on your credit report or your documented income-driven repayment amount. A deferred loan with no payment counts at 1% of the balance or a fully amortizing payment.</p>"),
  ("Can I close before I start my job in Hawaii?",
-  "<p>Usually, yes. With a fully signed employment contract, many physician programs let you close 60 to 90 days before your start date, and some allow up to 150 days.</p>"
+  "<p>Yes. With a fully signed employment contract or offer letter, your start date can be up to 150 days after closing, or 60 days if you're a 1099 contractor. You'll need reserves to cover each month's payment between closing and your start date.</p>"
   "<p>Conventional loans also accept an offer letter, but your start date has to fall within 90 days after closing.</p>"),
  ("Is a physician loan better than a conventional or VA loan?",
   "<p>Not always. With 20% down, a conventional loan may price better. Veterans with full entitlement can buy with 0% down and no VA loan limit.</p>"
   "<p>A physician loan tends to win when you want to keep your cash, skip PMI, or need a loan above the conforming limit. We'll price your options side by side.</p>"),
  ("Can I use a physician loan on a leasehold home or condo?",
-  "<p>Sometimes. Each physician program sets its own property rules, and some exclude leasehold homes, condotels or non-warrantable condos. For leasehold, lenders typically want the lease to run at least five years past the end of the loan.</p>"
+  "<p>Sometimes. Condos must be Fannie Mae warrantable; condotels and non-warrantable condos aren't eligible. One of our physician programs can finance leasehold when the lease runs at least five years past the end of the loan, and the other doesn't lend on leasehold. On Hawaii Island, homes in lava zones 1 and 2 aren't eligible.</p>"
   "<p>Send us the listing early and we'll confirm which programs fit. If the building is non-warrantable, see our <a href=\"/nonwarrantable\">non-warrantable condo loans</a>.</p>"),
  ("What's the most I can borrow with a physician loan in Hawaii?",
-  "<p>Many programs go to $2 million, and some to $2.5 million or more, usually with a bigger down payment as the loan grows. Your income, debts and credit score set the final number.</p>"),
+  "<p>$2 million. You can borrow that with 0% down if your credit score is 720 or higher, or with 5% down at 680. Your debt-to-income ratio can go up to 50%, or 45% with less than 5% down.</p>"),
  ("Can I buy in Hawaii before I move from the mainland?",
-  "<p>Yes. Get pre-approved on your contract, tour with a Hawaii agent by video, and time your closing inside your lender's start-date window. Call our Hawaii team at 808.818.5618 to map out your timeline.</p>"),
+  "<p>Yes. Get pre-approved on your contract, tour with a Hawaii agent by video, and close up to 150 days before your start date. Call our Hawaii team at 808.818.5618 to map out your timeline.</p>"),
 ]
 
 def plain(s):
@@ -136,8 +138,8 @@ rows = ''.join(
     f'<td>{money(med)}</td><td>{money(med * 0.2)}</td><td>{money(lim)}</td></tr>' for isl, cty, med, lim in MEDIANS)
 
 CMP = [
- ("Physician loan", True, "0%–10%, by lender and loan size", "None",
-  "Flexible: deferred loans may be left out or counted at a reduced amount", "Commonly up to $2M–$2.5M"),
+ ("Physician loan", True, "0% up to $1.5M (680+) or $2M (720+); 5% up to $2M", "None",
+  "Residents and fellows: deferred loans can be left out. Others: income-driven payment or 1% of the balance", "Up to $2M"),
  ("Conventional", False, "As little as 3%", "PMI if under 20% down",
   "Payment on your credit report; deferred loans count at 1% of the balance or a full payment", "Up to $1,283,100 ($1,299,500 in Maui County)"),
  ("VA", False, "0%", "None; one-time funding fee of 2.15% on first use with under 5% down",
@@ -161,11 +163,11 @@ body = f"""
       <p class="mx-lede mx-rise mx-d2">Buy your island home with as little as 0% down and no PMI, and close on your signed contract before your first day.</p>
       <div class="mx-btns mx-rise mx-d2">{cta('hero', 'Get pre-approved')}{call('hero')}</div>
       <ul class="mx-stats mx-rise mx-d2">
-        <li><strong>0%–10%</strong><span>Typical down payment</span></li>
+        <li><strong>0%–5%</strong><span>Down payment</span></li>
         <li><strong>$0</strong><span>Monthly PMI</span></li>
         <li><strong>150 days</strong><span>Close up to this early</span></li>
       </ul>
-      <p class="mx-note">Typical terms across lenders. Yours depend on your credit, loan size and lender.</p>
+      <p class="mx-note">Program terms as of December 2026. Yours depend on your credit, loan size and profession.</p>
     </div>
     <div class="mx-hero-media mx-fade">
       <div class="mx-photo">{img}</div>
@@ -183,14 +185,16 @@ body = f"""
       <p>That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
     </div>
     <div class="mx-box">
-      <h3>Who usually qualifies</h3>
+      <h3>Who qualifies</h3>
       <ul class="mx-dlist">
         <li><span class="mx-ck">{ICON['check']}</span><span>MD and DO physicians</span></li>
         <li><span class="mx-ck">{ICON['check']}</span><span>DDS and DMD dentists</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>Residents and fellows, with many lenders</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>With some programs: DPM, OD, DVM, PharmD and CRNA</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Pharmacists, podiatrists and veterinarians</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Nurse anesthetists and nurse practitioners</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Optometrists and physician assistants, with one program</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Residents, fellows and interns with an eligible degree</span></li>
       </ul>
-      <p class="mx-note">Each lender sets its own list of eligible degrees, so ask us about yours.</p>
+      <p class="mx-note">At least one borrower whose income qualifies must hold the degree and be in active practice or under contract. Chiropractors aren't eligible.</p>
     </div>
   </div>
 </section>
@@ -198,15 +202,15 @@ body = f"""
 <section class="mx-sec" aria-labelledby="mxd-feat">
   <div class="mx-wrap">
     <div class="mx-head">
-      <div><p class="mx-eyebrow">Typical features</p><h2 id="mxd-feat" class="mx-h2">What physician loans usually offer</h2></div>
-      <p class="mx-muted">Ranges come from lenders' published guidelines as of December 2026. Terms change often, so we'll confirm today's options for you.{confirm("current physician loan tiers available through Moxie's wholesale lenders")}</p>
+      <div><p class="mx-eyebrow">Program features</p><h2 id="mxd-feat" class="mx-h2">What our physician loans offer</h2></div>
+      <p class="mx-muted">Terms of the physician loan programs available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.</p>
     </div>
     <div class="mx-feat">
-      <article class="mx-card"><span class="mx-ico">{ICON['home']}</span><h3>Little or nothing down</h3><p>Many programs finance up to 100% on loans of $1.5M to $2M for credit scores of 680–720 and up, and about 90%–95% on larger loans up to $2M–$2.5M.</p></article>
+      <article class="mx-card"><span class="mx-ico">{ICON['home']}</span><h3>Little or nothing down</h3><p>Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.</p></article>
       <article class="mx-card"><span class="mx-ico">{ICON['shield']}</span><h3>No PMI</h3><p>No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.</p></article>
-      <article class="mx-card"><span class="mx-ico">{ICO['cap']}</span><h3>Student loans, counted fairly</h3><p>Depending on the lender, loans deferred 12+ months may be left out of your debt-to-income ratio, your documented income-driven payment may be used, or a small share of the balance, such as 0.5%, is counted.</p></article>
-      <article class="mx-card"><span class="mx-ico">{ICO['doc']}</span><h3>Close before you start</h3><p>Qualify with a fully signed employment contract and close before day one: commonly 60–90 days ahead, and up to 150 days with some lenders.</p></article>
-      <article class="mx-card"><span class="mx-ico">{ICO['up']}</span><h3>Bigger loan amounts</h3><p>Loan amounts commonly reach $2M or more, well past Hawaii's 2027 conforming limit of $1,283,100, without the 10%–20% down most jumbo loans ask for.</p></article>
+      <article class="mx-card"><span class="mx-ico">{ICO['cap']}</span><h3>Student loans, counted fairly</h3><p>Residents and fellows can leave deferred, forbearance and $0 income-driven student loans out of their debt-to-income ratio. Attendings can use their documented income-driven payment.</p></article>
+      <article class="mx-card"><span class="mx-ico">{ICO['doc']}</span><h3>Close before you start</h3><p>Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.</p></article>
+      <article class="mx-card"><span class="mx-ico">{ICO['up']}</span><h3>Bigger loan amounts</h3><p>Borrow up to $2 million, well past Hawaii's 2027 conforming limit of $1,283,100, with debt-to-income ratios up to 50% and without the 10%–20% down most jumbo loans ask for.</p></article>
       <article class="mx-card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3>See what you qualify for</h3><p style="color:#C9D6DF">Send us your contract and we'll show you every physician program that fits, side by side.</p><div class="mx-btns" style="margin-top:auto">{cta('features', 'Get pre-approved')}</div></article>
     </div>
   </div>
@@ -226,9 +230,10 @@ body = f"""
     </div>
     <p class="mx-src">Sources: Honolulu Board of REALTORS (Oahu), REALTORS Association of Maui, Title Guaranty (Kauai), Hawaii Information Service (Hawaii Island) and FHFA 2027 conforming loan limits.</p>
     <div class="mx-points">
-      <div><h3>Keep your cash</h3><p>On Oahu, 20% down on the median home is $230,000 before closing costs. A physician loan can bring that to between $0 and $115,000, with no PMI.</p></div>
+      <div><h3>Keep your cash</h3><p>On Oahu, 20% down on the median home is $230,000 before closing costs. A physician loan can bring that to $0, or $57,500 at 5% down, with no PMI.</p></div>
       <div><h3>Go past the conforming limit</h3><p>Fannie Mae and Freddie Mac cap one-unit loans at $1,283,100 in Honolulu, Kauai and Hawaii counties and $1,299,500 in Maui County for 2027. Kauai's October median, $1.3 million, is already above it.</p></div>
       <div><h3>Budget for island costs</h3><p>Condo HOA dues, ground rent on leasehold homes and hurricane or flood insurance all count toward your debt-to-income ratio.</p></div>
+      <div><h3>Check the lava zone</h3><p>On Hawaii Island, our physician programs can't finance homes in lava zones 1 and 2, so check the zone before you write an offer.</p></div>
     </div>
 
     <h3 class="mx-h2" style="font-size:clamp(24px,2.6vw,32px);margin-top:64px !important">Buying from the mainland before you move</h3>
@@ -265,7 +270,7 @@ body = f"""
       <article class="mx-card"><span class="mx-tag">Fee simple</span><h3>You own the land and the home</h3><p>No end date and no ground rent. This is how most mainland homes are owned, and every loan type works with it.</p></article>
       <article class="mx-card"><span class="mx-tag">Leasehold</span><h3>You own the home, not the land</h3><p>You lease the land for a set term. Hawaii residential leases often run 40 to 60 years, with rent fixed for the first 20 to 30 before it's renegotiated. Leasehold units often list for less than similar fee simple ones.</p></article>
     </div>
-    <div class="mx-callout"><p><strong>Check the years left on the lease.</strong> Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. Physician programs set their own rules, and some don't lend on leasehold at all, so send us the listing before you write an offer.</p></div>
+    <div class="mx-callout"><p><strong>Check the years left on the lease.</strong> Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. One of our physician programs follows that rule; the other doesn't lend on leasehold at all. Condos must be warrantable, and condotels aren't eligible, so send us the listing before you write an offer.</p></div>
   </div>
 </section>
 
@@ -291,7 +296,7 @@ body = f"""
     <p class="mx-eyebrow">Why Moxie</p>
     <h2 id="mxd-why" class="mx-h2" style="margin-bottom:28px !important">Why use a broker for a physician loan</h2>
     <div class="mx-grid">
-      <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>More than one rulebook</h3><p>Physician programs differ on degrees, student loans, start dates and leasehold. As a broker, we compare programs from the wholesale lenders we work with instead of offering one bank's version.{confirm("number of wholesale lenders with physician programs")}</p></div>
+      <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>Matched to the right program</h3><p>Our physician programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.</p></div>
       <div class="mx-card"><span class="mx-ico">{ICON['pct']}</span><h3>Wholesale pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.{DAG}</p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
       <div class="mx-card"><span class="mx-ico">{ICO['phone']}</span><h3>A Hawaii team</h3><p>Talk to our Hawaii loan team at 808.818.5618 or aloha@moxiemortgage.com. Moxie serves 51 states and territories, so we can help with a mainland home too.</p><a class="mx-more" href="mailto:aloha@moxiemortgage.com">Email our Hawaii team →</a></div>
     </div>
@@ -321,7 +326,7 @@ body = f"""
     </div>
     <div class="mx-fineprint mx-fine">
       <p>{DAG} Moxie Mortgage's 30-year fixed rates averaged 0.688% lower than Rocket Mortgage's across 98 weeks from April 2024 to November 2026, comparing the same scenario each week: a $275,000 loan, 740 credit score and 80% loan-to-value. Your rate depends on your credit, loan and market conditions. <a href="/rate-study">See the full rate study</a>.</p>
-      <p>Program terms are typical ranges from lenders' published guidelines as of December 2026 and can change. Median prices are for October 2026. This is not a commitment to lend; all loans are subject to credit approval.</p>
+      <p>Program terms reflect the physician loan programs available through Moxie as of December 2026 and can change. Physician loans are for one-unit primary residences, for purchases and rate-and-term refinances. Median prices are for October 2026. This is not a commitment to lend; all loans are subject to credit approval.</p>
       <p>Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.</p>
     </div>
   </div>
