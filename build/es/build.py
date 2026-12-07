@@ -7,6 +7,7 @@ PAGES = {  # page root id -> (extracted source json, page file whose keys are al
     'mx-stories': ('moxie-client-success-embed', 'mx-stories'), 'mx-calc-hub': ('moxie-calculators-embed', 'calc-pages'),
     'mx-calc-mortgage': ('moxie-calc-mortgage-embed', 'calc-pages'), 'mx-calc-afford': ('moxie-calc-affordability-embed', 'calc-pages'),
     'mx-calc-rentbuy': ('moxie-calc-rentvsbuy-embed', 'calc-pages'), 'mx-ad': ('moxie-area-director-embed', 'mx-ad'), 'mx-lo': ('moxie-loan-officer-embed', 'mx-lo'),
+    'mx-physician': ('moxie-physician-hawaii-embed', 'mx-physician'),
     # calculator apps (inside the calculator pages' frames): their own file is used whole
     'app-afford': ('app-afford', 'app-afford'), 'app-rentbuy': ('app-rentbuy', 'app-rentbuy'), 'app-mortgage': (None, 'app-mortgage'), 'heloc': (None, 'heloc'),
 }

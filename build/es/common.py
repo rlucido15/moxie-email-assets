@@ -63,3 +63,23 @@ R = [
     [r"^Call (\d{3}\.\d{3}\.\d{4})$", r"Llama al $1"],
     [r"^Call (\(\d{3}\) \d{3}-\d{4})$", r"Llama al $1"],
 ]
+# Fallback reviews shown before the review library loads (buy, home, about). The library itself carries text_es.
+T.update({
+    "“They held our hand every step of the way, explaining every detail with patience and clarity. Thank you, Moxie Mortgage, for making our dream of homeownership a reality!”":
+        "“Nos llevaron de la mano en cada paso, explicándonos cada detalle con paciencia y claridad. ¡Gracias, Moxie Mortgage, por hacer realidad nuestro sueño de tener casa propia!”",
+    "“Calvin made what is usually a stressful process completely seamless. His professionalism, transparency, and attention to detail gave me complete confidence that I was in the best hands.”":
+        "“Calvin convirtió lo que normalmente es un proceso estresante en algo completamente sencillo. Su profesionalismo, transparencia y atención al detalle me dieron total confianza de que estaba en las mejores manos.”",
+    "“Alex Salomons of Moxie Mortgage was great to work with. She was very patient and helpful, guided us through the entire process, provided options, and answered all our questions.”":
+        "“Fue genial trabajar con Alex Salomons de Moxie Mortgage. Fue muy paciente y servicial, nos guio en todo el proceso, nos dio opciones y respondió todas nuestras preguntas.”",
+    "“Robert and his team provided a speedy and FLAWLESS execution in our loan process. We cannot be more grateful for being referred to Robert and look forward to working with the Moxie team again in the future! Mahalo!”":
+        "“Robert y su equipo hicieron una ejecución rápida e IMPECABLE de nuestro proceso de préstamo. ¡No podríamos estar más agradecidos de que nos refirieran con Robert y esperamos volver a trabajar con el equipo de Moxie en el futuro! ¡Mahalo!”",
+    "“Working with Calvin and the team at Moxie Mortgage was an absolute pleasure from start to finish. Calvin made what is usually a stressful process completely seamless.”":
+        "“Trabajar con Calvin y el equipo de Moxie Mortgage fue un verdadero placer de principio a fin. Calvin convirtió lo que normalmente es un proceso estresante en algo completamente sencillo.”",
+    "“We recently closed on a HELOC with Moxie Mortgage and could not have been happier with the entire experience!! Our loan officer, Alex, went above and beyond to ensure a smooth and seamless process from start to finish.”":
+        "“¡¡Hace poco cerramos una línea de crédito sobre el valor de nuestra casa (HELOC) con Moxie Mortgage y no podríamos estar más contentos con toda la experiencia!! Nuestra oficial de préstamos, Alex, hizo más de lo esperado para asegurar un proceso fácil y sin contratiempos de principio a fin.”",
+    "“Robert and team did amazing! As a first-time homebuyer, each step of the way I was met with knowledge, quick responses, questions answered and an accurate timeline to make sure I would close in a timely manner.”":
+        "“¡Robert y su equipo hicieron un trabajo increíble! Como comprador de vivienda por primera vez, en cada paso recibí conocimiento, respuestas rápidas, respuestas a mis preguntas y un calendario preciso para asegurar que cerrara a tiempo.”",
+    "“Robert at Moxie Mortgage was incredible! He went above and beyond, pulling out all the stops to make sure our deal got done. He was responsive, solution-oriented, and truly fought for us every step of the way.”":
+        "“¡Robert de Moxie Mortgage fue increíble! Hizo más de lo esperado y no escatimó esfuerzos para asegurar que nuestro trato se cerrara. Respondió rápido, se enfocó en soluciones y realmente luchó por nosotros en cada paso.”",
+    "5 out of 5 stars": "5 de 5 estrellas",
+})

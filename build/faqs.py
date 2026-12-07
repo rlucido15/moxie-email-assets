@@ -12,7 +12,9 @@ def ans_html(blocks):
         cur, kind = [], None
     for b in blocks:
         if b['k'] == 'p':
-            flush(); out.append(f'<p>{esc(b["t"])}</p>')
+            t = esc(b["t"])
+            if 'link' in b: t = t.replace('{link}', f'<a href="{b["link"]["href"]}">{esc(b["link"]["t"])}</a>')
+            flush(); out.append(f'<p>{t}</p>')
         else:
             if kind and kind != b['k']: flush()
             kind = b['k']; cur.append(b['t'])
@@ -22,7 +24,8 @@ def ans_html(blocks):
 def ans_text(blocks):
     parts = []
     for b in blocks:
-        parts.append(b['t'] if b['k'] == 'p' else '• ' + b['t'])
+        t = b['t'].replace('{link}', b['link']['t']) if 'link' in b else b['t']
+        parts.append(t if b['k'] == 'p' else '• ' + t)
     return ' '.join(parts)
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
@@ -166,7 +169,7 @@ MX.region(V.qs, V.override, function (hi) {{
 """
 
 qa = [(it['q'], ans_text(it['blocks'])) for c in data for it in c['items']]
-DESC = "Search 100 answers about preapproval, down payments, credit scores, closing costs, Non-QM and DSCR loans, appraisals and refinancing."
+DESC = "Search 101 answers about preapproval, down payments, credit scores, closing costs, Non-QM and DSCR loans, appraisals and refinancing."
 wp = webpage("/faqs", "Mortgage FAQs: Preapproval, Rates, Credit & Refinance | Moxie Mortgage", DESC, "Mortgage FAQs")
 wp[0]["isPartOf"]["potentialAction"] = {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE + "/faqs?q={search_term_string}"},
                                         "query-input": "required name=search_term_string"}

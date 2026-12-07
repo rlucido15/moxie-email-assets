@@ -21,3 +21,18 @@ Data: `work/stories.py` (`STORIES` list + `FEATURED`). Add a tuple per new story
 `(slug, title, who, where, one-line summary, [tags], outcome chip)`. Tags: first, refi, va, special, invest, move, hawaii, credit.
 Rebuild with `python3 cs.py`, then copy `out/moxie-client-success-embed.html` to `website/embeds/` and commit.
 After building, copy changed `work/*` files back into `build/work/` here and commit so the next run starts current.
+
+## Shared engine (restored Dec 6, 2026)
+`common.py` is the shared page engine (CSS, ENGINE with MX.track/MX.region/MX.fullBleed, ORG, wrap, webpage, faq_schema, stack_tables).
+On Nov 18 it was overwritten by the Spanish strings file; it was restored from commit b7a1453 plus the GA4 `send_to` fix, and the
+Spanish strings now live only in `es/common.py`. Rebuilding /loanoptions from it reproduced the committed embed byte for byte.
+
+## Physician loans in Hawaii (/physician-loans-hawaii)
+`python3 physician.py` writes `out/moxie-physician-hawaii-embed.html`. Spanish: edit `es/mx-physician.py`, then
+`python3 es_page.py mx-physician moxie-physician-hawaii-embed.html` writes `es/mx-physician.json` (copy to `website/es/`, push, put the
+commit in `es/_cdn.txt`, rebuild). Visible `[CONFIRM: …]` notes are switched off with `SHOW_CONFIRM = False` in physician.py.
+`python3 check.py <embed> <root id> --shots` renders the page in a Lofty-like shell at 390 and 1280 px, EN and ES, and reports
+sideways scroll, clipped text, orphan words and untranslated text.
+
+Note: /loanoptions and the Non-QM pages were also edited outside this repo. products.py was brought back in line with the live page
+on Dec 6, 2026 (Non-Warrantable Condo card, "Learn more" links). Compare with the live page before rebuilding other embeds.

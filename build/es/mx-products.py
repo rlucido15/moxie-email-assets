@@ -1,5 +1,12 @@
 T = {
-    "18 home loan options · 1,000s of products": "18 opciones de préstamo · miles de productos",
+ "20 home loan options · 1,000s of products": "20 opciones de préstamo · miles de productos",
+ "Loans for medical professionals": "Préstamos para profesionales de la salud",
+ "Low down payment, no PMI programs for physicians, dentists, residents and fellows.": "Programas con pago inicial bajo y sin PMI para médicos, dentistas, residentes y fellows.",
+ "Physician Loan": "Préstamo para médicos",
+ "As low as 0% down": "Desde 0% de pago inicial",
+ "Physicians, dentists, residents and fellows": "Médicos, dentistas, residentes y fellows",
+ "Buy with little or no money down and no PMI, qualify on a signed employment contract before you start, and get more flexible treatment of student loans and higher loan amounts.": "Compra con poco o nada de pago inicial y sin PMI, califica con un contrato de trabajo firmado antes de empezar y obtén un trato más flexible de los préstamos estudiantiles y montos más altos.",
+
     "Home loan options to fit your future": "Opciones de préstamo hipotecario para tu futuro",
     "From first-time homebuyer programs to self-employed bank statement loans, we provide the expert guidance and diverse loan options you need to secure your home with confidence.": "Desde programas para compradores de primera vez hasta préstamos con estados de cuenta bancarios para trabajadores independientes, te damos la orientación experta y las opciones de préstamo que necesitas para conseguir tu casa con confianza.",
     "Not sure which loan fits?": "¿No sabes qué préstamo te conviene?",

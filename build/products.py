@@ -8,6 +8,8 @@ GROUPS = [
   ("Conventional 15 Year Fixed", "As low as 5% down", "buy", "Paying less interest overall", "A shorter term means higher monthly payments, but lower interest paid overall. Buy with as little as 5% down or choose options with no mortgage insurance.", "MortgageLoan"),
   ("Conventional Adjustable Rate (ARM)", "5, 7 or 10-year fixed start", "buy", "Buyers planning to move or refinance", "Start with a fixed rate for 5, 7, or 10 years, which adjusts every 6 months thereafter. This could offer a lower interest rate and savings compared with a fixed-rate option.", "MortgageLoan"),
   ("Jumbo", "Above $832,750", "buy", "Higher-priced homes", "Buy or refinance beyond conventional loan limits ($832,750 for a single-family home in most areas in 2026) with many options not requiring mortgage insurance.", "MortgageLoan")]),
+ ("Loans for medical&nbsp;professionals", "Low down payment, no PMI programs for physicians, dentists, residents and fellows.", [
+  ("Physician Loan", "As low as 0% down", "buy low", "Physicians, dentists, residents and fellows", "Buy with little or no money down and no PMI, qualify on a signed employment contract before you start, and get more flexible treatment of student loans and higher loan amounts.", "MortgageLoan")]),
  ("Government-backed loans", "Low or no down payment programs backed by FHA, VA and USDA.", [
   ("FHA", "3.5% down", "buy low", "First-time buyers and lower credit", "Buy or refinance with as little as 3.5% down. FHA offers lower credit requirements and allows for higher debt limits than other products.", "MortgageLoan"),
   ("VA", "0% down", "buy low", "Veterans and service members", "Those with military service benefits can buy or streamline refinance with as little as 0% down and often with a lower interest rate than other options.", "MortgageLoan"),
@@ -22,15 +24,16 @@ GROUPS = [
   ("Debt Service Coverage Ratio (DSCR)", "No tax returns or W-2s", "inv", "Real estate investors", "Invest in real estate based on the property's cash flow rather than your personal income, meaning no tax returns or W-2s are required.", "MortgageLoan"),
   ("Purchase + Renovation Loan", "One loan, one closing", "buy inv", "Fixer-uppers", "Finance both the purchase and renovation of a property with a single mortgage. Ideal for buying fixer-uppers.", "MortgageLoan"),
   ("Land Loan", "Up to 100% construction financing", "buy inv", "Building your own home", "Buy raw land with the option to also include up to 100% financing for the construction of a home.", "LoanOrCredit"),
+  ("Non-Warrantable Condo Loan", "Condos and condotels", "buy inv", "Condos that don't meet agency rules", "Finance a condo or condotel in a building that doesn't meet Fannie Mae or Freddie Mac rules, for primary homes, second homes and investment properties.", "MortgageLoan"),
   ("Bridge Loan", "Make non-contingent offers", "buy equity", "Buying before you sell", "Buy before you sell your current home with a short-term loan that enables you to make a non-contingent offer.", "LoanOrCredit")]),
  ("Home equity loans", "Tap your equity without refinancing your first mortgage.", [
   ("Home Equity Line of Credit (HELOC)", "Pay interest only on what you use", "equity", "Flexible, ongoing access to cash", "Use your home equity to get access to cash, pay interest only on the amount used, typically at interest rates lower than credit cards or personal loans.", "LoanOrCredit"),
   ("Home Equity Loan (HELOAN)", "Fixed rate, lump sum", "equity", "Renovations or debt consolidation", "Use your equity to get a lump-sum amount with a fixed interest rate and predictable monthly payments, ideal for financing renovations or debt consolidation.", "LoanOrCredit")]),
 ]
 ID = {"Conventional 30 Year Fixed": "conventional-30", "Conventional 15 Year Fixed": "conventional-15", "Conventional Adjustable Rate (ARM)": "arm",
-      "Jumbo": "jumbo", "FHA": "fha", "VA": "va", "USDA": "usda", "Down Payment Assistance": "down-payment-assistance",
+      "Jumbo": "jumbo", "Physician Loan": "physician-loan", "FHA": "fha", "VA": "va", "USDA": "usda", "Down Payment Assistance": "down-payment-assistance",
       "Bank Statement Loan": "bank-statement-loan", "P&amp;L Loan": "pl-loan", "Asset Utilization": "asset-utilization", "No Ratio Loan": "no-ratio-loan",
-      "Debt Service Coverage Ratio (DSCR)": "dscr", "Purchase + Renovation Loan": "renovation-loan", "Land Loan": "land-loan", "Bridge Loan": "bridge-loan",
+      "Debt Service Coverage Ratio (DSCR)": "dscr", "Purchase + Renovation Loan": "renovation-loan", "Land Loan": "land-loan", "Non-Warrantable Condo Loan": "non-warrantable-condo", "Bridge Loan": "bridge-loan",
       "Home Equity Line of Credit (HELOC)": "heloc", "Home Equity Loan (HELOAN)": "heloan"}
 
 EXTRA_CSS = r"""
@@ -62,11 +65,19 @@ EXTRA_CSS = r"""
 
 """
 
+# cards with their own page: "Learn more →" first, then "Get started" (matches the live page, Dec 2026)
+LEARN = {"bank-statement-loan": "/nonqm", "pl-loan": "/nonqm", "asset-utilization": "/nonqm", "no-ratio-loan": "/nonqm",
+         "dscr": "/dscr", "non-warrantable-condo": "/nonwarrantable", "physician-loan": "/physician-loans-hawaii"}
+
 def card(name, fact, tags, ideal, desc):
     pid = ID[name]
+    if pid in LEARN:
+        links = f'<a href="{LEARN[pid]}">Learn more →</a><a href="{A}?src=products_{pid}">Get started</a>'
+    else:
+        links = f'<a href="{A}?src=products_{pid}">Get started →</a><a href="/contact">Ask a loan expert</a>'
     return (f'<article class="mx-card mx-prod" id="{pid}" data-tags="{tags}"><span class="mx-fact">{fact}</span><h3>{name}</h3>'
             f'<p>{desc}</p><p class="mx-ideal"><strong>Ideal for:</strong> {ideal}</p>'
-            f'<div class="mx-links"><a href="{A}?src=products_{pid}">Get started →</a><a href="/contact">Ask a loan expert</a></div></article>')
+            f'<div class="mx-links">{links}</div></article>')
 
 groups_html = ''.join(
     f'<div class="mx-group"><div class="mx-group-h"><h2>{g}</h2><p>{intro}</p></div><div class="mx-prods">'
@@ -80,7 +91,7 @@ body = f"""
 <section class="mx-hero" aria-labelledby="mxp-h1" style="padding-bottom:56px">
   <div class="mx-wrap" style="align-items:flex-end;justify-content:space-between">
     <div class="mx-hero-copy" style="flex:1 1 560px">
-      <p class="mx-eyebrow mx-rise">18 home loan options · 1,000s of products</p>
+      <p class="mx-eyebrow mx-rise">20 home loan options · 1,000s of products</p>
       <h1 id="mxp-h1" class="mx-h1 mx-rise">Home loan options to fit your future</h1>
       <p class="mx-lede mx-rise mx-d2" style="max-width:640px">From first-time homebuyer programs to self-employed bank statement loans, we provide the expert guidance and diverse loan options you need to secure your home with confidence.</p>
     </div>
@@ -106,7 +117,7 @@ body = f"""
           <tr><th scope="row"><a href="#va">VA</a></th><td>Eligible veterans and service members</td><td>0%</td><td>Set by lender</td></tr>
           <tr><th scope="row"><a href="#usda">USDA</a></th><td>Buyers in USDA-designated rural areas</td><td>0%</td><td>640+</td></tr>
           <tr><th scope="row"><a href="#jumbo">Jumbo</a></th><td>Loans above $832,750 (2026 limit, most areas)</td><td>Often 10%–20%</td><td>Varies by program</td></tr>
-          <tr><th scope="row"><a href="#bank-statement-loan">Non-QM</a></th><td>Self-employed and investors</td><td>10%–25%</td><td>620+</td></tr>
+          <tr><th scope="row"><a href="/nonqm">Non-QM</a></th><td>Self-employed and investors</td><td>10%–25%</td><td>620+</td></tr>
         </tbody>
       </table>
     </div>
@@ -127,7 +138,7 @@ body = f"""
   <div class="mx-wrap">
     <h2 id="mxp-help" class="mx-h2" style="margin-bottom:28px">Questions? Ask us.</h2>
     <div class="mx-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
-      <a class="mx-card" href="/faqs" style="color:var(--navy)"><h3 style="font-size:24px">Search 100 mortgage FAQs</h3><p>Get instant answers on loan types, down payments, credit, rates, and refinancing.</p><span class="mx-more">Browse FAQs →</span></a>
+      <a class="mx-card" href="/faqs" style="color:var(--navy)"><h3 style="font-size:24px">Search 101 mortgage FAQs</h3><p>Get instant answers on loan types, down payments, credit, rates, and refinancing.</p><span class="mx-more">Browse FAQs →</span></a>
       <div class="mx-card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3 style="font-size:24px">Talk to a loan expert</h3><p style="color:#C9D6DF">Our team is standing by to help you choose the best product for your goals.</p>
         <a class="mx-btn mx-btn-w" data-mx-phone href="tel:{PHONE_TEL}" style="align-self:flex-start;margin-top:6px">Call {PHONE}</a></div>
     </div>
@@ -156,7 +167,7 @@ MX.region(V.qs, V.override, function (hi) {{
 }});
 """
 
-def plain(s): return re.sub('<[^>]+>', '', s).replace('&amp;', '&')
+def plain(s): return re.sub('<[^>]+>', '', s).replace('&amp;', '&').replace('&nbsp;', ' ')
 
 items = []
 pos = 0
@@ -167,7 +178,7 @@ for g, intro, prods in GROUPS:
               "provider": {"@id": SITE + "/#org"}, "category": g}
         items.append({"@type": "ListItem", "position": pos, "item": it})
 
-DESC = "Compare 18 home loan options, from 3% down conventional and 0% down VA and USDA to bank statement, DSCR, HELOC and bridge loans."
+DESC = "Compare 20 home loan options, from 3% down conventional, physician loans and 0% down VA and USDA to bank statement, DSCR, non-warrantable condo, HELOC and bridge loans."
 graph = [ORG] + webpage("/loanoptions", "Home Loan Options: FHA, VA, Jumbo, DSCR & Non-QM | Moxie Mortgage", DESC, "Loan options",
                         {"@type": "CollectionPage", "mainEntity": {"@id": SITE + "/loanoptions#loans"}}) + [
   {"@type": "ItemList", "@id": SITE + "/loanoptions#loans", "name": "Moxie Mortgage home loan options", "numberOfItems": pos, "itemListElement": items}]

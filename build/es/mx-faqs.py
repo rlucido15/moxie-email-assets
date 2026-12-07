@@ -1,4 +1,10 @@
 T = {
+ "What is a physician loan?": "¿Qué es un préstamo para médicos?",
+ "A physician loan, or doctor loan, is a mortgage for physicians, dentists and other medical professionals. Many programs allow little or no down payment without PMI, can qualify you on a signed employment contract before you start, and count student loans more flexibly than standard guidelines.": "Un préstamo para médicos (physician loan o doctor loan) es una hipoteca para médicos, dentistas y otros profesionales de la salud. Muchos programas permiten poco o nada de pago inicial sin PMI, pueden calificarte con un contrato de trabajo firmado antes de empezar y cuentan los préstamos estudiantiles con más flexibilidad que las normas estándar.",
+ "Buying in the islands? See our guide to": "¿Vas a comprar en las islas? Consulta nuestra guía de",
+ "physician loans in Hawaii": "préstamos para médicos en Hawái",
+ "Search 101 questions, e.g. “down payment” or “DSCR”": "Busca entre 101 preguntas, p. ej. “pago inicial” o “DSCR”",
+
     "Own with confidence": "Sé dueño con confianza",
     "Mortgage FAQs": "Preguntas frecuentes sobre hipotecas",
     "Answers to common questions about getting preapproved, rates, credit, closing, and loan options.": "Respuestas a las preguntas comunes sobre la preaprobación, las tasas, el crédito, el cierre y las opciones de préstamo.",
