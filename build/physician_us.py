@@ -17,7 +17,7 @@ PAGE = "physician-loans"
 PATH = "/" + PAGE
 TITLE = "Physician Loans: 0–5% Down, No PMI | Moxie Mortgage"
 DESC = ("Physician and doctor home loans with as little as 0% down, no PMI, up to $2 million and closing on your "
-        "signed contract. Check your county's limit.")
+        "signed contract, even before you start work.")
 STORY = "/blog/nominated-for-hawaii-s-doctor-of-the-year-we-helped-her-make-hawaii-home"
 NOLEND = ["NY", "MA"]   # NEXA not licensed yet (as of Nov 2026)
 
