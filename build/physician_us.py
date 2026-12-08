@@ -92,7 +92,7 @@ state_opts = '<option value="">Choose your state</option>' + ''.join(
     f'<option value="{k}">{v}</option>' for k, v in sorted(STATES.items(), key=lambda kv: kv[1]))
 
 body = f"""
-<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}.mxp .ss-inel #mxp-pd,.mxp .ss-inel #mxp-pd2{{color:#D9502F !important}}</style>
+<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}.mxp .ss-inel #mxp-pd,.mxp .ss-inel #mxp-pd2{{color:#D9502F !important}}.mxp .ss-dp{{left:50%;top:50%;width:min(420px,92%);transform:translate(-50%,-50%);padding:24px 26px !important}}.mxp .ss-dpn{{display:block;font-size:52px;font-weight:800;line-height:1;color:#7FDCEC;margin:8px 0 6px;font-variant-numeric:tabular-nums}}.mxp .ss-dpr{{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:14px;color:#DCE6EC}}.mxp .ss-dpr b{{color:#fff;font-variant-numeric:tabular-nums}}.mxp .ss-dpt{{height:12px;border-radius:6px;background:rgba(255,255,255,.12);margin-top:6px;overflow:hidden}}.mxp .ss-dpt i{{display:block;height:100%;border-radius:6px;width:100%}}.mxp .ss-dpt1 i{{background:#F7A48E}}.mxp .ss-dpt2 i{{background:linear-gradient(90deg,#1C97AE,#7FDCEC);transition:width 1.6s cubic-bezier(.6,0,.2,1)}}.mxp .ss-pmi{{display:inline-block;margin-top:16px;border:2px solid #2FBF71;color:#7FE3B5;font-weight:800;font-size:14px;padding:4px 12px;border-radius:8px;transform:rotate(-6deg) scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}}.mxp .ss-pmi.ss-on{{transform:rotate(-6deg) scale(1)}}@media (max-width:980px){{.mxp .ss-dp{{grid-column:1/-1;transform:none !important;left:auto;top:auto}}}}@media (prefers-reduced-motion:reduce){{.mxp .ss-dpt2 i,.mxp .ss-pmi{{transition:none !important}}}}</style>
 <section class="ss-hero" aria-labelledby="mxu-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
   <div class="mx-wrap">
     <div>
@@ -103,10 +103,12 @@ body = f"""
       <p class="ss-trust"><span>No PMI</span><span>Up to $2 million</span><span>Close before you start working</span></p>
     </div>
     <div class="ss-stage" aria-hidden="true">
-      <div class="ss-card ss-c4"><span class="ss-ok">Approved</span><p>Resident physician · 0% down<br>On a signed contract</p></div>
-      <div class="ss-card ss-c1"><small>Down payment</small><span class="ss-big">0%</span><span class="ss-sub">Up to $1.5M with a 680 score</span></div>
-      <div class="ss-card ss-c2"><small>Mortgage insurance</small><span class="ss-big">$0 PMI</span><span class="ss-sub">Even with 0% down</span></div>
-      <div class="ss-card ss-c5"><small>Your approval</small><div class="ss-steps"><i></i><i></i><i></i></div><div class="ss-steps-l"><span>Contract</span><span>Review</span><span>Approved</span></div></div>
+      <div class="ss-card ss-dp"><small>Down payment on an $850,000 home</small>
+        <span class="ss-dpn" id="mxh-n">$0</span>
+        <div class="ss-dpr"><span>Conventional, 20% down</span><b>$170,000</b></div><div class="ss-dpt ss-dpt1"><i></i></div>
+        <div class="ss-dpr"><span>Doctor loan</span><b id="mxh-d">$0</b></div><div class="ss-dpt ss-dpt2"><i id="mxh-b"></i></div>
+        <span class="ss-pmi" id="mxh-p"><span aria-hidden="true">✓ </span><span>No PMI</span></span>
+      </div>
     </div>
   </div>
 </section>
@@ -353,6 +355,28 @@ else MX.region(V.qs, V.override, function (hi) {{
   var r = (MX.store.sget('mx_region') || '').toLowerCase();
   if (N2A[r]) pick(N2A[r], 'geo');
 }});
+
+// hero: conventional 20% down counts down to the doctor loan's $0
+(function () {{
+  var n = root.querySelector('#mxh-n'), d = root.querySelector('#mxh-d'), bar = root.querySelector('#mxh-b'), pm = root.querySelector('#mxh-p');
+  if (!n) return;
+  var f = function (v) {{ return '$' + Math.round(v).toLocaleString('en-US'); }};
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {{ bar.style.width = '0%'; pm.classList.add('ss-on'); return; }}
+  function run() {{
+    bar.style.transition = 'none'; bar.style.width = '100%'; n.textContent = d.textContent = f(170000); pm.classList.remove('ss-on');
+    void bar.offsetWidth;
+    setTimeout(function () {{
+      bar.style.transition = ''; bar.style.width = '0%';
+      var t0 = performance.now();
+      (function tick(t) {{
+        var k = Math.min(1, (t - t0) / 1600), v = 170000 * Math.pow(1 - k, 3);
+        n.textContent = d.textContent = f(v);
+        if (k < 1) requestAnimationFrame(tick); else pm.classList.add('ss-on');
+      }})(t0);
+    }}, 900);
+  }}
+  run(); setInterval(function () {{ if (!document.hidden) run(); }}, 6500);
+}})();
 {SS_JS.strip()}
 """
 

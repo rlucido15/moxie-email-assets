@@ -1,6 +1,11 @@
 # Spanish for /physician-loans (root mx-physician-us). Shares most strings with mx-physician.py.
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Down payment on an $850,000 home":
+  "Pago inicial en una casa de $850,000",
+ "Conventional, 20% down":
+  "Convencional, 20% de pago inicial",
+
  "Close before you start working":
   "Cierra antes de empezar a trabajar",
  "Ineligible":
