@@ -77,7 +77,10 @@ async def main():
             res = await pg.evaluate(JS_AUDIT, rid)
             for t in await pg.eval_on_selector_all('script[type="application/ld+json"]', 'els=>els.map(e=>e.textContent)'): json.loads(t)
             tag = f'{embed.split(".")[0]}-{vw}-{lang}' + ('-hi' if tz == 'Pacific/Honolulu' else '')
-            if SHOTS: await pg.screenshot(path=f'/home/claude/test/{tag}.png', full_page=True)
+            if SHOTS:
+                await pg.evaluate("async()=>{for(let y=0;y<document.body.scrollHeight;y+=400){scrollTo(0,y);await new Promise(r=>setTimeout(r,60))}scrollTo(0,0)}")
+                await pg.wait_for_timeout(900)
+                await pg.screenshot(path=f'/home/claude/test/{tag}.png', full_page=True)
             print(f'\n== {tag}: errors={errs} h1={res["h1"]} overflowX={res["overflowX"]} mainland_hidden={res["mainland"]}')
             for k in ('orphans', 'offscreen', 'clipped', 'english'):
                 if res[k]: print(f'  {k} ({len(res[k])}):'); [print('    -', x) for x in res[k][:40]]

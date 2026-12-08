@@ -1,6 +1,9 @@
 # Spanish for /physician-loans-hawaii (root mx-physician). Keys are the English text nodes exactly as rendered.
 # House style: tú; "al por mayor" / "al por menor" (never mayorista/minorista). Have a bilingual reviewer confirm.
 T = {
+ "“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”":
+  "“Moxie Mortgage me ayudó a comprar mi primera casa en Hawái con un programa de préstamo especial para médicos. Hicieron que el proceso fuera fácil y estuvieron en constante comunicación conmigo. Sumamente profesionales y confiables.”",
+
  "Physician loans":
   "Préstamos para médicos",
  "Hawaii":

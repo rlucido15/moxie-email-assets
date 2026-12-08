@@ -226,7 +226,7 @@ body = f"""
     </div>
     <figure class="mx-quote">
       <div class="mx-stars" aria-hidden="true">★★★★★</div>
-      <blockquote><p>“Roberts team at Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
+      <blockquote><p>“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
       <figcaption>Leana Danesh · Google review</figcaption>
     </figure>
   </div>

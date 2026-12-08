@@ -1,6 +1,112 @@
 # Spanish for /physician-loans (root mx-physician-us). Shares most strings with mx-physician.py.
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Your down payment":
+  "Tu pago inicial",
+
+ "· Medical professionals":
+  "· Profesionales de la salud",
+ "Physician":
+  "Préstamos",
+ "home loans":
+  "hipotecarios para médicos",
+ "Up to $2 million":
+  "Hasta $2 millones",
+ "Approved":
+  "Aprobado",
+ "Resident physician · 0% down":
+  "Médico residente · 0% de pago inicial",
+ "On a signed contract":
+  "Con un contrato firmado",
+ "Up to $1.5M with a 680 score":
+  "Hasta $1.5M con puntaje de 680",
+ "Even with 0% down":
+  "Incluso con 0% de pago inicial",
+ "Your approval":
+  "Tu aprobación",
+ "Contract":
+  "Contrato",
+ "Review":
+  "Revisión",
+ "Physician loan highlights":
+  "Lo más destacado del préstamo para médicos",
+ "minimum down payment":
+  "pago inicial mínimo",
+ "maximum loan amount":
+  "monto máximo del préstamo",
+ "days before your start date you can close":
+  "días antes de tu fecha de inicio puedes cerrar",
+ "Pharmacists (PharmD)":
+  "Farmacéuticos (PharmD)",
+ "Podiatrists (DPM)":
+  "Podólogos (DPM)",
+ "Veterinarians (DVM)":
+  "Veterinarios (DVM)",
+ "Nurse anesthetists (CRNA)":
+  "Enfermeros anestesistas (CRNA)",
+ "Nurse practitioners":
+  "Enfermeros practicantes",
+ "Optometrists and PAs, with one program":
+  "Optometristas y asistentes médicos, con un programa",
+ "Residents, fellows and interns":
+  "Residentes, fellows e internos",
+ "Chiropractors":
+  "Quiroprácticos",
+ "At least one borrower whose income qualifies must hold the degree and be in active practice or under contract.":
+  "Al menos un prestatario cuyos ingresos se usen para calificar debe tener el título y ejercer activamente o tener contrato.",
+ "See what you'd put down":
+  "Mira cuánto darías de pago inicial",
+ "Compare a physician loan with a conventional loan at your price.":
+  "Compara un préstamo para médicos con un préstamo convencional al precio de tu casa.",
+ "Where you're buying":
+  "Dónde vas a comprar",
+ "Physician loans go up to $2 million, for one-unit primary homes.":
+  "Los préstamos para médicos llegan hasta $2 millones, para residencias principales de una unidad.",
+ "Above $2 million, the difference is part of your down payment.":
+  "Por encima de $2 millones, la diferencia forma parte de tu pago inicial.",
+ "Cash you keep with a physician loan":
+  "Efectivo que conservas con un préstamo para médicos",
+ "Conventional shown at 20% down, the amount that avoids PMI. Estimates for a one-unit primary home, based on our physician programs' terms. Not a loan offer.":
+  "El convencional se muestra con 20% de pago inicial, el monto que evita el PMI. Estimaciones para una residencia principal de una unidad, según las condiciones de nuestros programas para médicos. No es una oferta de préstamo.",
+ "Borrow up to $2 million with debt-to-income ratios up to 50%, without the 10%–20% down most jumbo loans ask for.":
+  "Pide hasta $2 millones con relaciones deuda-ingreso de hasta 50%, sin el 10%–20% de pago inicial que piden la mayoría de los préstamos jumbo.",
+ "Fixed or adjustable":
+  "Tasa fija o ajustable",
+ "Choose a 15-, 20-, 25- or 30-year fixed rate, or a 5/6, 7/6 or 10/6 adjustable-rate mortgage.":
+  "Elige una tasa fija a 15, 20, 25 o 30 años, o una hipoteca de tasa ajustable 5/6, 7/6 o 10/6.",
+ "Physician loans are for one-unit primary homes, for purchases and rate-and-term refinances.":
+  "Los préstamos para médicos son para residencias principales de una unidad, para compras y refinanciamientos de tasa y plazo.",
+ "Single-family homes":
+  "Casas unifamiliares",
+ "Townhomes and PUDs":
+  "Townhomes y PUD",
+ "Warrantable condos":
+  "Condominios garantizables",
+ "Co-ops, with one program":
+  "Cooperativas, con un programa",
+ "Second homes":
+  "Segundas viviendas",
+ "Investment properties":
+  "Propiedades de inversión",
+ "2–4 unit homes":
+  "Casas de 2 a 4 unidades",
+ "Condotels":
+  "Condohoteles",
+ "Non-warrantable condos":
+  "Condominios no garantizables",
+ "Buying a rental or a non-warrantable condo instead? See our":
+  "¿Vas a comprar una propiedad en renta o un condominio no garantizable? Consulta nuestros",
+ "DSCR loans":
+  "préstamos DSCR",
+ "“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”":
+  "“Moxie Mortgage me ayudó a comprar mi primera casa en Hawái con un programa de préstamo especial para médicos. Hicieron que el proceso fuera fácil y estuvieron en constante comunicación conmigo. Sumamente profesionales y confiables.”",
+ "Leana Danesh":
+  "Leana Danesh",
+ "Google review":
+  "Reseña de Google",
+ "Program terms reflect the physician loan programs available through Moxie as of December 2026 and can change. Physician loans are for one-unit primary residences, for purchases and rate-and-term refinances. This is not a commitment to lend; all loans are subject to credit approval.":
+  "Las condiciones corresponden a los programas de préstamos para médicos disponibles a través de Moxie a diciembre de 2026 y pueden cambiar. Los préstamos para médicos son para residencias principales de una unidad, para compras y refinanciamientos de tasa y plazo. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a la aprobación de crédito.",
+
  "Physician loans":
   "Préstamos para médicos",
  "Doctor loans for physicians, dentists and more":
