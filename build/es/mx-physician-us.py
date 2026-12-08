@@ -97,8 +97,8 @@ T = {
   "Busca tu casa",
  "Moving for a new job? Your agent can tour homes for you by video while we keep your approval current as you write offers.":
   "¿Te mudas por un nuevo trabajo? Tu agente puede mostrarte casas por video mientras mantenemos tu aprobación al día a medida que haces ofertas.",
- "Close up to 150 days early":
-  "Cierra hasta 150 días antes",
+ "Close up to 150 days before you start work":
+  "Cierra hasta 150 días antes de empezar a trabajar",
  "Close before your start date, with reserves set aside to cover your payments until your first paycheck.":
   "Cierra antes de tu fecha de inicio, con reservas apartadas para cubrir tus pagos hasta tu primer cheque de pago.",
  "How the four most common choices for doctors stack up for a primary home in 2027.":

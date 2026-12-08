@@ -204,7 +204,7 @@ body = f"""
     <ol class="mx-steps">
       <li><h3>Get pre-approved on your contract</h3><p>Send your signed employment contract or offer letter. We'll match you with the program that fits your degree, credit and start date.</p></li>
       <li><h3>Shop for your home</h3><p>Moving for a new job? Your agent can tour homes for you by video while we keep your approval current as you write offers.</p></li>
-      <li><h3>Close up to 150 days early</h3><p>Close before your start date, with reserves set aside to cover your payments until your first paycheck.</p></li>
+      <li><h3>Close up to 150 days before you start work</h3><p>Close before your start date, with reserves set aside to cover your payments until your first paycheck.</p></li>
     </ol>
   </div>
 </section>
