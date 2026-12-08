@@ -92,7 +92,7 @@ state_opts = '<option value="">Choose your state</option>' + ''.join(
     f'<option value="{k}">{v}</option>' for k, v in sorted(STATES.items(), key=lambda kv: kv[1]))
 
 body = f"""
-<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}</style>
+<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}.mxp .ss-inel #mxp-pd,.mxp .ss-inel #mxp-pd2{{color:#D9502F !important}}</style>
 <section class="ss-hero" aria-labelledby="mxu-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
   <div class="mx-wrap">
     <div>
@@ -100,7 +100,7 @@ body = f"""
       <h1 id="mxu-h1" class="ss-h1">Doctor <span class="ss-grad">home&nbsp;loans</span></h1>
       <p class="ss-lede">Buy with as little as 0% down and no PMI, borrow up to $2 million, and close on your signed contract before your first day.</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
-      <p class="ss-trust"><span>No PMI</span><span>Up to $2 million</span><span>Close before you start</span></p>
+      <p class="ss-trust"><span>No PMI</span><span>Up to $2 million</span><span>Close before you start working</span></p>
     </div>
     <div class="ss-stage" aria-hidden="true">
       <div class="ss-card ss-c4"><span class="ss-ok">Approved</span><p>Resident physician · 0% down<br>On a signed contract</p></div>
@@ -130,7 +130,7 @@ body = f"""
       <p>That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
     </div>
     <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
-    <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}{pill('Chiropractors', False)}</ul>
+    <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
     <p class="mx-note">At least one borrower whose income qualifies must hold the degree and be in active practice or under contract.</p>
   </div>
 </section>
@@ -146,18 +146,18 @@ body = f"""
         <div class="ss-f"><label for="mxp-price">Home price</label><input id="mxp-price" type="text" inputmode="numeric" autocomplete="off" value="$850,000"></div>
         <div class="ss-f"><span class="ss-lab" id="mxp-cr-l">Credit score</span><div class="ss-tog" role="group" aria-labelledby="mxp-cr-l"><button type="button" data-cr="720" aria-pressed="true">720 or higher</button><button type="button" data-cr="680" aria-pressed="false">680 to 719</button></div></div>
         <p class="ss-hint">Doctor loans go up to $2 million, for one-unit primary homes.</p>
-        <p class="ss-note" data-when="over" hidden>Above $2 million, the difference is part of your down payment.</p>
+        <p class="ss-note" data-when="over" hidden>Doctor loans are for homes priced up to $2 million. Above that, ask us about jumbo options.</p>
         <p class="ss-note" data-when="hi" hidden>Buying in Hawaii? See our <a href="/physician-loans-hawaii">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>
         <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
       </div>
-      <div class="ss-out" aria-live="polite">
+      <div class="ss-out" aria-live="polite"><span id="mxp-inel" hidden>Ineligible</span>
         <div><small>Your down payment</small><div class="ss-q" id="mxp-pd">$0</div></div>
         <div class="ss-cbars">
           <div class="ss-cb ss-cbq"><span>Doctor loan</span><i><b id="mxp-bp"></b></i><em id="mxp-pd2">$0</em></div>
           <div class="ss-cb"><span>Conventional</span><i><b id="mxp-bc"></b></i><em id="mxp-cd">$170,000</em></div>
         </div>
         <div class="ss-row"><span>Cash you keep with a doctor loan</span><b class="ss-gain" id="mxp-keep">$170,000</b></div>
-        <p>Conventional shown at 20% down, the amount that avoids PMI. Estimates for a one-unit primary home, based on our doctor loan programs' terms. Not a loan offer.</p>
+        <p>Conventional shown at 20% down to correspond with no PMI on doctor loans. Estimates for a one-unit primary home, based on our doctor loan programs' terms. Not a loan offer.</p>
         <div class="mx-btns" style="margin:0">{cta('calc', 'Get pre-approved')}</div>
       </div>
     </div>
@@ -173,7 +173,7 @@ body = f"""
       {tip(ICON['home'], 'Little or nothing down', 'Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.')}
       {tip(ICON['shield'], 'No PMI', 'No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.')}
       {tip(ICO['cap'], 'Student loans, counted fairly', 'Residents and fellows can leave deferred, forbearance and $0 income-driven student loans out of their debt-to-income ratio. Attendings can use their documented income-driven payment.')}
-      {tip(ICO['doc'], 'Close before you start', 'Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.')}
+      {tip(ICO['doc'], 'Close before you start working', 'Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.')}
       {tip(ICO['up'], 'Bigger loan amounts', 'Borrow up to $2 million with debt-to-income ratios up to 50%, without the 10%–20% down most jumbo loans ask for.')}
       {tip(ICON['pct'], 'Fixed or adjustable', 'Choose a 15-, 20-, 25- or 30-year fixed rate, or a 5/6, 7/6 or 10/6 adjustable-rate mortgage.')}
     </ul>
@@ -192,12 +192,12 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec ss-glasssec" aria-labelledby="mxu-cmp">
+<section class="mx-sec" aria-labelledby="mxu-cmp">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Compare</p>
     <h2 id="mxu-cmp" class="mx-h2">Doctor loan vs. conventional, VA and jumbo</h2>
     <p class="mx-muted" style="margin:10px 0 28px !important;max-width:720px">How the four most common choices for doctors stack up for a primary home in 2027.</p>
-    <div class="mx-tbl-box ss-glass" role="region" aria-labelledby="mxu-cmp" tabindex="0">
+    <div class="mx-tbl-box" role="region" aria-labelledby="mxu-cmp" tabindex="0">
       <table>
         <caption style="position:absolute;left:-9999px">Doctor loan compared with conventional, VA and jumbo loans</caption>
         <thead><tr><th scope="col">Loan</th><th scope="col">Down payment</th><th scope="col">Mortgage insurance</th><th scope="col">Student loans</th><th scope="col">Loan size</th></tr></thead>
@@ -233,7 +233,7 @@ body = f"""
       <figure>
         <div class="ss-stars" aria-hidden="true">★★★★★</div>
         <blockquote><p>“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
-        <figcaption><i aria-hidden="true">LD</i><span>Leana Danesh<small>Google review</small></span></figcaption>
+        <figcaption><i aria-hidden="true">LD</i><span>Dr. Leana – Kona, HI<small>Google review</small></span></figcaption>
       </figure>
     </div>
   </div>
@@ -242,7 +242,7 @@ body = f"""
 <section class="mx-sec" aria-labelledby="mxu-why">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Why Moxie</p>
-    <h2 id="mxu-why" class="mx-h2">Why use a broker for a doctor loan</h2>
+    <h2 id="mxu-why" class="mx-h2">Why use a wholesale lender for a doctor loan</h2>
     <div class="ss-ways ss-rv">
       <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>Matched to the right program</h3><p>Our doctor loan programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.</p></div>
       <div class="mx-card"><span class="mx-ico">{ICON['pct']}</span><h3>Wholesale pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.{DAG}</p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
@@ -306,13 +306,17 @@ function phones(hi) {{
 // doctor loan programs: 100% to $1.5M at 680, to $2M at 720; 95% to $2M; $2M maximum loan
 function calc() {{
   var s = st.value, p = num(), pd;
-  if (cr === '720') pd = Math.max(0, p - 2000000);
-  else pd = p <= 1500000 ? 0 : (p * 0.95 <= 2000000 ? p * 0.05 : p - 2000000);
+  var over = p > 2000000;
+  if (cr === '720') pd = 0;
+  else pd = p <= 1500000 ? 0 : p * 0.05;
   var cd = p * 0.2, top = Math.max(pd, cd, 1);
-  $('mxp-pd').textContent = money(pd); $('mxp-pd2').textContent = money(pd);
-  $('mxp-cd').textContent = money(cd); $('mxp-keep').textContent = money(Math.max(0, cd - pd));
-  $('mxp-bp').style.width = Math.max(pd / top * 100, pd > 0 ? 2 : 0) + '%'; $('mxp-bc').style.width = (cd / top * 100) + '%';
-  show('over', p > 2000000); show('hi', s === 'HI'); show('nolend', NOLEND.indexOf(s) > -1);
+  var inel = (root.querySelector('#mxp-inel') || {{}}).textContent || 'Ineligible';
+  if (over) top = cd;
+  $('mxp-pd').textContent = over ? inel : money(pd); $('mxp-pd2').textContent = over ? inel : money(pd);
+  $('mxp-calc').classList.toggle('ss-inel', over);
+  $('mxp-cd').textContent = money(cd); $('mxp-keep').textContent = over ? '—' : money(Math.max(0, cd - pd));
+  $('mxp-bp').style.width = over ? '0%' : Math.max(pd / top * 100, pd > 0 ? 2 : 0) + '%'; $('mxp-bc').style.width = (cd / top * 100) + '%';
+  show('over', over); show('hi', s === 'HI'); show('nolend', NOLEND.indexOf(s) > -1);
   phones(s === 'HI');
 }}
 function pick(s, how) {{

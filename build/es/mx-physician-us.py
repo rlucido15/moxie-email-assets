@@ -1,6 +1,21 @@
 # Spanish for /physician-loans (root mx-physician-us). Shares most strings with mx-physician.py.
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Close before you start working":
+  "Cierra antes de empezar a trabajar",
+ "Ineligible":
+  "No elegible",
+ "Conventional shown at 20% down to correspond with no PMI on doctor loans. Estimates for a one-unit primary home, based on our doctor loan programs' terms. Not a loan offer.":
+  "El convencional se muestra con 20% de pago inicial para igualar la ausencia de PMI en los préstamos para médicos. Estimaciones para una residencia principal de una unidad, según las condiciones de nuestros programas para médicos. No es una oferta de préstamo.",
+ "Doctor loans are for homes priced up to $2 million. Above that, ask us about jumbo options.":
+  "Los préstamos para médicos son para casas de hasta $2 millones. Por encima de esa cifra, pregúntanos por opciones jumbo.",
+ "Why use a wholesale lender for a doctor loan":
+  "Por qué usar un prestamista al por mayor para un préstamo para médicos",
+ "Dr. Leana – Kona, HI":
+  "Dra. Leana – Kona, HI",
+ "Dr. Leana – Kona, HI · Google review":
+  "Dra. Leana – Kona, HI · Reseña de Google",
+
  "Doctor loan":
   "Préstamo para médicos",
 

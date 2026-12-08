@@ -150,7 +150,7 @@ body = f"""
       <article class="mx-card"><span class="mx-ico">{ICON['home']}</span><h3>Little or nothing down</h3><p>Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.</p></article>
       <article class="mx-card"><span class="mx-ico">{ICON['shield']}</span><h3>No PMI</h3><p>No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.</p></article>
       <article class="mx-card"><span class="mx-ico">{ICO['cap']}</span><h3>Student loans, counted fairly</h3><p>Residents and fellows can leave deferred, forbearance and $0 income-driven student loans out of their debt-to-income ratio. Attendings can use their documented income-driven payment.</p></article>
-      <article class="mx-card"><span class="mx-ico">{ICO['doc']}</span><h3>Close before you start</h3><p>Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.</p></article>
+      <article class="mx-card"><span class="mx-ico">{ICO['doc']}</span><h3>Close before you start working</h3><p>Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.</p></article>
       <article class="mx-card"><span class="mx-ico">{ICO['up']}</span><h3>Bigger loan amounts</h3><p>Borrow up to $2 million, well past Hawaii's 2027 conforming limit of $1,283,100, with debt-to-income ratios up to 50% and without the 10%–20% down most jumbo loans ask for.</p></article>
       <article class="mx-card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3>See what you qualify for</h3><p style="color:#C9D6DF">Send us your contract and we'll show you every doctor loan program that fits, side by side.</p><div class="mx-btns" style="margin-top:auto">{cta('features', 'Get pre-approved')}</div></article>
     </div>
@@ -227,7 +227,7 @@ body = f"""
     <figure class="mx-quote">
       <div class="mx-stars" aria-hidden="true">★★★★★</div>
       <blockquote><p>“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
-      <figcaption>Leana Danesh · Google review</figcaption>
+      <figcaption>Dr. Leana – Kona, HI · Google review</figcaption>
     </figure>
   </div>
 </section>
@@ -235,7 +235,7 @@ body = f"""
 <section class="mx-sec" aria-labelledby="mxd-why">
   <div class="mx-wrap">
     <p class="mx-eyebrow">Why Moxie</p>
-    <h2 id="mxd-why" class="mx-h2" style="margin-bottom:28px !important">Why use a broker for a doctor loan</h2>
+    <h2 id="mxd-why" class="mx-h2" style="margin-bottom:28px !important">Why use a wholesale lender for a doctor loan</h2>
     <div class="mx-grid">
       <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>Matched to the right program</h3><p>Our doctor loan programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.</p></div>
       <div class="mx-card"><span class="mx-ico">{ICON['pct']}</span><h3>Wholesale pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.{DAG}</p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
