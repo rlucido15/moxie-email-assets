@@ -4,7 +4,7 @@ T = {
  "“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”":
   "“Moxie Mortgage me ayudó a comprar mi primera casa en Hawái con un programa de préstamo especial para médicos. Hicieron que el proceso fuera fácil y estuvieron en constante comunicación conmigo. Sumamente profesionales y confiables.”",
 
- "Physician loans":
+ "Doctor loans":
   "Préstamos para médicos",
  "Hawaii":
   "Hawái",
@@ -21,11 +21,11 @@ T = {
   "Inicio",
  "Loan options":
   "Opciones de préstamo",
- "Physician loans in Hawaii":
+ "Doctor loans in Hawaii":
   "Préstamos para médicos en Hawái",
  "Doctor loans · Oahu, Maui, Kauai, Hawaii Island":
   "Préstamos para médicos · Oahu, Maui, Kauai, isla de Hawái",
- "Physician home loans in Hawaii":
+ "Doctor home loans in Hawaii":
   "Préstamos hipotecarios para médicos en Hawái",
  "Buy your island home with as little as 0% down and no PMI, and close on your signed contract before your first day.":
   "Compra tu casa en las islas con tan solo 0% de pago inicial y sin PMI, y cierra con tu contrato firmado antes de tu primer día de trabajo.",
@@ -45,9 +45,9 @@ T = {
   "Equipo de préstamos de Hawái",
  "The basics":
   "Lo básico",
- "What is a physician loan?":
+ "What is a doctor loan?":
   "¿Qué es un préstamo para médicos?",
- "A physician loan, often called a doctor loan, is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump. Most are portfolio loans, meaning the lender keeps the loan instead of selling it to Fannie Mae or Freddie Mac, so it can set its own rules.":
+ "A doctor loan, often called a physician loan, is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump. Most are portfolio loans, meaning the lender keeps the loan instead of selling it to Fannie Mae or Freddie Mac, so it can set its own rules.":
   "Un préstamo para médicos (physician loan o doctor loan) es una hipoteca diseñada según cómo funcionan las carreras médicas: préstamos estudiantiles grandes, un contrato nuevo e ingresos que están por subir. La mayoría son préstamos de cartera: el prestamista se queda con el préstamo en lugar de venderlo a Fannie Mae o Freddie Mac, así que puede fijar sus propias reglas.",
  "That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.":
   "Por eso estos programas pueden prescindir del seguro hipotecario con un pago inicial bajo, contar tu salario futuro según un contrato firmado y tratar los préstamos estudiantiles diferidos con más flexibilidad que las normas estándar.",
@@ -69,11 +69,11 @@ T = {
   "Montos de préstamo más altos",
  "See what you qualify for":
   "Descubre para qué calificas",
- "Send us your contract and we'll show you every physician program that fits, side by side.":
+ "Send us your contract and we'll show you every doctor loan program that fits, side by side.":
   "Envíanos tu contrato y te mostraremos, lado a lado, todos los programas para médicos que te convienen.",
  "Island prices":
   "Precios en las islas",
- "Why physician loans matter in Hawaii":
+ "Why doctor loans matter in Hawaii":
   "Por qué los préstamos para médicos importan en Hawái",
  "Island prices push even well-paid doctors past standard limits fast. Here's what 20% down looks like on a median-priced home.":
   "Los precios en las islas llevan rápidamente incluso a médicos bien pagados por encima de los límites estándar. Así se ve un pago inicial del 20% en una casa de precio mediano.",
@@ -129,11 +129,11 @@ T = {
   "Coordinamos la firma con tu compañía de escrow en Hawái, así que quizá no necesites viajar para cerrar.",
  "Compare":
   "Compara",
- "Physician loan vs. conventional, VA and jumbo":
+ "Doctor loan vs. conventional, VA and jumbo":
   "Préstamo para médicos vs. convencional, VA y jumbo",
  "How the four most common choices for Hawaii doctors stack up for a primary home in 2027.":
   "Cómo se comparan las cuatro opciones más comunes para médicos en Hawái al comprar su residencia principal en 2027.",
- "Physician loan compared with conventional, VA and jumbo loans":
+ "Doctor loan compared with conventional, VA and jumbo loans":
   "Préstamo para médicos comparado con préstamos convencionales, VA y jumbo",
  "Loan":
   "Préstamo",
@@ -145,7 +145,7 @@ T = {
   "Préstamos estudiantiles",
  "Loan size in Hawaii":
   "Monto del préstamo en Hawái",
- "Physician loan":
+ "Doctor loan":
   "Préstamo para médicos",
  "None":
   "Ninguno",
@@ -201,7 +201,7 @@ T = {
   "Cómo una médica de Kona hizo de Hawái su hogar",
  "After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.":
   "Después de mudarse a Hawái, la Dra. Leana Danesh, luego nominada a Médica del Año de Hawái, trabajaba con un prestamista tradicional que no cumplió sus promesas. Su agente, Patrick, la refirió a Moxie.",
- "We realigned how her debt-to-income ratio was calculated, placed her in a physician loan program and closed on her Kona home at a rate lower than she expected.":
+ "We realigned how her debt-to-income ratio was calculated, placed her in a doctor loan program and closed on her Kona home at a rate lower than she expected.":
   "Replanteamos cómo se calculaba su relación deuda-ingreso, la ubicamos en un programa de préstamos para médicos y cerramos la compra de su casa en Kona con una tasa más baja de lo que esperaba.",
  "Read Dr. Danesh's story →":
   "Lee la historia de la Dra. Danesh →",
@@ -211,7 +211,7 @@ T = {
   "Leana Danesh · Reseña de Google",
  "Why Moxie":
   "Por qué Moxie",
- "Why use a broker for a physician loan":
+ "Why use a broker for a doctor loan":
   "Por qué usar un bróker para un préstamo para médicos",
  "Wholesale pricing":
   "Precios al por mayor",
@@ -227,17 +227,17 @@ T = {
   "Escribe a nuestro equipo de Hawái →",
  "FAQs":
   "Preguntas frecuentes",
- "Physician loan questions":
+ "Doctor loan questions":
   "Preguntas sobre préstamos para médicos",
  "Don't see yours? Call our Hawaii team at":
   "¿No ves la tuya? Llama a nuestro equipo de Hawái al",
- "Who qualifies for a physician loan in Hawaii?":
+ "Who qualifies for a doctor loan in Hawaii?":
   "¿Quién califica para un préstamo para médicos en Hawái?",
- "Can residents and fellows get a physician loan?":
+ "Can residents and fellows get a doctor loan?":
   "¿Pueden los residentes y fellows obtener un préstamo para médicos?",
  "How much do I need to put down?":
   "¿Cuánto necesito de pago inicial?",
- "Do physician loans have PMI?":
+ "Do doctor loans have PMI?":
   "¿Los préstamos para médicos tienen PMI?",
  "How are my student loans counted?":
   "¿Cómo se cuentan mis préstamos estudiantiles?",
@@ -245,25 +245,25 @@ T = {
   "¿Puedo cerrar antes de empezar mi trabajo en Hawái?",
  "Conventional loans also accept an offer letter, but your start date has to fall within 90 days after closing.":
   "Los préstamos convencionales también aceptan una carta de oferta, pero tu fecha de inicio debe ser dentro de los 90 días posteriores al cierre.",
- "Is a physician loan better than a conventional or VA loan?":
+ "Is a doctor loan better than a conventional or VA loan?":
   "¿Es mejor un préstamo para médicos que uno convencional o VA?",
  "Not always. With 20% down, a conventional loan may price better. Veterans with full entitlement can buy with 0% down and no VA loan limit.":
   "No siempre. Con un 20% de pago inicial, un préstamo convencional puede tener mejor precio. Los veteranos con derecho completo pueden comprar con 0% de pago inicial y sin límite de préstamo del VA.",
- "A physician loan tends to win when you want to keep your cash, skip PMI, or need a loan above the conforming limit. We'll price your options side by side.":
+ "A doctor loan tends to win when you want to keep your cash, skip PMI, or need a loan above the conforming limit. We'll price your options side by side.":
   "Un préstamo para médicos suele ganar cuando quieres conservar tu efectivo, evitar el PMI o necesitas un préstamo por encima del límite conforme. Cotizaremos tus opciones lado a lado.",
- "Can I use a physician loan on a leasehold home or condo?":
+ "Can I use a doctor loan on a leasehold home or condo?":
   "¿Puedo usar un préstamo para médicos en una propiedad leasehold o un condominio?",
  "Send us the listing early and we'll confirm which programs fit. If the building is non-warrantable, see our":
   "Envíanos el anuncio con tiempo y confirmaremos qué programas te convienen. Si el edificio es non-warrantable, consulta nuestros",
  "non-warrantable condo loans":
   "préstamos para condominios non-warrantable",
- "What's the most I can borrow with a physician loan in Hawaii?":
+ "What's the most I can borrow with a doctor loan in Hawaii?":
   "¿Cuánto es lo máximo que puedo pedir con un préstamo para médicos en Hawái?",
  "Can I buy in Hawaii before I move from the mainland?":
   "¿Puedo comprar en Hawái antes de mudarme desde el continente?",
  "Moving to the islands for medicine?":
   "¿Te mudas a las islas para ejercer la medicina?",
- "Send us your contract and we'll show you every physician program you qualify for, side by side.":
+ "Send us your contract and we'll show you every doctor loan program you qualify for, side by side.":
   "Envíanos tu contrato y te mostraremos, lado a lado, todos los programas para médicos para los que calificas.",
  "On the mainland? Our main line is":
   "¿Estás en el continente? Nuestra línea principal es el",
@@ -289,9 +289,9 @@ T = {
   "Al menos un prestatario cuyos ingresos se usen para calificar debe tener el título y ejercer activamente o tener contrato. Los quiroprácticos no son elegibles.",
  "Program features":
   "Características del programa",
- "What our physician loans offer":
+ "What our doctor loans offer":
   "Lo que ofrecen nuestros préstamos para médicos",
- "Terms of the physician loan programs available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.":
+ "Terms of the doctor loan programs available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.":
   "Condiciones de los programas de préstamos para médicos disponibles a través de Moxie a diciembre de 2026. Los programas cambian, así que confirmaremos lo más reciente cuando presentes tu solicitud.",
  "Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.":
   "Financia el 100% hasta $1.5 millones con un puntaje de crédito de 680, o hasta $2 millones con 720 o más. Los regalos pueden cubrir todo el pago inicial y los costos de cierre.",
@@ -301,11 +301,11 @@ T = {
   "Califica con un contrato firmado o una carta de oferta y cierra hasta 150 días antes de tu fecha de inicio, o 60 días con un contrato 1099. Planea reservas para cubrir tus pagos hasta tu primer día.",
  "Borrow up to $2 million, well past Hawaii's 2027 conforming limit of $1,283,100, with debt-to-income ratios up to 50% and without the 10%–20% down most jumbo loans ask for.":
   "Pide hasta $2 millones, muy por encima del límite conforme de Hawái para 2027 de $1,283,100, con relaciones deuda-ingreso de hasta 50% y sin el 10%–20% de pago inicial que piden la mayoría de los préstamos jumbo.",
- "On Oahu, 20% down on the median home is $230,000 before closing costs. A physician loan can bring that to $0, or $57,500 at 5% down, with no PMI.":
+ "On Oahu, 20% down on the median home is $230,000 before closing costs. A doctor loan can bring that to $0, or $57,500 at 5% down, with no PMI.":
   "En Oahu, el 20% de pago inicial sobre la casa mediana son $230,000 antes de los costos de cierre. Un préstamo para médicos puede reducirlo a $0, o a $57,500 con 5% de pago inicial, sin PMI.",
  "Check the lava zone":
   "Revisa la zona de lava",
- "On Hawaii Island, our physician programs can't finance homes in lava zones 1 and 2, so check the zone before you write an offer.":
+ "On Hawaii Island, our doctor loan programs can't finance homes in lava zones 1 and 2, so check the zone before you write an offer.":
   "En la isla de Hawái, nuestros programas para médicos no pueden financiar casas en las zonas de lava 1 y 2, así que revisa la zona antes de hacer una oferta.",
  "0% up to $1.5M (680+) or $2M (720+); 5% up to $2M":
   "0% hasta $1.5M (680+) o $2M (720+); 5% hasta $2M",
@@ -313,13 +313,13 @@ T = {
   "Residentes y fellows: los préstamos diferidos pueden excluirse. Los demás: pago basado en ingresos o el 1% del saldo",
  "Up to $2M":
   "Hasta $2M",
- "Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. One of our physician programs follows that rule; the other doesn't lend on leasehold at all. Condos must be warrantable, and condotels aren't eligible, so send us the listing before you write an offer.":
+ "Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. One of our doctor loan programs follows that rule; the other doesn't lend on leasehold at all. Condos must be warrantable, and condotels aren't eligible, so send us the listing before you write an offer.":
   "Fannie Mae exige que el arrendamiento dure al menos cinco años más que el plazo del préstamo, así que un préstamo a 30 años necesita 35 años o más restantes. Uno de nuestros programas para médicos sigue esa regla; el otro no presta sobre leasehold. Los condominios deben ser garantizables (warrantable) y los condohoteles no son elegibles, así que envíanos el anuncio antes de hacer una oferta.",
  "Matched to the right program":
   "El programa adecuado para ti",
- "Our physician programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.":
+ "Our doctor loan programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.":
   "Nuestros programas para médicos varían en títulos, puntajes de crédito, límites de préstamo y leasehold. Te asignamos el que te conviene y trabajamos con tu contrato y tu fecha de inicio.",
- "Our physician programs accept MD and DO physicians, DDS and DMD dentists, pharmacists (PharmD), podiatrists (DPM), veterinarians (DVM), nurse anesthetists (CRNA) and nurse practitioners, plus residents, fellows and interns with one of those degrees. One program also accepts optometrists (OD) and physician assistants (PA). Chiropractors aren't eligible.":
+ "Our doctor loan programs accept MD and DO physicians, DDS and DMD dentists, pharmacists (PharmD), podiatrists (DPM), veterinarians (DVM), nurse anesthetists (CRNA) and nurse practitioners, plus residents, fellows and interns with one of those degrees. One program also accepts optometrists (OD) and physician assistants (PA). Chiropractors aren't eligible.":
   "Nuestros programas para médicos aceptan médicos MD y DO, dentistas DDS y DMD, farmacéuticos (PharmD), podólogos (DPM), veterinarios (DVM), enfermeros anestesistas (CRNA) y enfermeros practicantes, además de residentes, fellows e internos con uno de esos títulos. Un programa también acepta optometristas (OD) y asistentes médicos (PA). Los quiroprácticos no son elegibles.",
  "The home has to be a one-unit primary residence, and you'll need a credit score of at least 680.":
   "La casa debe ser una residencia principal de una unidad y necesitarás un puntaje de crédito de al menos 680.",
@@ -331,7 +331,7 @@ T = {
   "Desde 0%. Puedes financiar el 100% hasta $1.5 millones con un puntaje de crédito de 680, o hasta $2 millones con 720 o más, y el 95% hasta $2 millones. Los regalos de familiares pueden cubrir todo el pago inicial y los costos de cierre.",
  "Depending on your loan size, you may need a few months of payments in reserve.":
   "Según el monto de tu préstamo, quizá necesites algunos meses de pagos en reservas.",
- "No. Our physician loans don't require mortgage insurance, even with 0% down. That's the biggest difference from a low down payment conventional loan.":
+ "No. Our doctor loans don't require mortgage insurance, even with 0% down. That's the biggest difference from a low down payment conventional loan.":
   "No. Nuestros préstamos para médicos no requieren seguro hipotecario, incluso con 0% de pago inicial. Esa es la mayor diferencia frente a un préstamo convencional con pago inicial bajo.",
  "If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be left out of your debt-to-income ratio.":
   "Si eres residente o fellow y calificas con tus ingresos de formación, los préstamos diferidos, en indulgencia (forbearance) y con pagos de $0 basados en ingresos pueden excluirse de tu relación deuda-ingreso.",
@@ -339,13 +339,13 @@ T = {
   "De lo contrario, usamos el pago de tu reporte de crédito o tu pago documentado basado en ingresos. Un préstamo diferido sin pago cuenta como el 1% del saldo o un pago completamente amortizado.",
  "Yes. With a fully signed employment contract or offer letter, your start date can be up to 150 days after closing, or 60 days if you're a 1099 contractor. You'll need reserves to cover each month's payment between closing and your start date.":
   "Sí. Con un contrato de trabajo o una carta de oferta firmados por todas las partes, tu fecha de inicio puede ser hasta 150 días después del cierre, o 60 días si eres contratista 1099. Necesitarás reservas para cubrir cada pago mensual entre el cierre y tu fecha de inicio.",
- "Sometimes. Condos must be Fannie Mae warrantable; condotels and non-warrantable condos aren't eligible. One of our physician programs can finance leasehold when the lease runs at least five years past the end of the loan, and the other doesn't lend on leasehold. On Hawaii Island, homes in lava zones 1 and 2 aren't eligible.":
+ "Sometimes. Condos must be Fannie Mae warrantable; condotels and non-warrantable condos aren't eligible. One of our doctor loan programs can finance leasehold when the lease runs at least five years past the end of the loan, and the other doesn't lend on leasehold. On Hawaii Island, homes in lava zones 1 and 2 aren't eligible.":
   "A veces. Los condominios deben ser garantizables según Fannie Mae; los condohoteles y los condominios no garantizables no son elegibles. Uno de nuestros programas para médicos puede financiar leasehold cuando el arrendamiento dura al menos cinco años más que el préstamo, y el otro no presta sobre leasehold. En la isla de Hawái, las casas en las zonas de lava 1 y 2 no son elegibles.",
  "$2 million. You can borrow that with 0% down if your credit score is 720 or higher, or with 5% down at 680. Your debt-to-income ratio can go up to 50%, or 45% with less than 5% down.":
   "$2 millones. Puedes pedir ese monto con 0% de pago inicial si tu puntaje de crédito es de 720 o más, o con 5% de pago inicial con 680. Tu relación deuda-ingreso puede llegar al 50%, o al 45% con menos del 5% de pago inicial.",
  "Yes. Get pre-approved on your contract, tour with a Hawaii agent by video, and close up to 150 days before your start date. Call our Hawaii team at 808.818.5618 to map out your timeline.":
   "Sí. Obtén tu preaprobación con tu contrato, visita casas por video con un agente de Hawái y cierra hasta 150 días antes de tu fecha de inicio. Llama a nuestro equipo de Hawái al 808.818.5618 para planear tus fechas.",
- "Program terms reflect the physician loan programs available through Moxie as of December 2026 and can change. Physician loans are for one-unit primary residences, for purchases and rate-and-term refinances. Median prices are for October 2026. This is not a commitment to lend; all loans are subject to credit approval.":
+ "Program terms reflect the doctor loan programs available through Moxie as of December 2026 and can change. Doctor loans are for one-unit primary residences, for purchases and rate-and-term refinances. Median prices are for October 2026. This is not a commitment to lend; all loans are subject to credit approval.":
   "Las condiciones corresponden a los programas de préstamos para médicos disponibles a través de Moxie a diciembre de 2026 y pueden cambiar. Los préstamos para médicos son para residencias principales de una unidad, para compras y refinanciamientos de tasa y plazo. Los precios medianos corresponden a octubre de 2026. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a la aprobación de crédito.",
 }
 R = []
