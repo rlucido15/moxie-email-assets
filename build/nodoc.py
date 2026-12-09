@@ -241,24 +241,16 @@ body = f"""
     <h2 id="mxn-path" class="mx-h2">Buy now, refinance later</h2>
     <p class="mx-muted" style="margin-top:10px !important;max-width:780px">Can't qualify for a conventional loan yet? A no doc loan can get you into the home now. We'll also map out the next 8 to 12 months with you, so you can refinance into a lower-cost conventional or Non-QM loan after six on-time payments.</p>
     <ol class="nd-path ss-rv" aria-label="Buy now, refinance later timeline">
-      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><small>Today</small><h3>Buy with a no doc loan</h3><p>Get the home now on your credit and assets, with a 30-year fixed rate and no prepayment penalty.</p></div></li>
-      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><small>Months 1–6</small><h3>Make six on-time payments</h3><p>Your new mortgage builds a payment history while you follow your plan.</p></div></li>
-      <li class="nd-step nd-end"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l4 4 4-4h4"/><path d="M17 7v10"/><path d="m13 13 4 4 4-4"/></svg></span><div><small>Months 6–12</small><h3>Refinance to lower your payment</h3><p>Move into a conventional or Non-QM loan once you qualify, with no penalty for paying off your no doc loan.</p></div></li>
+      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><small>Today</small><h3>Buy with a no doc loan</h3></div></li>
+      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><small>Months 1–6</small><h3>Make six on-time payments</h3></div></li>
+      <li class="nd-step nd-end"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l4 4 4-4h4"/><path d="M17 7v10"/><path d="m13 13 4 4 4-4"/></svg></span><div><small>Months 6–12</small><h3>Refinance to lower your payment</h3></div></li>
     </ol>
     <div class="nd-plan">
       <div class="nd-plan-head">
         <h3>Get your 8–⁠12 month plan</h3>
-        <p>Schedule a free consultation, and your loan officer will build a plan around your goals. It covers:</p>
+        <p>Schedule a free consultation, and your loan officer will build a plan around your goals.</p>
       </div>
-      <ul class="mx-dlist">
-        <li><span class="mx-ck">{ICON['check']}</span><span>File tax returns that show your income, or keep 12–24 months of business bank statements</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>Pay down high-interest debt and credit card balances</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>Make every payment on time to build your credit score</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>Keep your savings in the bank so they're easy to document</span></li>
-        <li><span class="mx-ck">{ICON['check']}</span><span>Review your options with your loan officer at month six</span></li>
-      </ul>
-      <div class="mx-btns">{cta('plan', 'Schedule a consultation')}{call('plan', 'mx-btn mx-btn-w')}</div>
-    </div>
+      <div class="mx-btns">{call('plan', 'mx-btn mx-btn-w')}</div>
     </div>
   </div>
 </section>

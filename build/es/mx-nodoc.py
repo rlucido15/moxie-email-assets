@@ -1,6 +1,9 @@
 # Spanish for /no-doc-loans (root mx-nodoc).
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Schedule a free consultation, and your loan officer will build a plan around your goals.":
+  "Agenda una consulta gratuita y tu oficial de préstamos preparará un plan según tus metas.",
+
  "Get your 8–⁠12 month plan":
   "Obtén tu plan de 8 a 12 meses",
 
