@@ -1,0 +1,828 @@
+<!--
+  MOXIE MORTGAGE · NO DOC LOANS PAGE (/no-doc-loans)
+  Paste this whole file into ONE Lofty "Custom Code / Embed" block. See README.md for setup.
+  Images load from github.com/rlucido15/moxie-email-assets via jsDelivr (pinned commit 7c56298).
+-->
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:500;font-display:swap;src:url(https://cdn.chime.me/doc/fs/upload/2024124/14/c202c01f-272d-4423-9fd7-72c91e452881/Barlow-Medium.ttf) format('truetype'),url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:600;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:700;font-display:swap;src:url(https://cdn.chime.me/doc/fs/upload/2024124/14/05cdcc97-1e84-4a7f-ad8a-f81dbe379c1e/Barlow-Bold.ttf) format('truetype'),url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-700-normal.woff2) format('woff2')}@font-face{font-family:MoxieBarlow;font-style:normal;font-weight:800;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@326b42d/website/fonts/barlow-latin-800-normal.woff2) format('woff2')}.mxp{--navy:#0E2A47;--blue:#1C97AE;--bt:#127C8F;--orange:#F46744;--muted:#4A5868;--line:#DCE6EB;--soft:#F4F8FA;
+  font-family:MoxieBarlow,Barlow,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--navy);font-size:17px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;text-align:left;box-sizing:border-box;width:100%}
+.mxp *,.mxp *::before,.mxp *::after{box-sizing:border-box}
+.mxp h1,.mxp h2,.mxp h3,.mxp p,.mxp ul,.mxp ol,.mxp figure,.mxp blockquote{margin:0;padding:0;font-family:inherit;text-transform:none;letter-spacing:normal}
+.mxp h1,.mxp h2,.mxp h3{color:inherit;text-wrap:balance}
+.mxp p{text-wrap:pretty}
+.mxp ul,.mxp ol{list-style:none !important;padding:0 !important;margin:0}
+.mxp.mxp li{list-style:none !important;margin:0 !important;padding:0 !important;background-image:none !important;text-indent:0 !important}
+.mxp li::before{content:none !important;display:none !important}
+.mxp.mxp .mx-ans li{list-style:disc !important;margin:0 0 4px 22px !important}
+.mxp.mxp .mx-ans ol li,.mxp.mxp .mx-box ol li{list-style:decimal !important;margin-left:22px !important}
+.mxp [hidden]{display:none !important}
+.mxp img{max-width:100%;height:auto;display:block}
+.mxp a{color:var(--bt);text-decoration:none}
+.mxp a:hover{color:#0F5F6E}
+.mxp a:focus-visible,.mxp button:focus-visible,.mxp summary:focus-visible,.mxp input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.mx-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mx-sec{padding:88px 0}
+.mx-soft{background:var(--soft)}
+.mx-eyebrow{font-weight:700;letter-spacing:.14em !important;text-transform:uppercase !important;font-size:14px;color:var(--bt);margin-bottom:12px !important}
+.mx-h1{font-size:clamp(38px,5vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.02em !important}
+.mx-h2{font-size:clamp(30px,3.4vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.015em !important}
+.mx-lede{font-size:20px;color:var(--muted);max-width:580px;margin-top:20px !important}
+.mx-muted{color:var(--muted)}
+.mx-dag{font-weight:400;font-size:.5em;vertical-align:super;line-height:0;margin-left:1px}
+.mx-h1 .mx-dag{font-size:16px;vertical-align:top;position:relative;top:.5em;margin-left:2px}
+.mx-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.mxp .mx-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:12px;font-weight:700;font-size:17px;line-height:1.2;transition:background .15s,color .15s;border:2px solid transparent;cursor:pointer;text-align:center}
+.mxp .mx-btn-p{background:var(--orange);color:var(--navy)}
+.mxp .mx-btn-p:hover{background:#ff7a59;color:var(--navy)}
+.mxp .mx-btn-o{border-color:var(--navy);color:var(--navy)}
+.mxp .mx-btn-o:hover{background:var(--navy);color:#fff}
+.mxp .mx-btn-w{border-color:#fff;color:#fff}
+.mxp .mx-btn-w:hover{background:#fff;color:var(--navy)}
+.mx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.mx-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;transition:transform .15s,border-color .15s;display:flex;flex-direction:column;gap:10px}
+.mx-card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.mx-card h3{font-size:22px;line-height:1.2;font-weight:700}
+.mx-card p{color:var(--muted);font-size:16px}
+.mx-ico{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--blue);display:inline-flex;align-items:center;justify-content:center;margin-bottom:8px}
+.mx-ico svg{width:26px;height:26px}
+.mx-more{margin-top:auto !important;font-weight:700}
+.mx-head{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-end;margin-bottom:36px}
+.mx-head>p{max-width:440px}
+.mx-dark{background:linear-gradient(315deg,#1C97AE 0%,#0D4E66 42%,#0E2A47 100%);color:#fff}
+.mx-dark .mx-eyebrow{color:#7FDCEC}
+.mx-dark p{color:#D3E3EC}
+.mx-hero{padding:56px 0 64px}
+.mx-hero .mx-wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.mx-hero-copy{flex:1 1 470px;min-width:0}
+.mx-hero-media{flex:1 1 420px;min-width:0;position:relative}
+.mx-photo{border-radius:28px;padding:14px;background:linear-gradient(135deg,#1C97AE 0%,#0E2A47 100%)}
+.mx-photo img{width:100%;aspect-ratio:14/9;object-fit:cover;border-radius:18px}
+.mx-badge{position:absolute;left:-18px;bottom:34px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(14,42,71,.18);display:flex;gap:12px;align-items:center}
+.mx-badge-i{width:40px;height:40px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.mx-stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:16px 48px;margin-top:36px !important}
+@media (max-width:520px){.mx-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}.mxp .mx-stats li>span{white-space:normal}}
+
+.mx-stats strong{display:block;font-size:28px;line-height:1.1;font-weight:800}
+.mx-stats li>span{display:block;margin-top:4px;font-size:14px;color:var(--muted);white-space:nowrap}
+.mx-checks{display:flex;flex-direction:column;gap:12px;margin-top:28px !important}
+.mx-checks li{display:flex;gap:12px;align-items:center}
+.mx-ck{width:28px;height:28px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.mx-faq{display:flex;flex-direction:column;gap:12px}
+.mx-faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 24px}
+.mx-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;min-height:60px}
+.mx-faq summary::-webkit-details-marker{display:none}
+.mx-faq summary h3{font-size:19px;line-height:1.35;font-weight:700}
+.mx-pm{flex:none;width:32px;height:32px;border-radius:50%;background:#E3F5F9;color:var(--bt);display:inline-flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:transform .15s}
+.mx-faq details[open] .mx-pm{transform:rotate(45deg);background:var(--navy);color:#fff}
+.mx-ans{padding:0 0 20px;color:#344455;font-size:16px;display:flex;flex-direction:column;gap:8px}
+.mx-ans ul,.mx-ans ol{padding-left:22px !important;display:flex;flex-direction:column;gap:4px}
+.mx-ans ul{list-style:disc}.mx-ans ol{list-style:decimal}
+.mx-cta{background:var(--navy);color:#fff;border-radius:28px;padding:56px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between}
+.mx-cta p{color:#C9D6DF;margin-top:14px !important}
+.mx-cta .mx-btns{margin-top:0}
+.mx-fine{font-size:13px;line-height:1.6;color:var(--muted)}
+.mx-rise{animation:mxRise .5s ease-out both}
+.mx-d2{animation-delay:.12s}
+.mx-fade{animation:mxFade .6s .1s ease-out both}
+@keyframes mxRise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes mxFade{from{opacity:0}to{opacity:1}}
+@media (max-width:640px){.mx-sec{padding:64px 0}.mx-cta{padding:36px 24px}.mx-badge{left:8px;bottom:16px}.mx-hero{padding:32px 0 48px}}
+@media (prefers-reduced-motion:reduce){.mxp *,.mxp *::before,.mxp *::after{animation:none !important;transition:none !important}}.mx-es-wait{visibility:hidden}</style>
+<div class="mxp ss-js" id="mx-nodoc">
+<style>.mxp .mx-tl{display:none}@media (max-width:700px){.mxp .mx-stk-box{overflow:visible !important}.mxp table.mx-stk{display:block;min-width:0 !important;width:100% !important}.mxp .mx-stk caption{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.mxp .mx-stk thead{display:none}.mxp .mx-stk tbody,.mxp .mx-stk tr,.mxp .mx-stk th,.mxp .mx-stk td{display:block;width:auto !important;text-align:left}.mxp .mx-stk tr{padding:18px 18px 16px !important;border-top:1px solid #DCE6EB}.mxp .mx-stk tbody tr:first-child{border-top:0}.mxp .mx-stk th[scope=row]{padding:0 0 6px !important;font-size:18px;font-weight:700;color:#0E2A47;background:none !important}.mxp .mx-stk td{padding:10px 12px !important;margin-top:6px;border-radius:10px;overflow-wrap:anywhere}.mxp .mx-tl{display:block;font-size:12px;line-height:1.4;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A5868;margin-bottom:2px}}</style>
+
+<style>.mx-crumb{font-size:14px;color:var(--muted);padding-top:20px}
+.mx-crumb ol{display:flex;flex-wrap:wrap;gap:6px}
+.mx-crumb li+li::before{content:"›" !important;display:inline !important;margin-right:6px;color:#8A97A3}
+.mx-crumb a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.mx-note{font-size:14px;color:var(--muted);margin-top:14px !important}
+.mx-confirm{background:#FFF1A8;color:#5C4400;font-weight:700;font-size:.85em;padding:1px 6px;border-radius:5px;letter-spacing:0}
+.mx-two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:start}
+.mx-two-faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr)}
+@media (max-width:860px){.mx-two,.mx-two-faq{grid-template-columns:minmax(0,1fr);gap:28px}}
+.mx-prose{display:flex;flex-direction:column;gap:16px;color:#344455}
+.mx-prose p{font-size:18px}
+.mx-box{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:28px}
+.mx-box h3{font-size:22px;font-weight:700;margin-bottom:14px !important}
+.mxp.mxp .mx-dlist li{display:flex;gap:12px;align-items:flex-start;padding:10px 0 !important;border-top:1px solid var(--line)}
+.mx-dlist li:first-child{border-top:0}
+.mx-dlist .mx-ck{margin-top:1px}
+.mx-feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.mx-feat .mx-card:hover{transform:none}
+.mx-tbl-box{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff;-webkit-overflow-scrolling:touch}
+.mxp table{width:100%;border-collapse:collapse;min-width:720px;font-size:16px;margin:0}
+.mxp th,.mxp td{padding:14px 16px;text-align:left;border:0;border-bottom:1px solid var(--line);vertical-align:top;background:none;color:var(--navy)}
+.mxp thead th{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--muted);background:var(--soft)}
+.mxp tbody tr:last-child th,.mxp tbody tr:last-child td{border-bottom:0}
+.mxp tbody th{font-weight:700}
+.mxp tr.mx-hl th,.mxp tr.mx-hl td{background:#EAF7FA}
+.mx-src{font-size:13px;color:var(--muted);margin-top:12px !important}
+.mx-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:32px}
+.mx-points h3{font-size:20px;font-weight:700;margin-bottom:6px !important}
+.mx-points p{color:var(--muted);font-size:16px}
+.mx-steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px !important}
+.mxp.mxp .mx-steps li{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px !important;position:relative}
+.mx-steps li::before{counter-increment:s;content:counter(s) !important;display:inline-flex !important;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:12px}
+.mx-steps h3{font-size:19px;font-weight:700;margin-bottom:6px !important}
+.mx-steps p{color:var(--muted);font-size:16px}
+.mx-tenure{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.mx-tenure .mx-card:hover{transform:none}
+.mx-tag{align-self:flex-start;background:#E3F5F9;color:#0F5F6E;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.mx-callout{margin-top:20px;border-left:4px solid var(--orange);background:#FFF6F3;border-radius:0 16px 16px 0;padding:20px 24px}
+.mx-callout p{color:#3A2A24}
+.mx-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+@media (max-width:860px){.mx-story{grid-template-columns:minmax(0,1fr);gap:28px}}
+.mxp .mx-quote{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:32px}
+.mx-quote blockquote p{color:#fff !important;font-size:21px;line-height:1.45;font-weight:500}
+.mx-quote figcaption{margin-top:16px;color:#BFE6EE;font-size:15px;font-weight:600}
+.mx-stars{color:#FFC94D;letter-spacing:2px;font-size:18px;margin-bottom:12px}
+.mxp .mx-dark a.mx-lnk{color:#7FDCEC;font-weight:700}
+.mx-mainland{font-size:15px;margin-top:16px !important;color:#C9D6DF}
+.mx-fineprint{display:flex;flex-direction:column;gap:10px;margin-top:40px}
+.mxp .mx-nowrap{white-space:nowrap}
+@media (max-width:420px){.mxp .mx-btns .mx-btn{width:100%}}.ss-hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% 10%,#16557A 0%,rgba(22,85,122,0) 60%),linear-gradient(160deg,#0E2A47 0%,#071A2E 100%);color:#fff;padding:72px 0 84px}
+@media (max-width:760px){.ss-hero{padding:44px 0 56px}}
+.ss-hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
+.ss-orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none}
+.ss-orb.a{width:420px;height:420px;background:#1C97AE;left:-120px;top:-80px;animation:ssOrbA 18s ease-in-out infinite}
+.ss-orb.b{width:360px;height:360px;background:#F46744;right:-120px;bottom:-140px;opacity:.28;animation:ssOrbB 22s ease-in-out infinite}
+.ss-orb.c{width:300px;height:300px;background:#2BB5CF;right:30%;top:20%;opacity:.22;animation:ssOrbA 14s ease-in-out infinite reverse}
+@keyframes ssOrbA{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,40px)}}
+@keyframes ssOrbB{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,-30px)}}
+.ss-hero .mx-wrap{position:relative;z-index:1;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:48px;align-items:center;display:grid !important}
+@media (max-width:980px){.ss-hero .mx-wrap{grid-template-columns:minmax(0,1fr);gap:36px}}
+.ss-eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#7FDCEC}
+.mxp .ss-h1{font-size:clamp(36px,5.2vw,62px);line-height:1.04;font-weight:900;color:#fff;letter-spacing:-.01em;margin-top:14px !important}
+.ss-grad{background:linear-gradient(90deg,#7FDCEC,#1C97AE,#F7A38A,#7FDCEC) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:ssGrad 9s ease-in-out infinite}
+@keyframes ssGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.mxp .ss-lede{font-size:19px;line-height:1.55;color:#D3E3EC;max-width:620px;margin-top:18px !important}
+@media (max-width:480px){.mxp .ss-lede{font-size:17px}}
+.ss-hero .mx-btns{margin-top:40px !important;margin-bottom:24px !important}
+.ss-trust{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:#A9C3D3;margin-top:0 !important}
+.ss-trust span{display:inline-flex;align-items:center;gap:6px}
+.ss-trust span::before{content:"✓";color:#7FDCEC;font-weight:800}
+.ss-stage{position:relative;height:360px}
+.ss-card{position:absolute;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:12px 15px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 18px 40px rgba(0,0,0,.25);color:#fff}
+.ss-card small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#A9C3D3}
+.ss-card .ss-big{display:block;font-size:26px;font-weight:900;line-height:1.1;margin-top:4px}
+.ss-card .ss-sub{display:block;font-size:12px;color:#A9C3D3;margin-top:4px}
+.ss-c1{left:9%;top:40px;width:44%;animation:ssF1 4.6s ease-in-out infinite}
+.ss-c2{right:0;top:150px;width:46%;animation:ssF2 5.2s ease-in-out infinite;border-color:rgba(127,220,236,.5)}
+.ss-c2 .ss-big{color:#7FDCEC}
+.ss-c4{right:0;top:0;width:38%;animation:ssF2 5.8s ease-in-out infinite}
+.ss-c5{left:10%;right:10%;top:275px;animation:ssF1 5.4s ease-in-out infinite}
+@keyframes ssF1{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes ssF2{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.ss-c4 .ss-ok{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px}
+.ss-c4 .ss-ok::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:#2FBF71;color:#fff;font-size:12px}
+.mxp .ss-c4 p{color:#C9D6DF;line-height:1.4;font-size:12.5px !important;margin-top:4px !important}
+.ss-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.ss-steps i{display:block;height:6px;border-radius:4px;background:rgba(255,255,255,.15);overflow:hidden;position:relative}
+.ss-steps i::after{content:"";position:absolute;inset:0;width:0;border-radius:4px;transition:width .8s}
+.ss-steps i:nth-child(1)::after{background:#1C97AE;transition-delay:.3s}
+.ss-steps i:nth-child(2)::after{background:#7FDCEC;transition-delay:1s}
+.ss-steps i:nth-child(3)::after{background:#2FBF71;transition-delay:1.7s}
+.ss-go .ss-steps i::after{width:100%}
+.ss-steps-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#A9C3D3;font-weight:700}
+@media (max-width:980px){.ss-stage{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .ss-card{position:relative;animation:none;inset:auto !important;width:auto !important}.ss-c4{grid-column:1/-1;order:-1}.ss-c5{grid-column:1/-1}
+ .ss-c1 .ss-big,.ss-c2 .ss-big{white-space:nowrap;font-size:clamp(16px,4.8vw,24px) !important}}
+@media (max-width:420px){.ss-card{padding:14px}}
+.ss-band{margin-top:-40px;position:relative;z-index:2}
+.ss-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.ss-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ss-stats li:last-child{grid-column:1/-1}}
+.mxp .ss-stats li{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(14,42,71,.08);padding:20px !important}
+.ss-stats b{display:block;font-size:clamp(28px,3.4vw,40px);font-weight:900;color:var(--navy);line-height:1.1}
+.ss-stats span{display:block;margin-top:4px;font-size:15px;color:var(--muted)}
+.ss-calc{background:var(--navy);color:#fff;border-radius:24px;padding:32px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;margin-top:24px}
+@media (max-width:900px){.ss-calc{grid-template-columns:minmax(0,1fr);padding:22px}}
+.ss-calc label,.ss-calc .ss-lab{display:block;font-size:14px;font-weight:700;color:#C9D6DF;margin-bottom:6px}
+.ss-calc .ss-f{margin-top:16px}
+.ss-calc .ss-f:first-child{margin-top:0}
+.mxp .ss-calc input[type=text],.mxp .ss-calc select{width:100%;box-sizing:border-box;border-radius:12px;border:1px solid #39577A;background:#14385C;color:#fff;font-family:inherit;font-size:18px;font-weight:600;padding:12px 14px;height:auto;margin:0}
+.mxp .ss-calc select option{color:var(--navy);background:#fff}
+.ss-tog{display:grid;grid-template-columns:1fr 1fr;background:#14385C;border:1px solid #39577A;border-radius:14px;padding:4px;gap:4px}
+.mxp .ss-tog button{border:0;border-radius:10px;padding:11px 8px;font-family:inherit;font-size:15px;font-weight:800;color:#C9D6DF;background:transparent;cursor:pointer}
+.mxp .ss-tog button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+.ss-hint{font-size:13px;color:#A9C3D3;line-height:1.45;margin-top:6px !important}
+.ss-out{background:#fff;color:var(--navy);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.ss-out small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--muted)}
+.ss-out .ss-q{font-size:clamp(30px,9vw,48px);white-space:nowrap;line-height:1;font-weight:900;margin-top:6px;color:#0F7C8F}
+.ss-out .ss-row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:12px;font-size:15px}
+.ss-out .ss-row b{font-size:17px;white-space:nowrap}
+.ss-out .ss-gain{color:#0F7C8F}
+.mxp .ss-out p{color:var(--muted);line-height:1.5;font-size:13px !important}
+.ss-cbars{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.ss-cb{display:grid;grid-template-columns:92px minmax(0,1fr) 84px;gap:10px;align-items:center;font-size:14px;font-weight:700}
+.ss-cb i{display:block;height:12px;border-radius:7px;background:var(--soft);overflow:hidden}
+.ss-cb b{display:block;height:100%;width:0;border-radius:7px;background:#F7A38A;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.ss-cbq b{background:linear-gradient(90deg,#1C97AE,#7FDCEC)}
+.ss-cb em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.ss-cbq em{color:#0F7C8F}
+.mxp .ss-calc .ss-note{margin-top:14px !important;font-size:14px;border-radius:12px;padding:12px 14px;background:rgba(127,220,236,.12);color:#D3E3EC}
+.mxp .ss-calc .ss-note a{color:#7FDCEC;font-weight:800}
+.mxp .ss-calc .ss-note.ss-warn{background:rgba(244,103,68,.16);color:#FFD9CC}
+.ss-rv{opacity:1}
+.ss-js .ss-rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.ss-js .ss-rv.ss-in{opacity:1;transform:none}
+.ss-tipsec,.ss-glasssec{position:relative;overflow:hidden}
+.ss-tipsec::before,.ss-tipsec::after,.ss-glasssec::before,.ss-glasssec::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.ss-tipsec::before,.ss-glasssec::before{width:520px;height:520px;left:-140px;top:12%;background:rgba(28,151,174,.26)}
+.ss-tipsec::after,.ss-glasssec::after{width:420px;height:420px;right:-110px;bottom:-60px;background:rgba(244,103,68,.16)}
+.ss-tipsec .mx-wrap,.ss-glasssec .mx-wrap{position:relative;z-index:1}
+.ss-tips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px !important}
+@media (max-width:600px){.ss-tips{grid-template-columns:minmax(0,1fr)}}
+.mxp .ss-tips li{display:flex;gap:16px;align-items:flex-start;border-radius:18px;padding:22px !important;-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);box-shadow:0 16px 40px rgba(14,42,71,.1),inset 0 1px 0 rgba(255,255,255,.9);background:linear-gradient(140deg,rgba(255,255,255,.66),rgba(255,255,255,.38)) !important;border:1px solid rgba(255,255,255,.85) !important}
+.mxp .ss-tips li::before{content:none !important;display:none !important}
+.ss-tip-ic{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,rgba(227,245,249,.95),rgba(205,237,243,.85));color:#127C8F;box-shadow:inset 0 0 0 1px rgba(28,151,174,.18)}
+.ss-tip-ic svg{width:24px;height:24px}
+.ss-tips h3{font-size:18px;font-weight:800;margin-top:2px !important}
+.ss-tips p{font-size:15px;color:var(--muted);margin-top:6px !important}
+.mxp .ss-glass{-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%);background:linear-gradient(140deg,rgba(255,255,255,.66),rgba(255,255,255,.38)) !important;border:1px solid rgba(255,255,255,.85) !important;box-shadow:0 16px 40px rgba(14,42,71,.1),inset 0 1px 0 rgba(255,255,255,.9) !important}
+.ss-ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+@media (max-width:1000px){.ss-ways{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ss-ways{grid-template-columns:minmax(0,1fr)}}
+.ss-ways .mx-card{padding:24px;transition:transform .25s,box-shadow .25s}
+.ss-ways .mx-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(14,42,71,.12)}
+.ss-ways h3{font-size:21px;font-weight:800}
+.ss-ways p{color:var(--muted);font-size:16px}
+.ss-num{font-size:14px;font-weight:900;color:var(--orange);letter-spacing:.08em}
+.ss-props{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px !important}
+.mxp .ss-props li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:15px;color:var(--navy);padding:10px 16px !important}
+.ss-props svg{color:#1C97AE;flex:0 0 auto}
+.mxp .ss-props li.ss-noq{background:#FFF1E8;border-color:#F7C8B5;color:#B5441F}
+.ss-props li.ss-noq svg{color:#B5441F}
+.ss-rev{background:linear-gradient(160deg,#0E2A47 0%,#071A2E 100%);color:#fff;position:relative;overflow:hidden}
+.ss-rev .mx-h2{color:#fff}
+.ss-rev-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.ss-stars{color:#F4B63F;letter-spacing:2px}
+.ss-revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+@media (max-width:760px){.ss-revs{grid-template-columns:minmax(0,1fr)}}
+.mxp .ss-revs figure,.mxp .ss-revs .ss-story{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;transition:transform .25s,border-color .25s;margin:0 !important;padding:24px 26px !important}
+.ss-revs figure:hover{transform:translateY(-4px);border-color:rgba(127,220,236,.5)}
+.mxp .ss-revs blockquote{font-size:17px;line-height:1.55;color:#E6EEF3;margin:0 !important;padding:0 !important;border:0 !important}
+.mxp .ss-revs blockquote p{color:#E6EEF3 !important}
+.ss-revs figcaption{margin-top:auto;display:flex;align-items:center;gap:10px;font-weight:800}
+.ss-revs figcaption i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#1C97AE;color:#fff;font-size:15px}
+.ss-revs figcaption small{display:block;font-weight:600;font-size:13px;color:#A9C3D3}
+.mxp .ss-story p{color:#D3E3EC;font-size:17px}
+.mxp .ss-story h3{font-size:22px;font-weight:800;color:#fff}
+.mxp .ss-rev a.ss-all{color:#7FDCEC;font-weight:800}
+@media (prefers-reduced-motion:reduce){.ss-orb,.ss-card,.ss-grad{animation:none !important}.ss-js .ss-rv{opacity:1;transform:none;transition:none}.ss-steps i::after,.ss-cb b{transition:none !important}}.mxp .nd-card{left:50%;top:50%;width:min(400px,92%);transform:translate(-50%,-50%);padding:24px 26px !important}
+.mxp .nd-list{list-style:none !important;margin:12px 0 0 !important;padding:0 !important}
+.mxp.mxp .nd-list li{list-style:none !important;margin:0 !important;padding:10px 0 !important;display:flex;align-items:center;gap:12px;border-top:1px solid rgba(255,255,255,.12);font-size:16px;font-weight:600;color:#E6EEF3}
+.mxp.mxp .nd-list li:first-child{border-top:0}.mxp .nd-list li::before{content:none !important;display:none !important}
+.mxp .nd-ic{width:32px;height:32px;border-radius:9px;background:rgba(127,220,236,.14);color:#7FDCEC;display:grid;place-items:center;flex:none;transition:background .3s,color .3s}
+.mxp .nd-ic svg{width:17px;height:17px}
+.mxp .nd-t{position:relative;transition:color .3s}
+.mxp .nd-t::after{content:"";position:absolute;left:-2px;right:-2px;top:52%;height:2px;border-radius:2px;background:#F7A48E;transform:scaleX(0);transform-origin:left;transition:transform .45s ease}
+.mxp .nd-x .nd-t{color:rgba(230,238,243,.55)}.mxp .nd-x .nd-t::after{transform:scaleX(1)}
+.mxp .nd-x .nd-ic{background:rgba(244,103,68,.18);color:#F7A48E}
+.mxp .nd-no{margin-left:auto;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#F7A48E;opacity:0;transition:opacity .3s}
+.mxp .nd-x .nd-no{opacity:1}
+.mxp .nd-stamp{display:inline-block;margin-top:16px;border:2px solid #2FBF71;color:#7FE3B5;font-weight:800;font-size:14px;padding:4px 12px;border-radius:8px;transform:rotate(-6deg) scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.mxp .nd-stamp.ss-on{transform:rotate(-6deg) scale(1)}
+.mxp .nd-chip{position:absolute;top:-22px;right:-18px;display:flex;align-items:center;gap:9px;padding:9px 14px 9px 9px;border-radius:14px;background:rgba(14,42,71,.86);border:1px solid rgba(127,220,236,.45);box-shadow:0 10px 24px rgba(0,0,0,.3);backdrop-filter:blur(8px);animation:ssF2 5s ease-in-out infinite;color:#fff;font-weight:800;font-size:14px}
+.mxp .nd-chip i{width:32px;height:32px;border-radius:10px;background:#1C97AE;display:grid;place-items:center;font-style:normal}
+.mxp .nd-chip i svg{width:18px;height:18px}
+@media (max-width:980px){.mxp .nd-card{grid-column:1/-1;transform:none !important;left:auto;top:auto}.mxp .nd-chip{right:14px;top:-20px}}
+@media (prefers-reduced-motion:reduce){.mxp .nd-t::after,.mxp .nd-stamp,.mxp .nd-ic,.mxp .nd-no{transition:none !important}.mxp .nd-chip{animation:none !important}}
+.mxp .ss-inel #nd-dp{color:#D9502F !important}
+.mxp .ss-tips li{background:#fff !important;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid #E1EAF0 !important;box-shadow:0 8px 24px rgba(14,42,71,.06)}
+.mxp .nd-tables{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:start;margin-top:28px}
+.mxp .nd-tables h3{font-size:20px;font-weight:800;margin:0 0 12px !important}
+.mxp .nd-tables th[scope=row]{white-space:normal}
+@media (min-width:981px){.mxp .nd-tables table{min-width:0 !important;width:100%}.mxp .nd-tables thead th{white-space:nowrap;letter-spacing:.05em !important;padding-left:12px !important;padding-right:12px !important}.mxp .nd-tables tbody th,.mxp .nd-tables td{padding-left:12px !important;padding-right:12px !important}}
+@media (max-width:980px){.mxp .nd-tables{grid-template-columns:1fr}}</style>
+<section class="ss-hero" aria-labelledby="mxn-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
+  <div class="mx-wrap">
+    <div>
+      <p class="ss-eyebrow"><a href="/loanoptions" style="color:inherit">Loan options</a> · Non-QM</p>
+      <h1 id="mxn-h1" class="ss-h1">No doc <span class="ss-grad">home&nbsp;loans</span></h1>
+      <p class="ss-lede">Buy or refinance without tax returns, W-2s or pay stubs. We qualify you on your credit, your assets and the home, with a 30-year fixed rate and no prepayment penalty.</p>
+      <div class="mx-btns"><a class="mx-btn mx-btn-p" data-cta="hero" href="https://apply.moxiemortgage.com/?src=no-doc-loans_hero">Get pre-approved</a><a class="mx-btn mx-btn-w" data-call="hero" data-mx-phone href="tel:+14806602518"><span data-mx-num data-pre="Call ">Call 480.660.2518</span></a></div>
+      <p class="ss-trust"><span>No income docs</span><span>Up to $2.5 million</span><span>30-year fixed</span></p>
+    </div>
+    <div class="ss-stage" aria-hidden="true">
+      <div class="ss-card nd-card"><div class="nd-chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></i><span>Credit + assets</span></div>
+        <small>Documents you won't need</small>
+        <ul class="nd-list" id="nd-list"><li><span class="nd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><span class="nd-t">Tax returns</span><span class="nd-no">Not needed</span></li><li><span class="nd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><span class="nd-t">W-2s</span><span class="nd-no">Not needed</span></li><li><span class="nd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><span class="nd-t">Pay stubs</span><span class="nd-no">Not needed</span></li><li><span class="nd-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><span class="nd-t">Bank statements</span><span class="nd-no">Not needed</span></li></ul>
+        <span class="nd-stamp" id="nd-stamp"><span aria-hidden="true">&#10003; </span><span>No income docs</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ss-band" aria-label="No doc loan highlights">
+  <div class="mx-wrap" style="flex-direction:column;align-items:stretch">
+    <ul class="ss-stats ss-rv">
+      <li><b>0</b><span>income documents needed</span></li>
+      <li><b>$2.5M</b><span>maximum loan amount</span></li>
+      <li><b data-ss-count="30">30</b><span>year fixed rate, with no prepayment penalty</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-calc">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Down payment</p>
+    <h2 id="mxn-calc" class="mx-h2">See what you'd&nbsp;need</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:720px">Your down payment and reserves depend on your credit score and how you'll use the home.</p>
+    <div class="ss-calc ss-rv" id="nd-calc">
+      <div class="ss-panel">
+        <div class="ss-f"><label for="nd-state">Where you're buying</label><select id="nd-state"><option value="">Choose your state</option><option value="AL">Alabama</option><option value="AK">Alaska</option><option value="AZ">Arizona</option><option value="AR">Arkansas</option><option value="CA">California</option><option value="CO">Colorado</option><option value="CT">Connecticut</option><option value="DE">Delaware</option><option value="DC">District of Columbia</option><option value="FL">Florida</option><option value="GA">Georgia</option><option value="HI">Hawaii</option><option value="ID">Idaho</option><option value="IL">Illinois</option><option value="IN">Indiana</option><option value="IA">Iowa</option><option value="KS">Kansas</option><option value="KY">Kentucky</option><option value="LA">Louisiana</option><option value="ME">Maine</option><option value="MD">Maryland</option><option value="MA">Massachusetts</option><option value="MI">Michigan</option><option value="MN">Minnesota</option><option value="MS">Mississippi</option><option value="MO">Missouri</option><option value="MT">Montana</option><option value="NE">Nebraska</option><option value="NV">Nevada</option><option value="NH">New Hampshire</option><option value="NJ">New Jersey</option><option value="NM">New Mexico</option><option value="NY">New York</option><option value="NC">North Carolina</option><option value="ND">North Dakota</option><option value="OH">Ohio</option><option value="OK">Oklahoma</option><option value="OR">Oregon</option><option value="PA">Pennsylvania</option><option value="RI">Rhode Island</option><option value="SC">South Carolina</option><option value="SD">South Dakota</option><option value="TN">Tennessee</option><option value="TX">Texas</option><option value="UT">Utah</option><option value="VT">Vermont</option><option value="VA">Virginia</option><option value="WA">Washington</option><option value="WV">West Virginia</option><option value="WI">Wisconsin</option><option value="WY">Wyoming</option></select></div>
+        <div class="ss-f"><label for="nd-price">Home price</label><input id="nd-price" type="text" inputmode="numeric" autocomplete="off" value="$600,000"></div>
+        <div class="ss-f"><span class="ss-lab" id="nd-use-l">Home use</span><div class="ss-tog" role="group" aria-labelledby="nd-use-l"><button type="button" data-use="primary" aria-pressed="true">Primary home</button><button type="button" data-use="second" aria-pressed="false">Second home</button></div></div>
+        <div class="ss-f"><label for="nd-cr">Credit score</label><select id="nd-cr"><option value="720">720 or higher</option><option value="700">700 to 719</option><option value="680">680 to 699</option><option value="660">660 to 679</option><option value="640">640 to 659</option></select></div>
+        <p class="ss-hint">No doc loans go from $100,000 to $2.5 million, or $2 million on a second home.</p>
+        <p class="ss-note" data-when="cap" hidden>Above the loan limit, the difference is added to your down payment.</p>
+        <p class="ss-note" data-when="min" hidden>No doc loans start at $100,000.</p>
+        <p class="ss-note ss-warn" data-when="noprog" hidden>Our no doc program isn't available in this state. Call us about other options.</p>
+        <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
+      </div>
+      <div class="ss-out" aria-live="polite"><span id="nd-na" hidden>Not available</span>
+        <div><small>Your down payment</small><div class="ss-q" id="nd-dp">$120,000</div></div>
+        <div class="ss-row"><span>Down payment percentage</span><b id="nd-pct">20%</b></div>
+        <div class="ss-row"><span>Loan amount</span><b id="nd-loan">$480,000</b></div>
+        <div class="ss-row"><span>Reserves to have on hand</span><b id="nd-res">9 months of payments</b></div>
+        <p>Estimates use our no doc program's maximum loan-to-value for your credit score. Reserves are months of your full payment, including taxes, insurance and HOA dues. Not a loan offer.</p>
+        <div class="mx-btns" style="margin:0"><a class="mx-btn mx-btn-p" data-cta="calc" href="https://apply.moxiemortgage.com/?src=no-doc-loans_calc">Get pre-approved</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-what">
+  <div class="mx-wrap mx-two">
+    <div class="mx-prose">
+      <p class="mx-eyebrow">The basics</p>
+      <h2 id="mxn-what" class="mx-h2">What is a no doc&nbsp;loan?</h2>
+      <p class="mx-speak">A no doc loan is a mortgage that skips income documentation. You won't provide tax returns, W-2s, pay stubs or bank statements to prove income, and there's no debt-to-income ratio to meet. Instead, you qualify on your credit history, the assets you have for the down payment and reserves, and the home itself.</p>
+    </div>
+    <div class="mx-box">
+      <h3>Who it's&nbsp;for</h3>
+      <ul class="mx-dlist">
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Self-employed borrowers whose tax returns show big write-offs</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Business owners with income that's hard to document</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Retirees and investors living on savings</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Commission, gig and 1099 earners</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Borrowers with a short work history in the U.S.</span></li>
+        <li><span class="mx-ck"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><span>Anyone who'd rather not share income documents</span></li>
+      </ul>
+      <p class="mx-note">You'll still need a 640 or higher credit score, a down payment and reserves.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-feat">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Program features</p>
+    <h2 id="mxn-feat" class="mx-h2">What our no doc loans&nbsp;offer</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:760px">Terms of the no doc program available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.</p>
+    <ul class="ss-tips ss-rv">
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 14l2.5 2.5L16 11"/></svg></span><div><h3>No income&nbsp;paperwork</h3><p>Skip tax returns, W-2s, pay stubs and bank statement income analysis. There's no debt-to-income ratio to meet.</p></div></li>
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><div><h3>30-year fixed&nbsp;rate</h3><p>Your rate and principal and interest payment never change. No adjustable rates, balloon payments or prepayment penalties.</p></div></li>
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></span><div><h3>Up to $2.5&nbsp;million</h3><p>Borrow from $100,000 to $2.5 million on a primary home, or up to $2 million on a second home.</p></div></li>
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></span><div><h3>Buy or&nbsp;refinance</h3><p>Purchase, refinance to a new rate and term, or take cash out up to 75% of your home's value, including to pay off debt.</p></div></li>
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h3>Gifts&nbsp;welcome</h3><p>Family gifts can cover your whole down payment and closing costs, and sellers can credit up to 6%.</p></div></li>
+      <li><span class="ss-tip-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><div><h3>Second homes&nbsp;too</h3><p>Buy a vacation home with 30% down and a 660 credit score, or 35% down at 640.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-how">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">How it works</p>
+    <h2 id="mxn-how" class="mx-h2">From application to&nbsp;closing</h2>
+    <div class="ss-ways ss-rv">
+      <article class="mx-card"><span class="ss-num">01</span><h3>Share your credit and&nbsp;assets</h3><p>No tax returns or pay stubs. We review your credit, where your down payment is coming from and what you'll have left in reserves.</p></article>
+      <article class="mx-card"><span class="ss-num">02</span><h3>Get the home&nbsp;appraised</h3><p>A full appraisal plus a desk review confirms the value. Loans over $2 million get a second appraisal.</p></article>
+      <article class="mx-card"><span class="ss-num">03</span><h3>Take a short course and&nbsp;close</h3><p>Every borrower completes a $75 online homebuyer course, then you close on a 30-year fixed rate.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-req">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Requirements</p>
+    <h2 id="mxn-req" class="mx-h2">What you'll need to&nbsp;qualify</h2>
+    <div class="nd-tables">
+      <div>
+        <h3>Requirements</h3>
+        <div class="mx-tbl-box mx-stk-box" role="region" aria-label="No doc loan requirements" tabindex="0">
+          <table class="mx-stk"><caption style="position:absolute;left:-9999px">No doc loan requirements</caption>
+            <thead><tr><th scope="col">Requirement</th><th scope="col">What you'll need</th></tr></thead>
+            <tbody><tr><th scope="row">Credit score</th><td><span class="mx-tl">What you'll need</span>640 minimum</td></tr><tr><th scope="row">Credit history</th><td><span class="mx-tl">What you'll need</span>Two accounts open 12+ months, or one open 24+ months. First-time buyers can use 12 months of rent payments.</td></tr><tr><th scope="row">Down payment</th><td><span class="mx-tl">What you'll need</span>20%–35% on a primary home and 30%–35% on a second home, depending on your credit score</td></tr><tr><th scope="row">Reserves</th><td><span class="mx-tl">What you'll need</span>6–9 months of payments, plus 1.5% of the balances on any other financed homes</td></tr><tr><th scope="row">Mortgage history</th><td><span class="mx-tl">What you'll need</span>No 30-day late payments in the past 12 months</td></tr><tr><th scope="row">Bankruptcy, foreclosure or short sale</th><td><span class="mx-tl">What you'll need</span>At least 2 years ago</td></tr><tr><th scope="row">Loan amount</th><td><span class="mx-tl">What you'll need</span>$100,000 to $2.5 million ($2 million on a second home)</td></tr><tr><th scope="row">Homebuyer course</th><td><span class="mx-tl">What you'll need</span>A $75 online course, required on every loan</td></tr><tr><th scope="row">Escrow</th><td><span class="mx-tl">What you'll need</span>Taxes and insurance paid through an escrow account</td></tr></tbody></table>
+        </div>
+      </div>
+      <div>
+        <h3>Maximum loan-to-value by credit&nbsp;score</h3>
+        <div class="mx-tbl-box mx-stk-box" role="region" aria-label="Maximum loan-to-value by credit score" tabindex="0">
+          <table class="mx-stk"><caption style="position:absolute;left:-9999px">Maximum loan-to-value by credit score</caption>
+            <thead><tr><th scope="col">Credit score</th><th scope="col">Buy or refinance</th><th scope="col">Cash-out</th><th scope="col">Second home</th></tr></thead>
+            <tbody><tr><th scope="row">720 or higher</th><td><span class="mx-tl">Buy or refinance</span>80%</td><td><span class="mx-tl">Cash-out</span>75%</td><td><span class="mx-tl">Second home</span>70%</td></tr><tr><th scope="row">700 to 719</th><td><span class="mx-tl">Buy or refinance</span>75%</td><td><span class="mx-tl">Cash-out</span>75%</td><td><span class="mx-tl">Second home</span>70%</td></tr><tr><th scope="row">680 to 699</th><td><span class="mx-tl">Buy or refinance</span>75%</td><td><span class="mx-tl">Cash-out</span>70%</td><td><span class="mx-tl">Second home</span>70%</td></tr><tr><th scope="row">660 to 679</th><td><span class="mx-tl">Buy or refinance</span>70%</td><td><span class="mx-tl">Cash-out</span>65%</td><td><span class="mx-tl">Second home</span>70%</td></tr><tr><th scope="row">640 to 659</th><td><span class="mx-tl">Buy or refinance</span>65%</td><td><span class="mx-tl">Cash-out</span>60%</td><td><span class="mx-tl">Second home</span>65%</td></tr></tbody></table>
+        </div>
+        <p class="mx-note">Buy or refinance and cash-out are for primary homes. Second homes are purchases only. Homes in declining markets get 5% less.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-fit">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Compare</p>
+    <h2 id="mxn-fit" class="mx-h2">Other loans to&nbsp;consider</h2>
+    <div class="ss-ways ss-rv">
+      <div class="mx-card"><h3>Self-employed loans</h3><p>Qualify on your business or personal bank deposits instead of tax returns.</p><a class="mx-more" href="/nonqm">See self-employed loans →</a></div>
+      <div class="mx-card"><h3>DSCR&nbsp;loans</h3><p>Buying a rental? Qualify on the property's rent instead of your income.</p><a class="mx-more" href="/dscr">See DSCR loans →</a></div>
+      <div class="mx-card"><h3>Conventional loans</h3><p>If your tax returns show enough income, a conventional loan usually has a lower rate and as little as 3% down.</p><a class="mx-more" href="/loanoptions">See all loan options →</a></div>
+    </div>
+    <p class="mx-note">Buying a condo in a project that doesn't meet Fannie Mae's rules? See our <a href="/nonwarrantable">non-warrantable condo loans</a>.</p>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-why">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Why Moxie</p>
+    <h2 id="mxn-why" class="mx-h2">Why use a wholesale lender for a no doc&nbsp;loan</h2>
+    <div class="ss-ways ss-rv">
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></span><h3>Matched to the right&nbsp;program</h3><p>No doc, bank statement or DSCR: we compare the options for your situation and show you the one that costs the least.</p></div>
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><h3>Wholesale&nbsp;pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.<span class="mx-dag">†</span></p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
+      <div class="mx-card"><span class="mx-ico"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><h3>Talk to a loan&nbsp;expert</h3><p>Not sure which loan fits? A Moxie loan expert can walk you through your options.</p><a class="mx-more" data-call="why" data-mx-phone href="tel:+14806602518"><span data-mx-num data-pre="Call ">Call 480.660.2518</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-faq">
+  <div class="mx-wrap mx-two mx-two-faq">
+    <div>
+      <p class="mx-eyebrow">FAQs</p>
+      <h2 id="mxn-faq" class="mx-h2">No doc loan&nbsp;questions</h2>
+      <p class="mx-muted" style="margin-top:14px !important">Don't see yours? Call <a class="mx-nowrap" data-call="faq" data-mx-phone href="tel:+14806602518"><span data-mx-num data-pre="">480.660.2518</span></a>.</p>
+    </div>
+    <div class="mx-faq"><details open><summary><h3>What is a no doc&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>A no doc loan is a mortgage that doesn't require income documentation. You won't provide tax returns, W-2s, pay stubs or bank statements to prove income, and there's no debt-to-income ratio to meet.</p><p>Instead, you qualify on your credit history, the assets you have for the down payment and reserves, and the home itself.</p></div></details><details><summary><h3>Do I need to show any&nbsp;income?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>No. Your income isn't stated on the application or calculated. You will document your assets with a recent statement or a secure account connection, and you'll sign the program's standard forms, including IRS Forms 4506-C and 8821.</p></div></details><details><summary><h3>What credit score do I need for a no doc&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>At least 640. A higher score lowers your down payment: 720 and up qualifies for 20% down on a primary home.</p><p>You'll also need two credit accounts open 12 months or more, or one open 24 months or more. First-time buyers can use 12 months of on-time rent payments toward this.</p></div></details><details><summary><h3>How much do I need to put&nbsp;down?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>On a primary home, 20% down with a 720 credit score, 25% with 680 to 719, 30% with 660 to 679 and 35% with 640 to 659. Second homes need 30% down with a 660 score, or 35% with 640.</p><p>Gifts from immediate family can cover your whole down payment and closing costs, and sellers can credit up to 6%.</p></div></details><details><summary><h3>How much do I need in&nbsp;reserves?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Six to nine months of your full payment, including taxes, insurance and HOA dues. If you own other financed homes, add 1.5% of their mortgage balances.</p><p>Retirement and investment accounts count at full value. Gift funds can't be used for reserves.</p></div></details><details><summary><h3>Can I refinance or take cash out with a no doc&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't available in Texas.</p></div></details><details><summary><h3>Can I use a no doc loan for an investment property?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>No. No doc loans are for primary homes and second homes. For a rental, see our <a href="/dscr">DSCR loans</a>, which qualify you on the property's rent.</p></div></details><details><summary><h3>What kinds of homes&nbsp;qualify?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Single-family homes, townhomes, PUDs, 2–4 unit homes, modular and rural homes, and condos. Warrantable condos go up to 70% of the value, detached condos up to 75% and non-warrantable condos up to 50%.</p><p>Manufactured and log homes, condotels, co-ops, properties over 20 acres and working farms aren't eligible, and neither are Florida condos in projects 20 or more years old.</p></div></details><details><summary><h3>Who is eligible for a no doc&nbsp;loan?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>U.S. citizens, permanent residents and non-permanent residents with a Social Security number and an eligible visa with at least one year remaining. Every borrower must live in the home, and you can hold title in your own name or a revocable trust, but not an LLC.</p></div></details><details><summary><h3>Where are no doc loans&nbsp;available?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>In most states. Our no doc program isn't available in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.</p></div></details><details><summary><h3>Are rates higher on no doc&nbsp;loans?</h3><span class="mx-pm" aria-hidden="true">+</span></summary><div class="mx-ans"><p>Generally, yes. No doc loans cost a little more than conventional loans because they skip income verification. They come with a 30-year fixed rate, no prepayment penalty and no balloon payment, and taxes and insurance are paid through an escrow account.</p></div></details></div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-cta" style="padding-top:24px">
+  <div class="mx-wrap" style="display:block">
+    <div class="mx-cta">
+      <div style="flex:1 1 420px">
+        <h2 id="mxn-cta" class="mx-h2" style="color:#fff">Skip the income&nbsp;paperwork</h2>
+        <p>Tell us about your credit and assets, and we'll show you what you qualify for.</p>
+      </div>
+      <div class="mx-btns"><a class="mx-btn mx-btn-p" data-cta="cta" href="https://apply.moxiemortgage.com/?src=no-doc-loans_cta">Get pre-approved</a><a class="mx-btn mx-btn-w" data-call="cta" data-mx-phone href="tel:+14806602518"><span data-mx-num data-pre="Call ">Call 480.660.2518</span></a></div>
+    </div>
+    <div class="mx-fineprint mx-fine">
+      <p><span class="mx-dag">†</span> Moxie Mortgage's 30-year fixed rates averaged 0.688% lower than Rocket Mortgage's across 98 weeks from April 2024 to November 2026, comparing the same scenario each week: a $275,000 loan, 740 credit score and 80% loan-to-value. Your rate depends on your credit, loan and market conditions. <a href="/rate-study">See the full rate study</a>.</p>
+      <p>Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes and aren't available in every state. A homebuyer education course is required. This is not a commitment to lend; all loans are subject to credit approval.</p>
+      <p>Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["FinancialService","Organization"],"@id":"https://moxiemortgage.com/#org","name":"Moxie Mortgage","url":"https://moxiemortgage.com/","logo":"https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/moxie-wordmark-white-640.png","telephone":"+1-480-660-2518","email":"hello@moxiemortgage.com","address":{"@type":"PostalAddress","streetAddress":"5559 S Sossaman Rd, Bldg 1 Ste 101","addressLocality":"Mesa","addressRegion":"AZ","postalCode":"85212","addressCountry":"US"},"areaServed":{"@type":"Country","name":"United States"},"slogan":"Wholesale mortgage pricing without the retail markup","award":"Scotsman Guide Top Originator","knowsAbout":["Wholesale mortgages","Home purchase loans","Mortgage refinancing","Home equity lines of credit (HELOC)","FHA loans","VA loans","Jumbo loans","Non-QM loans","Mortgage rate locks"],"identifier":{"@type":"PropertyValue","propertyID":"NMLS","value":"1660690"},"parentOrganization":{"@type":"Organization","name":"NEXA Lending"},"contactPoint":[{"@type":"ContactPoint","telephone":"+1-480-660-2518","contactType":"customer service","areaServed":"US"},{"@type":"ContactPoint","telephone":"+1-808-818-5618","contactType":"customer service","areaServed":"US-HI","email":"aloha@moxiemortgage.com"}]},{"@type":"WebPage","@id":"https://moxiemortgage.com/no-doc-loans#webpage","url":"https://moxiemortgage.com/no-doc-loans","name":"No Doc Loans: No Income Docs or Tax Returns | Moxie","description":"No doc mortgage loans that qualify you on your credit, assets and the home instead of tax returns, W-2s or pay stubs. 30-year fixed, up to $2.5 million.","isPartOf":{"@type":"WebSite","@id":"https://moxiemortgage.com/#website","url":"https://moxiemortgage.com/","name":"Moxie Mortgage","publisher":{"@id":"https://moxiemortgage.com/#org"}},"about":{"@id":"https://moxiemortgage.com/#org"},"inLanguage":"en-US","breadcrumb":{"@id":"https://moxiemortgage.com/no-doc-loans#breadcrumb"},"dateModified":"2026-12-09","speakable":{"@type":"SpeakableSpecification","cssSelector":[".ss-h1",".ss-lede",".mx-speak"]}},{"@type":"BreadcrumbList","@id":"https://moxiemortgage.com/no-doc-loans#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://moxiemortgage.com/"},{"@type":"ListItem","position":2,"name":"Loan options","item":"https://moxiemortgage.com/loanoptions"},{"@type":"ListItem","position":3,"name":"No doc loans","item":"https://moxiemortgage.com/no-doc-loans"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a no doc loan?","acceptedAnswer":{"@type":"Answer","text":"A no doc loan is a mortgage that doesn't require income documentation. You won't provide tax returns, W-2s, pay stubs or bank statements to prove income, and there's no debt-to-income ratio to meet. Instead, you qualify on your credit history, the assets you have for the down payment and reserves, and the home itself."}},{"@type":"Question","name":"Do I need to show any income?","acceptedAnswer":{"@type":"Answer","text":"No. Your income isn't stated on the application or calculated. You will document your assets with a recent statement or a secure account connection, and you'll sign the program's standard forms, including IRS Forms 4506-C and 8821."}},{"@type":"Question","name":"What credit score do I need for a no doc loan?","acceptedAnswer":{"@type":"Answer","text":"At least 640. A higher score lowers your down payment: 720 and up qualifies for 20% down on a primary home. You'll also need two credit accounts open 12 months or more, or one open 24 months or more. First-time buyers can use 12 months of on-time rent payments toward this."}},{"@type":"Question","name":"How much do I need to put down?","acceptedAnswer":{"@type":"Answer","text":"On a primary home, 20% down with a 720 credit score, 25% with 680 to 719, 30% with 660 to 679 and 35% with 640 to 659. Second homes need 30% down with a 660 score, or 35% with 640. Gifts from immediate family can cover your whole down payment and closing costs, and sellers can credit up to 6%."}},{"@type":"Question","name":"How much do I need in reserves?","acceptedAnswer":{"@type":"Answer","text":"Six to nine months of your full payment, including taxes, insurance and HOA dues. If you own other financed homes, add 1.5% of their mortgage balances. Retirement and investment accounts count at full value. Gift funds can't be used for reserves."}},{"@type":"Question","name":"Can I refinance or take cash out with a no doc loan?","acceptedAnswer":{"@type":"Answer","text":"Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't available in Texas."}},{"@type":"Question","name":"Can I use a no doc loan for an investment property?","acceptedAnswer":{"@type":"Answer","text":"No. No doc loans are for primary homes and second homes. For a rental, see our DSCR loans, which qualify you on the property's rent."}},{"@type":"Question","name":"What kinds of homes qualify?","acceptedAnswer":{"@type":"Answer","text":"Single-family homes, townhomes, PUDs, 2–4 unit homes, modular and rural homes, and condos. Warrantable condos go up to 70% of the value, detached condos up to 75% and non-warrantable condos up to 50%. Manufactured and log homes, condotels, co-ops, properties over 20 acres and working farms aren't eligible, and neither are Florida condos in projects 20 or more years old."}},{"@type":"Question","name":"Who is eligible for a no doc loan?","acceptedAnswer":{"@type":"Answer","text":"U.S. citizens, permanent residents and non-permanent residents with a Social Security number and an eligible visa with at least one year remaining. Every borrower must live in the home, and you can hold title in your own name or a revocable trust, but not an LLC."}},{"@type":"Question","name":"Where are no doc loans available?","acceptedAnswer":{"@type":"Answer","text":"In most states. Our no doc program isn't available in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000."}},{"@type":"Question","name":"Are rates higher on no doc loans?","acceptedAnswer":{"@type":"Answer","text":"Generally, yes. No doc loans cost a little more than conventional loans because they skip income verification. They come with a 30-year fixed rate, no prepayment penalty and no balloon payment, and taxes and insurance are paid through an escrow account."}}]}]}</script>
+<script>
+(function () {
+  var MX = window.MX || (window.MX = {});
+  if (MX.i18n && MX.i18n.v >= 3) return;   // an older embed's engine is replaced by this newer one
+  var KEY = 'mx_lang', ATTRS = ['aria-label', 'title', 'placeholder', 'alt'];
+  function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(l) { try { localStorage.setItem(KEY, l); } catch (e) {} }
+  var q = null; try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  var lang = (q === 'es' || q === 'en') ? q : (saved() === 'es' ? 'es' : 'en');
+  if (q === 'es' || q === 'en') save(lang);
+  function withLang(href) {
+    try {
+      var u = new URL(href, location.href);
+      if (u.origin !== location.origin || /^(mailto|tel):/.test(href)) return null;
+      if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
+      return u.pathname + u.search + u.hash;
+    } catch (e) { return null; }
+  }
+  function links(scope) {
+    (scope || document).querySelectorAll('a[href]').forEach(function (a) {
+      var h = a.getAttribute('href'); if (!h || h.charAt(0) === '#' || a.hasAttribute('data-mx-nolang')) return;
+      var n = withLang(h); if (n !== null && n !== h) a.setAttribute('href', n);
+    });
+  }
+  function apply(scope) {
+    scope = scope || document;
+    scope.querySelectorAll('[data-es]').forEach(function (el) {
+      if (!el.hasAttribute('data-en')) el.setAttribute('data-en', el.innerHTML);
+      el.innerHTML = lang === 'es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
+    });
+    ATTRS.forEach(function (a) {
+      scope.querySelectorAll('[data-es-' + a.replace('aria-label', 'aria') + ']').forEach(function (el) {
+        var k = 'data-es-' + a.replace('aria-label', 'aria'), ke = 'data-en-' + a.replace('aria-label', 'aria');
+        if (!el.hasAttribute(ke)) el.setAttribute(ke, el.getAttribute(a) || '');
+        el.setAttribute(a, lang === 'es' ? el.getAttribute(k) : el.getAttribute(ke));
+      });
+    });
+    links(scope);
+  }
+  // Whole-body swap for page embeds: <template data-mx-es> holds the Spanish markup for that root.
+  function swap(root) {
+    var t = root && root.querySelector('template[data-mx-es]');
+    if (!t) return false;
+    var host = root.querySelector('[data-mx-body]');
+    if (!host) return false;
+    if (!host.__en) host.__en = host.innerHTML;
+    host.innerHTML = lang === 'es' ? t.innerHTML : host.__en;
+    return true;
+  }
+
+  // ---- dictionary translation: swaps text nodes / attributes in place, so every listener, form and calculator keeps working.
+  // D = { t: { "English text": "Spanish text", ... }, r: [ ["^regex source$", "Spanish with $1"], ... ] }
+  var REGS = [], TATTR = ['placeholder', 'aria-label', 'title', 'alt'];
+  var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, NOSCRIPT: 1, TEMPLATE: 1, CODE: 1 };
+  function norm(s) { return s.replace(/\s+/g, ' ').trim(); }
+  function look(reg, raw) {
+    var k = norm(raw); if (!k) return null;
+    var v = reg.t[k]; if (v != null) return v;
+    for (var i = 0; i < reg.rx.length; i++) { if (reg.rx[i][0].test(k)) return k.replace(reg.rx[i][0], reg.rx[i][1]); }
+    return null;
+  }
+  function skipEl(el) { for (; el && el !== document; el = el.parentNode) { if (el.nodeType === 1 && (SKIP[el.tagName] || el.hasAttribute('data-mx-noi18n'))) return true; } return false; }
+  function doText(reg, n) {
+    if (lang === 'es') {
+      var cur = n.nodeValue;
+      if (n.__mxEs != null && cur === n.__mxEs) return;
+      var es = look(reg, cur); if (es == null) return;
+      n.__mxEn = cur; var m = cur.match(/^(\s*)[\s\S]*?(\s*)$/);
+      n.__mxEs = m[1] + es + m[2]; n.nodeValue = n.__mxEs;
+    } else if (n.__mxEn != null) {
+      if (n.nodeValue === n.__mxEs) n.nodeValue = n.__mxEn;
+      n.__mxEn = n.__mxEs = null;
+    }
+  }
+  function doAttrs(reg, el) {
+    var list = TATTR.slice(); if (el.tagName === 'INPUT' && /^(submit|button)$/i.test(el.type)) list.push('value');
+    for (var i = 0; i < list.length; i++) {
+      var a = list[i]; if (!el.hasAttribute(a) || el.hasAttribute('data-es-' + a.replace('aria-label', 'aria'))) continue;
+      var store = el.__mxA || (el.__mxA = {}), cur = el.getAttribute(a);
+      if (lang === 'es') {
+        if (store[a] && cur === store[a].es) continue;
+        var es = look(reg, cur); if (es == null) continue;
+        store[a] = { en: cur, es: es }; el.setAttribute(a, es);
+      } else if (store[a]) { if (cur === store[a].es) el.setAttribute(a, store[a].en); delete store[a]; }
+    }
+  }
+  function walk(reg, node) {
+    if (node.nodeType === 3) { if (!skipEl(node.parentNode)) doText(reg, node); return; }
+    if (node.nodeType !== 1 || SKIP[node.tagName] || node.hasAttribute('data-mx-noi18n')) return;
+    doAttrs(reg, node);
+    if (node.tagName === 'TEMPLATE') return;
+    var tw = document.createTreeWalker(node, 5, null), n;
+    while ((n = tw.nextNode())) {
+      if (n.nodeType === 1) { if (SKIP[n.tagName] || n.hasAttribute('data-mx-noi18n')) continue; doAttrs(reg, n); }
+      else if (!skipEl(n.parentNode)) doText(reg, n);
+    }
+  }
+  function run(reg) {
+    reg.busy = true; walk(reg, reg.root); reg.busy = false;
+    if (lang === 'es' && !reg.obs && window.MutationObserver) {
+      reg.obs = new MutationObserver(function (ms) {
+        if (reg.busy || lang !== 'es') return; reg.busy = true;
+        ms.forEach(function (m) {
+          if (m.type === 'characterData') doText(reg, m.target);
+          else if (m.type === 'attributes') doAttrs(reg, m.target);
+          else m.addedNodes.forEach(function (x) { walk(reg, x); });
+        });
+        reg.busy = false;
+      });
+      reg.obs.observe(reg.root, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: TATTR.concat('value') });
+    }
+  }
+  function dict(root, D) {
+    if (!root || !D) return;
+    var rx = (D.r || []).map(function (p) { return [new RegExp(p[0]), p[1]]; });
+    var t = {}; for (var k in D.t) if (Object.prototype.hasOwnProperty.call(D.t, k)) t[norm(k)] = D.t[k];
+    var reg = { root: root, t: t, rx: rx }; REGS.push(reg); run(reg); return reg;
+  }
+  // lazy dictionaries: English visitors never download them; Spanish visitors fetch once (cached by the CDN)
+  var PEND = [];
+  function fire(root) { try { document.dispatchEvent(new CustomEvent('mx:lang', { detail: { lang: lang, root: root } })); } catch (e) {} }
+  function fetchDict(p) {
+    if (p.state) return; p.state = 'loading';
+    if (lang === 'es') p.root.classList.add('mx-es-wait');
+    var done = function () { p.root.classList.remove('mx-es-wait'); };
+    var t = setTimeout(done, 2500);
+    fetch(p.url).then(function (r) { return r.json(); }).then(function (D) {
+      p.state = 'ok'; dict(p.root, D); clearTimeout(t); done(); fire(p.root);
+    }).catch(function () { p.state = null; clearTimeout(t); done(); });
+  }
+  function load(root, url) {
+    if (!root || !url) return;
+    var p = { root: root, url: url }; PEND.push(p);
+    if (lang === 'es') fetchDict(p);
+  }
+  // translate / un-translate a single string with the page dictionaries (for scripts that rebuild text themselves)
+  function lookAny(s) { for (var i = 0; i < REGS.length; i++) { var v = look(REGS[i], s); if (v != null) return v; } return null; }
+  function rev(s) {
+    var k = norm(s);
+    for (var i = 0; i < REGS.length; i++) {
+      var r = REGS[i]; if (!r.rv) { r.rv = {}; for (var e in r.t) r.rv[norm(r.t[e])] = e; }
+      if (r.rv[k] != null) return r.rv[k];
+    }
+    return null;
+  }
+  function syncUrl() {
+    try {
+      var u = new URL(location.href);
+      if (lang === 'es') u.searchParams.set('lang', 'es'); else u.searchParams.delete('lang');
+      if (u.href !== location.href) history.replaceState(history.state, '', u.href);
+    } catch (e) {}
+  }
+  MX.i18n = {
+    v: 3,
+    get lang() { return lang; },
+    t: function (en, es) { return lang === 'es' ? es : en; },
+    apply: apply, swap: swap, links: links, dict: dict, load: load,
+    text: function (en) { return lang === 'es' ? (lookAny(en) || en) : en; },
+    en: function (s) { return rev(s) || s; },
+    set: function (l) {
+      l = l === 'es' ? 'es' : 'en'; if (l === lang) return;
+      lang = l; save(l); syncUrl(); document.documentElement.lang = l === 'es' ? 'es' : 'en-US';
+      apply(document);
+      REGS.forEach(run); PEND.forEach(function (p) { if (l === 'es') fetchDict(p); });
+      try { document.dispatchEvent(new CustomEvent('mx:lang', { detail: { lang: l } })); } catch (e) {}
+      if (MX.track) MX.track('language_switch', { lang: l });
+    }
+  };
+  syncUrl();
+  if (lang === 'es') document.documentElement.lang = 'es';
+  function ready() { apply(document); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+})();
+(function () {
+var MX = window.MX || (window.MX = {});
+MX.store = {
+  get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+  set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  del: function (k) { try { localStorage.removeItem(k); } catch (e) {} },
+  sget: function (k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+  sset: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+};
+MX.track = function (name, data) {
+  var p = Object.assign({ event: name }, data || {});
+  window.dataLayer = window.dataLayer || []; window.dataLayer.push(p);
+  /* send to Moxie's own GA4 property (G-QK728GG22P); without send_to, Lofty's gtag routes events to its own property only */
+  if (typeof window.gtag === 'function') window.gtag('event', name, Object.assign({}, data || {}, { send_to: 'G-QK728GG22P' }));
+};
+MX.fullBleed = function (root) {
+  function fit() {
+    for (var el = root.parentElement; el && el !== document.body; el = el.parentElement) {
+      var cs = getComputedStyle(el);
+      if (/(hidden|clip)/.test(cs.overflowX + cs.overflow)) { el.style.overflow = 'visible'; el.style.overflowX = 'visible'; }
+    }
+    root.style.marginLeft = '0px'; root.style.width = 'auto'; root.style.maxWidth = 'none';
+    var left = root.getBoundingClientRect().left;
+    root.style.width = document.documentElement.clientWidth + 'px';
+    root.style.marginLeft = (-left) + 'px';
+  }
+  fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  document.documentElement.style.overflowX = 'hidden';
+};
+MX.visitor = function () {
+  var qs = new URLSearchParams(location.search), S = MX.store;
+  var override = (qs.get('hero') || '').toLowerCase();
+  if (override === 'reset') { S.del('mx_visits'); S.del('mx_ab'); override = ''; }
+  var visits = parseInt(S.get('mx_visits') || '0', 10);
+  if (!S.sget('mx_counted')) { visits += 1; S.set('mx_visits', String(visits)); S.sset('mx_counted', '1'); }
+  return { qs: qs, override: override, returning: override === 'returning' || (override !== 'default' && override !== 'hawaii' && visits > 1) };
+};
+MX.region = function (qs, override, cb) {
+  if (override === 'hawaii' || (qs.get('geo') || '').toUpperCase() === 'HI') return cb(true);
+  if (override === 'default') return cb(false);
+  try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Pacific/Honolulu') return cb(true); } catch (e) {}
+  var cached = MX.store.sget('mx_region');
+  if (cached !== null) return cb(/^hawaii$/i.test(cached));
+  var done = false;
+  var finish = function (r) { if (done) return; done = true; MX.store.sset('mx_region', r || ''); cb(/^hawaii$/i.test(r || '')); };
+  setTimeout(function () { finish(''); }, 2500);
+  fetch('https://get.geojs.io/v1/ip/geo.json').then(function (r) { return r.json(); })
+    .then(function (d) { finish(d && (d.country_code || '').toUpperCase() === 'US' ? d.region : ''); })
+    .catch(function () {
+      fetch('https://ipapi.co/json/').then(function (r) { return r.json(); })
+        .then(function (d) { finish(d && (d.country_code || '').toUpperCase() === 'US' ? d.region : ''); }).catch(function () { finish(''); });
+    });
+};
+MX.applyHero = function (root, v) {
+  Object.keys(v).forEach(function (k) {
+    var el = root.querySelector('[data-mx="' + k + '"]');
+    if (!el) return;
+    if (k === 'img') { el.srcset = v.img.srcset; el.src = v.img.src; el.alt = v.img.alt; }
+    else if (k === 'cta2') { el.textContent = v.cta2.text; el.href = v.cta2.href; }
+    else if (k === 'cta') { el.textContent = v.cta.text; el.href = v.cta.href; }
+    else if (k === 'dag') { el.hidden = !v.dag; }
+    else el.textContent = v[k];
+  });
+};
+var root = document.getElementById('mx-nodoc');
+MX.fullBleed(root);
+MX.i18n.load(root, 'https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@23e34d1/website/es/mx-nodoc.json');
+
+root.classList.add('ss-js');
+var PAGE = 'no-doc-loans', ST = ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"], NOLEND = ["NY", "MA"], NOPROG = ["DC", "ME", "MD", "NV", "PA", "WA", "WV"], N2A = {"alabama":"AL","alaska":"AK","arizona":"AZ","arkansas":"AR","california":"CA","colorado":"CO","connecticut":"CT","delaware":"DE","district of columbia":"DC","florida":"FL","georgia":"GA","hawaii":"HI","idaho":"ID","illinois":"IL","indiana":"IN","iowa":"IA","kansas":"KS","kentucky":"KY","louisiana":"LA","maine":"ME","maryland":"MD","massachusetts":"MA","michigan":"MI","minnesota":"MN","mississippi":"MS","missouri":"MO","montana":"MT","nebraska":"NE","nevada":"NV","new hampshire":"NH","new jersey":"NJ","new mexico":"NM","new york":"NY","north carolina":"NC","north dakota":"ND","ohio":"OH","oklahoma":"OK","oregon":"OR","pennsylvania":"PA","rhode island":"RI","south carolina":"SC","south dakota":"SD","tennessee":"TN","texas":"TX","utah":"UT","vermont":"VT","virginia":"VA","washington":"WA","west virginia":"WV","wisconsin":"WI","wyoming":"WY"};
+var $ = function (id) { return root.querySelector('#' + id); };
+var st = $('nd-state'), pr = $('nd-price'), crs = $('nd-cr'), use = 'primary';
+var LTV = { primary: { 720: .8, 700: .75, 680: .75, 660: .7, 640: .65 }, second: { 720: .7, 700: .7, 680: .7, 660: .7, 640: .65 } };
+var CAP = { primary: 2500000, second: 2000000 };
+var money = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+var num = function () { var v = parseInt((pr.value || '').replace(/[^0-9]/g, ''), 10); return isNaN(v) ? 0 : v; };
+function show(when, on) { root.querySelectorAll('[data-when="' + when + '"]').forEach(function (el) { el.hidden = !on; }); }
+function phones(hi) {
+  root.querySelectorAll('[data-mx-phone]').forEach(function (a) {
+    a.href = 'tel:' + (hi ? '+18088185618' : '+14806602518');
+    var n = a.querySelector('[data-mx-num]'); if (n) n.textContent = (n.getAttribute('data-pre') || '') + (hi ? '808.818.5618' : '480.660.2518');
+  });
+}
+// no doc program: max LTV by credit score and home use; $100k minimum, $2.5M / $2M maximum loan
+function calc() {
+  var s = st.value, p = num(), l = LTV[use][crs.value] || .65;
+  var loan = Math.min(p * l, CAP[use]), dp = Math.max(0, p - loan), na = NOPROG.indexOf(s) > -1 || NOLEND.indexOf(s) > -1;
+  var res = (use === 'primary' && p && loan / p > .75) ? 9 : 6;
+  $('nd-calc').classList.toggle('ss-inel', na);
+  if (na) {
+    $('nd-dp').textContent = ($('nd-na') || {}).textContent || 'Not available';
+    $('nd-pct').textContent = $('nd-loan').textContent = $('nd-res').textContent = '—';
+  } else {
+    $('nd-dp').textContent = money(dp);
+    $('nd-pct').textContent = (p ? Math.round(dp / p * 100) : 0) + '%';
+    $('nd-loan').textContent = money(loan);
+    $('nd-res').textContent = res + ' months of payments';
+  }
+  show('cap', !na && p * l > CAP[use]); show('min', !na && p > 0 && loan < 100000);
+  show('noprog', NOPROG.indexOf(s) > -1); show('nolend', NOLEND.indexOf(s) > -1);
+  phones(s === 'HI');
+}
+function pick(s, how) {
+  if (ST.indexOf(s) < 0) return; st.value = s; calc();
+  MX.store.sset('mx_nd_state', s);
+  if (how) MX.track('nodoc_state', { page: PAGE, state: s, how: how });
+}
+st.addEventListener('change', function () { if (st.value) pick(st.value, 'select'); else calc(); });
+crs.addEventListener('change', calc);
+root.querySelectorAll('[data-use]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    use = b.getAttribute('data-use');
+    root.querySelectorAll('[data-use]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    calc();
+  });
+});
+pr.addEventListener('input', calc);
+pr.addEventListener('blur', function () { var p = num(); if (p) pr.value = money(p); calc(); MX.track('nodoc_calc', { page: PAGE, price: p, credit: crs.value, use: use }); });
+root.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a'); if (!a || !root.contains(a)) return;
+  if (a.hasAttribute('data-cta')) MX.track('cta_click', { page: PAGE, position: a.getAttribute('data-cta'), cta: a.textContent.trim(), state: st.value });
+  else if (a.hasAttribute('data-call')) MX.track('call_click', { page: PAGE, position: a.getAttribute('data-call'), phone: a.getAttribute('href').replace('tel:', '') });
+});
+root.querySelectorAll('.mx-faq details').forEach(function (d) {
+  d.addEventListener('toggle', function () { if (d.open) MX.track('faq_open', { page: PAGE, question: d.querySelector('h3').textContent }); });
+});
+// starting state: ?state=XX, then this visit's earlier choice, then the visitor's location (US only)
+var V = MX.visitor(), q = (V.qs.get('state') || '').toUpperCase(), saved = MX.store.sget('mx_nd_state');
+calc();
+if (ST.indexOf(q) > -1) pick(q, 'url');
+else if (saved && ST.indexOf(saved) > -1) pick(saved);
+else MX.region(V.qs, V.override, function (hi) {
+  if (st.value) return;
+  if (hi) return pick('HI', 'geo');
+  var r = (MX.store.sget('mx_region') || '').toLowerCase();
+  if (N2A[r]) pick(N2A[r], 'geo');
+});
+
+// hero: the income documents get crossed off one by one, then the stamp lands
+(function () {
+  var items = root.querySelectorAll('#nd-list li'), stamp = root.querySelector('#nd-stamp');
+  if (!items.length) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { items.forEach(function (li) { li.classList.add('nd-x'); }); stamp.classList.add('ss-on'); return; }
+  function run() {
+    items.forEach(function (li) { li.classList.remove('nd-x'); }); stamp.classList.remove('ss-on');
+    items.forEach(function (li, i) { setTimeout(function () { li.classList.add('nd-x'); }, 700 + i * 650); });
+    setTimeout(function () { stamp.classList.add('ss-on'); }, 700 + items.length * 650 + 150);
+  }
+  run(); setInterval(function () { if (!document.hidden) run(); }, 7000);
+})();
+(function () {
+  var hero = root.querySelector('.ss-hero'); if (hero) setTimeout(function () { hero.classList.add('ss-go'); }, 120);
+  var els = root.querySelectorAll('.ss-rv');
+  var count = function (b) {
+    var n = parseFloat(b.getAttribute('data-ss-count')), pre = b.getAttribute('data-pre') || '', suf = b.getAttribute('data-suf') || '';
+    if (isNaN(n) || b.__done) return; b.__done = 1;
+    var t0 = null, dur = 900;
+    var step = function (t) { if (!t0) t0 = t; var k = Math.min(1, (t - t0) / dur), v = Math.round(n * (1 - Math.pow(1 - k, 3)));
+      b.textContent = pre + v.toLocaleString('en-US') + suf; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
+  var show = function (el) { el.classList.add('ss-in'); el.querySelectorAll('[data-ss-count]').forEach(count); };
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { els.forEach(function (el) { el.classList.add('ss-in'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } }); }, { threshold: .15 });
+  els.forEach(function (el) { io.observe(el); });
+})();
+})();
+</script>
