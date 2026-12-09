@@ -169,7 +169,7 @@ MX.region(V.qs, V.override, function (hi) {{
 """
 
 qa = [(it['q'], ans_text(it['blocks'])) for c in data for it in c['items']]
-DESC = "Search 101 answers about preapproval, down payments, credit scores, closing costs, Non-QM and DSCR loans, appraisals and refinancing."
+DESC = f"Search {total} answers on preapproval, down payments, credit, closing costs, Non-QM, DSCR, no doc and doctor loans, HELOCs and refinancing."
 wp = webpage("/faqs", "Mortgage FAQs: Preapproval, Rates, Credit & Refinance | Moxie Mortgage", DESC, "Mortgage FAQs")
 wp[0]["isPartOf"]["potentialAction"] = {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": SITE + "/faqs?q={search_term_string}"},
                                         "query-input": "required name=search_term_string"}
