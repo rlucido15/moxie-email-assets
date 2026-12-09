@@ -118,29 +118,30 @@ html:lang(es) .mxp .nd-h1{display:flex;flex-wrap:wrap;column-gap:.26em}html:lang
 .mxp .nd-tables th[scope=row]{white-space:normal}
 @media (min-width:981px){.mxp .nd-tables table{min-width:0 !important;width:100%}.mxp .nd-tables thead th{white-space:nowrap;letter-spacing:.05em !important;padding-left:12px !important;padding-right:12px !important}.mxp .nd-tables tbody th,.mxp .nd-tables td{padding-left:12px !important;padding-right:12px !important}}
 @media (max-width:980px){.mxp .nd-tables{grid-template-columns:1fr}}
-.mxp .nd-path{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:40px 0 32px !important;padding:0 !important;list-style:none !important}
-.mxp .nd-path::before,.mxp .nd-path::after{content:"";position:absolute;left:16.66%;right:16.66%;top:30px;height:4px;border-radius:2px;background:#DCE6EB}
-.mxp .nd-path::after{background:linear-gradient(90deg,#1C97AE,#2FBF71);transform:scaleX(0);transform-origin:left;transition:transform 1.8s ease .4s}
-.mxp .nd-path.ss-in::after{transform:scaleX(1)}
-.mxp.mxp .nd-step{list-style:none !important;margin:0 !important;padding:0 !important;position:relative;z-index:1}.mxp .nd-step{text-align:center}
+.mxp .nd-pathgrid{display:grid !important;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"copy path" "plan path";gap:28px 64px;align-items:start}
+.mxp .nd-pathcopy{grid-area:copy}.mxp .nd-pathcopy .mx-muted{margin-top:12px !important}
+.mxp .nd-path{grid-area:path;align-self:center;position:relative;list-style:none !important;margin:0 !important;padding:30px 30px 30px 28px !important;background:#fff;border:1px solid #E1EAF0;border-radius:24px;box-shadow:0 18px 44px rgba(14,42,71,.1)}
+.mxp .nd-path::before,.mxp .nd-path::after{content:"";position:absolute;left:55px;top:62px;bottom:62px;width:4px;border-radius:2px;background:#E3ECF1}
+.mxp .nd-path::after{background:linear-gradient(180deg,#1C97AE,#2FBF71);transform:scaleY(0);transform-origin:top;transition:transform 1.6s ease .3s}
+.mxp .nd-path.ss-in::after{transform:scaleY(1)}
+.mxp.mxp .nd-step{list-style:none !important;margin:0 !important;padding:14px 0 !important;position:relative;z-index:1;display:grid;grid-template-columns:58px 1fr;gap:18px;align-items:center}
 .mxp .nd-step::before{content:none !important;display:none !important}
-.mxp .nd-dot{width:64px;height:64px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:#fff;border:3px solid #1C97AE;color:#1C97AE;box-shadow:0 10px 24px rgba(14,42,71,.12)}
-.mxp .nd-dot svg{width:26px;height:26px}
-.mxp .nd-end .nd-dot{border-color:#2FBF71;color:#1E9E5A}
-.mxp .nd-step small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#127C8F;margin-bottom:6px}
+.mxp .nd-step+.nd-step{border-top:1px dashed #E1EAF0}
+.mxp .nd-dot{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid #1C97AE;color:#1C97AE;box-shadow:0 8px 18px rgba(14,42,71,.1)}
+.mxp .nd-dot svg{width:24px;height:24px}
+.mxp .nd-end .nd-dot{border-color:#2FBF71;color:#1E9E5A;background:#ECFAF2}
+.mxp .nd-step small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#127C8F;margin-bottom:4px}
 .mxp .nd-end small{color:#1E9E5A}
-.mxp .nd-step h3{font-size:20px;font-weight:800;margin:0 0 8px !important}
-.mxp .nd-step p{max-width:300px;margin:0 auto !important;color:#4A5D70}
-@media (max-width:860px){
- .mxp .nd-path{grid-template-columns:1fr;gap:22px}
- .mxp .nd-path::before,.mxp .nd-path::after{left:30px;right:auto;top:30px;bottom:30px;width:4px;height:auto}
- .mxp .nd-path::after{transform:scaleY(0);transform-origin:top}.mxp .nd-path.ss-in::after{transform:scaleY(1)}
- .mxp.mxp .nd-step{display:grid;grid-template-columns:64px 1fr;gap:16px;text-align:left;align-items:start}
- .mxp .nd-dot{margin:0}.mxp .nd-step p{margin:0 !important}
-}
+.mxp .nd-step h3{font-size:20px;font-weight:800;margin:0 !important;line-height:1.25}
+.mxp .nd-plan{grid-area:plan;background:linear-gradient(150deg,#0E2A47 0%,#0B3A57 60%,#127C8F 130%);color:#fff;border-radius:22px;padding:26px 28px !important;box-shadow:0 18px 40px rgba(14,42,71,.2)}
+.mxp .nd-plan h3{color:#fff !important;font-size:22px;font-weight:800;margin:0 0 6px !important}
+.mxp .nd-plan p{color:#D3E3EC !important;margin:0 0 18px !important}
+.mxp .nd-plan .mx-btns{margin:0 !important}
+@media (max-width:900px){
+ .mxp .nd-pathgrid{grid-template-columns:1fr;grid-template-areas:"copy" "path" "plan";gap:24px}
+ .mxp .nd-path{padding:22px 20px !important}.mxp .nd-path::before,.mxp .nd-path::after{left:47px}
+ .mxp .nd-plan .mx-btns .mx-btn{width:100%}}
 @media (prefers-reduced-motion:reduce){.mxp .nd-path::after{transition:none !important}}
-.mxp .nd-plan{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;background:linear-gradient(150deg,#0E2A47 0%,#0B3A57 60%,#127C8F 130%);color:#fff;border-radius:24px;padding:32px 40px !important;box-shadow:0 24px 50px rgba(14,42,71,.22)}.mxp .nd-plan-head{flex:1 1 auto;min-width:0}.mxp .nd-plan h3{color:#fff !important;font-size:clamp(24px,2.6vw,30px);font-weight:800;margin:0 0 8px !important}.mxp .nd-plan-head p{color:#D3E3EC !important;max-width:640px;margin:0 !important}.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px;margin:0 0 24px !important}.mxp .nd-plan .mx-dlist li{break-inside:avoid;border-color:rgba(255,255,255,.14) !important;color:#E6EEF3}.mxp .nd-plan .mx-ck{background:rgba(127,220,236,.18);color:#7FDCEC}.mxp .nd-plan .mx-btns{flex:none;margin:0 0 0 auto !important;justify-content:flex-end}@media (max-width:860px){.mxp .nd-plan{flex-direction:column;align-items:stretch;padding:28px 22px !important}.mxp .nd-plan .mx-btns{margin:4px 0 0 !important}.mxp .nd-plan .mx-btns .mx-btn{width:100%}}
-
 """
 CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
 
@@ -236,20 +237,20 @@ body = f"""
 </section>
 
 <section class="mx-sec" aria-labelledby="mxn-path">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">Your path forward</p>
-    <h2 id="mxn-path" class="mx-h2">Buy now, refinance later</h2>
-    <p class="mx-muted" style="margin-top:10px !important;max-width:780px">Can't qualify for a conventional loan yet? A no doc loan can get you into the home now. We'll also map out the next 8 to 12 months with you, so you can refinance into a lower-cost conventional or Non-QM loan after six on-time payments.</p>
+  <div class="mx-wrap nd-pathgrid">
+    <div class="nd-pathcopy">
+      <p class="mx-eyebrow">Your path forward</p>
+      <h2 id="mxn-path" class="mx-h2">Buy now, refinance later</h2>
+      <p class="mx-muted">Can't qualify for a conventional loan yet? A no doc loan can get you into the home now. We'll also map out the next 8 to 12 months with you, so you can refinance into a lower-cost conventional or Non-QM loan after six on-time payments.</p>
+    </div>
     <ol class="nd-path ss-rv" aria-label="Buy now, refinance later timeline">
       <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><small>Today</small><h3>Buy with a no doc loan</h3></div></li>
       <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><small>Months 1–6</small><h3>Make six on-time payments</h3></div></li>
       <li class="nd-step nd-end"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l4 4 4-4h4"/><path d="M17 7v10"/><path d="m13 13 4 4 4-4"/></svg></span><div><small>Months 6–12</small><h3>Refinance to lower your payment</h3></div></li>
     </ol>
     <div class="nd-plan">
-      <div class="nd-plan-head">
-        <h3>Get your 8–⁠12 month plan</h3>
-        <p>Schedule a free consultation, and your loan officer will build a plan around your goals.</p>
-      </div>
+      <h3>Get your 8–⁠12 month plan</h3>
+      <p>Schedule a free consultation, and your loan officer will build a plan around your goals.</p>
       <div class="mx-btns">{call('plan', 'mx-btn mx-btn-p')}</div>
     </div>
   </div>
