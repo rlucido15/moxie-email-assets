@@ -280,15 +280,6 @@ body = f"""
             <tbody>{req_rows}</tbody></table>
         </div>
       </div>
-      <div>
-        <h3>Maximum loan-to-value by credit score</h3>
-        <div class="mx-tbl-box" role="region" aria-label="Maximum loan-to-value by credit score" tabindex="0">
-          <table><caption style="position:absolute;left:-9999px">Maximum loan-to-value by credit score</caption>
-            <thead><tr><th scope="col">Credit score</th><th scope="col">Buy or refinance</th><th scope="col">Cash-out</th><th scope="col">Second home</th></tr></thead>
-            <tbody>{ltv_rows}</tbody></table>
-        </div>
-        <p class="mx-note">Buy or refinance and cash-out are for primary homes. Second homes are purchases only. Homes in declining markets get 5% less.</p>
-      </div>
     </div>
   </div>
 </section>
