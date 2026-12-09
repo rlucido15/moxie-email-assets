@@ -1,6 +1,17 @@
 # Spanish for /no-doc-loans (root mx-nodoc).
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.":
+  "Sí, en una residencia principal. Los refinanciamientos de tasa y plazo llegan hasta el 80% del valor de tu casa y los de retiro de efectivo hasta el 75%, incluso para pagar deudas. Debes haber sido dueño de la casa por al menos seis meses para retirar efectivo, y la ley no permite el retiro de efectivo en Texas.",
+ "In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.":
+  "En la mayoría de los estados. La ley no permite nuestro programa sin documentos en Washington, DC, Maine, Maryland, Nevada, Pensilvania, Washington ni Virginia Occidental, y Moxie todavía no puede prestar en Nueva York ni en Massachusetts. En Connecticut, los préstamos empiezan en $417,000.",
+ "Our no doc program isn't permitted by law in this state. Call us about other options.":
+  "La ley no permite nuestro programa sin documentos en este estado. Llámanos para conocer otras opciones.",
+ "Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes, where permitted by law. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.":
+  "Las condiciones corresponden al programa sin documentos disponible a través de Moxie a diciembre de 2026 y pueden cambiar. Los préstamos sin documentos son para residencias principales y segundas viviendas, donde la ley lo permita. Se requiere un curso de educación para compradores de vivienda. Un refinanciamiento futuro depende de que califiques en ese momento, incluidos tu crédito, tus ingresos y el valor de la propiedad, y de las tasas de entonces; no se garantiza un pago más bajo. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a la aprobación de crédito.",
+ "W-2 employees with insufficient work or income history":
+  "Empleados con formulario W-2 sin suficiente historial laboral o de ingresos",
+
  "No DTI required":
   "Sin requisito de DTI",
 

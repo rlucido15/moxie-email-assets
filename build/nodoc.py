@@ -49,7 +49,7 @@ FAQS = [
   "<p>Six to nine months of your full payment, including taxes, insurance and HOA dues. If you own other financed homes, add 1.5% of their mortgage balances.</p>"
   "<p>Retirement and investment accounts count at full value. Gift funds can't be used for reserves.</p>"),
  ("Can I refinance or take cash out with a no doc loan?",
-  "<p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't available in Texas.</p>"),
+  "<p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.</p>"),
  ("Can I refinance out of a no doc loan later?",
   "<p>Yes. There's no prepayment penalty, so you can refinance whenever you qualify for a lower-cost loan. Many borrowers refinance into a conventional or bank statement loan after six on-time payments, once their tax returns or bank statements show their income.</p>"),
  ("Can I use a no doc loan for an investment property?",
@@ -60,7 +60,7 @@ FAQS = [
  ("Who is eligible for a no doc loan?",
   "<p>U.S. citizens, permanent residents and non-permanent residents with a Social Security number and an eligible visa with at least one year remaining. Every borrower must live in the home, and you can hold title in your own name or a revocable trust, but not an LLC.</p>"),
  ("Where are no doc loans available?",
-  "<p>In most states. Our no doc program isn't available in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.</p>"),
+  "<p>In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.</p>"),
  ("Are rates higher on no doc loans?",
   "<p>Generally, yes. No doc loans cost a little more than conventional loans because they skip income verification. They come with a 30-year fixed rate, no prepayment penalty and no balloon payment, and taxes and insurance are paid through an escrow account.</p>"),
 ]
@@ -85,8 +85,8 @@ state_opts = '<option value="">Choose your state</option>' + ''.join(
     f'<option value="{k}">{v}</option>' for k, v in sorted(STATES.items(), key=lambda kv: kv[1]))
 DOCS = ["Tax returns", "W-2s", "Pay stubs", "Bank statements"]
 doc_items = ''.join(f'<li><span class="nd-ic">{ICO["doc"]}</span><span class="nd-t">{d}</span><span class="nd-no">Not needed</span></li>' for d in DOCS)
-WHO = ["Self-employed borrowers whose tax returns show big write-offs", "Business owners with income that's hard to document",
-       "Retirees and investors living on savings", "Commission, gig and 1099 earners",
+WHO = ["Self-employed borrowers whose tax returns show big write-offs", "W-2 employees with insufficient work or income history",
+       "Business owners with income that's hard to document", "Commission, gig and 1099 earners",
        "Borrowers with a short work history in the U.S.", "Anyone who'd rather not share income documents"]
 who_items = ''.join(f"\n        <li><span class=\"mx-ck\">{ICON['check']}</span><span>{t}</span></li>" for t in WHO)
 
@@ -190,7 +190,7 @@ body = f"""
         <p class="ss-hint">No doc loans go from $100,000 to $2.5 million, or $2 million on a second home.</p>
         <p class="ss-note" data-when="cap" hidden>Above the loan limit, the difference is added to your down payment.</p>
         <p class="ss-note" data-when="min" hidden>No doc loans start at $100,000.</p>
-        <p class="ss-note ss-warn" data-when="noprog" hidden>Our no doc program isn't available in this state. Call us about other options.</p>
+        <p class="ss-note ss-warn" data-when="noprog" hidden>Our no doc program isn't permitted by law in this state. Call us about other options.</p>
         <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
       </div>
       <div class="ss-out" aria-live="polite"><span id="nd-na" hidden>Not available</span>
@@ -216,7 +216,6 @@ body = f"""
       <h3>Who it's for</h3>
       <ul class="mx-dlist">{who_items}
       </ul>
-      <p class="mx-note">You'll still need a 640 or higher credit score, a down payment and reserves.</p>
     </div>
   </div>
 </section>
@@ -333,7 +332,7 @@ body = f"""
       <div class="mx-btns">{cta('cta', 'Get pre-approved')}{call('cta', 'mx-btn mx-btn-w')}</div>
     </div>
     <div class="mx-fineprint mx-fine">
-      <p>Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes and aren't available in every state. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.</p>
+      <p>Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes, where permitted by law. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.</p>
       <p>Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.</p>
     </div>
   </div>
