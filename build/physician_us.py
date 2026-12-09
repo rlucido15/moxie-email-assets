@@ -124,7 +124,7 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec mx-soft ss-glasssec" aria-labelledby="mxu-calc">
+<section class="mx-sec mx-soft" aria-labelledby="mxu-calc">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Down payment</p>
     <h2 id="mxu-calc" class="mx-h2">See what you'd put down</h2>
