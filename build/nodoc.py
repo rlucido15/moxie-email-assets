@@ -139,7 +139,7 @@ html:lang(es) .mxp .nd-h1{display:flex;flex-wrap:wrap;column-gap:.26em}html:lang
  .mxp .nd-dot{margin:0}.mxp .nd-step p{margin:0 !important}
 }
 @media (prefers-reduced-motion:reduce){.mxp .nd-path::after{transition:none !important}}
-.mxp .nd-plan{background:linear-gradient(150deg,#0E2A47 0%,#0B3A57 60%,#127C8F 130%);color:#fff;border-radius:24px;padding:36px 40px !important;box-shadow:0 24px 50px rgba(14,42,71,.22)}.mxp .nd-plan h3{color:#fff !important;font-size:clamp(24px,2.6vw,30px);font-weight:800;margin:0 0 8px !important}.mxp .nd-plan-head p{color:#D3E3EC !important;max-width:640px;margin:0 0 18px !important}.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px;margin:0 0 24px !important}.mxp .nd-plan .mx-dlist li{break-inside:avoid;border-color:rgba(255,255,255,.14) !important;color:#E6EEF3}.mxp .nd-plan .mx-ck{background:rgba(127,220,236,.18);color:#7FDCEC}.mxp .nd-plan .mx-btns{margin:0 !important}@media (max-width:860px){.mxp .nd-plan{padding:28px 22px !important}.mxp .nd-plan .mx-dlist{columns:1}}
+.mxp .nd-plan{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;background:linear-gradient(150deg,#0E2A47 0%,#0B3A57 60%,#127C8F 130%);color:#fff;border-radius:24px;padding:32px 40px !important;box-shadow:0 24px 50px rgba(14,42,71,.22)}.mxp .nd-plan-head{flex:1 1 auto;min-width:0}.mxp .nd-plan h3{color:#fff !important;font-size:clamp(24px,2.6vw,30px);font-weight:800;margin:0 0 8px !important}.mxp .nd-plan-head p{color:#D3E3EC !important;max-width:640px;margin:0 !important}.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px;margin:0 0 24px !important}.mxp .nd-plan .mx-dlist li{break-inside:avoid;border-color:rgba(255,255,255,.14) !important;color:#E6EEF3}.mxp .nd-plan .mx-ck{background:rgba(127,220,236,.18);color:#7FDCEC}.mxp .nd-plan .mx-btns{flex:none;margin:0 0 0 auto !important;justify-content:flex-end}@media (max-width:860px){.mxp .nd-plan{flex-direction:column;align-items:stretch;padding:28px 22px !important}.mxp .nd-plan .mx-btns{margin:4px 0 0 !important}.mxp .nd-plan .mx-btns .mx-btn{width:100%}}
 
 """
 CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -250,7 +250,7 @@ body = f"""
         <h3>Get your 8–⁠12 month plan</h3>
         <p>Schedule a free consultation, and your loan officer will build a plan around your goals.</p>
       </div>
-      <div class="mx-btns">{call('plan', 'mx-btn mx-btn-w')}</div>
+      <div class="mx-btns">{call('plan', 'mx-btn mx-btn-p')}</div>
     </div>
   </div>
 </section>
