@@ -325,10 +325,10 @@ T = {
   "Lo básico",
  "What is a doctor loan?":
   "¿Qué es un préstamo para médicos?",
- "A doctor loan, often called a physician loan, is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump. Most are portfolio loans, meaning the lender keeps the loan instead of selling it to Fannie Mae or Freddie Mac, so it can set its own rules.":
-  "Un préstamo para médicos (physician loan o doctor loan) es una hipoteca diseñada según cómo funcionan las carreras médicas: préstamos estudiantiles grandes, un contrato nuevo e ingresos que están por subir. La mayoría son préstamos de cartera: el prestamista se queda con el préstamo en lugar de venderlo a Fannie Mae o Freddie Mac, así que puede fijar sus propias reglas.",
- "That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.":
-  "Por eso estos programas pueden prescindir del seguro hipotecario con un pago inicial bajo, contar tu salario futuro según un contrato firmado y tratar los préstamos estudiantiles diferidos con más flexibilidad que las normas estándar.",
+ "A doctor loan is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump.":
+  "Un préstamo para médicos es una hipoteca diseñada según cómo funcionan las carreras médicas: préstamos estudiantiles grandes, un contrato nuevo e ingresos que están por subir.",
+ "These programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.":
+  "Estos programas pueden prescindir del seguro hipotecario con un pago inicial bajo, contar tu salario futuro según un contrato firmado y tratar los préstamos estudiantiles diferidos con más flexibilidad que las normas estándar.",
  "MD and DO physicians":
   "Médicos MD y DO",
  "DDS and DMD dentists":
@@ -587,8 +587,8 @@ T = {
   "En la isla de Hawái, nuestros programas para médicos no pueden financiar casas en las zonas de lava 1 y 2, así que revisa la zona antes de hacer una oferta.",
  "0% up to $1.5M (680+) or $2M (720+); 5% up to $2M":
   "0% hasta $1.5M (680+) o $2M (720+); 5% hasta $2M",
- "Residents and fellows: deferred loans can be left out. Others: income-driven payment or 1% of the balance":
-  "Residentes y fellows: los préstamos diferidos pueden excluirse. Los demás: pago basado en ingresos o el 1% del saldo",
+ "Residents and fellows: deferred loans can be excluded from qualification. Others: income-driven payment or 1% of the balance":
+  "Residentes y fellows: los préstamos diferidos pueden excluirse de la calificación. Los demás: pago basado en ingresos o el 1% del saldo",
  "Up to $2M":
   "Hasta $2M",
  "Fannie Mae requires the lease to run at least five years past the loan's maturity, so a 30-year loan needs 35 or more years remaining. One of our doctor loan programs follows that rule; the other doesn't lend on leasehold at all. Condos must be warrantable, and condotels aren't eligible, so send us the listing before you write an offer.":
@@ -611,8 +611,8 @@ T = {
   "Según el monto de tu préstamo, quizá necesites algunos meses de pagos en reservas.",
  "No. Our doctor loans don't require mortgage insurance, even with 0% down. That's the biggest difference from a low down payment conventional loan.":
   "No. Nuestros préstamos para médicos no requieren seguro hipotecario, incluso con 0% de pago inicial. Esa es la mayor diferencia frente a un préstamo convencional con pago inicial bajo.",
- "If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be left out of your debt-to-income ratio.":
-  "Si eres residente o fellow y calificas con tus ingresos de formación, los préstamos diferidos, en indulgencia (forbearance) y con pagos de $0 basados en ingresos pueden excluirse de tu relación deuda-ingreso.",
+ "If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be excluded from qualification.":
+  "Si eres residente o fellow y calificas con tus ingresos de formación, los préstamos diferidos, en indulgencia (forbearance) y con pagos de $0 basados en ingresos pueden excluirse de la calificación.",
  "Otherwise, we use the payment on your credit report or your documented income-driven repayment amount. A deferred loan with no payment counts at 1% of the balance or a fully amortizing payment.":
   "De lo contrario, usamos el pago de tu reporte de crédito o tu pago documentado basado en ingresos. Un préstamo diferido sin pago cuenta como el 1% del saldo o un pago completamente amortizado.",
  "Yes. With a fully signed employment contract or offer letter, your start date can be up to 150 days after closing, or 60 days if you're a 1099 contractor. You'll need reserves to cover each month's payment between closing and your start date.":

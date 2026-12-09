@@ -50,7 +50,7 @@ FAQS = [
  ("Do doctor loans have PMI?",
   "<p>No. Our doctor loans don't require mortgage insurance, even with 0% down. That's the biggest difference from a low down payment conventional loan.</p>"),
  ("How are my student loans counted?",
-  "<p>If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be left out of your debt-to-income ratio.</p>"
+  "<p>If you're a resident or fellow qualifying on your training income, deferred loans, loans in forbearance and $0 income-driven payments can be excluded from qualification.</p>"
   "<p>Otherwise, we use the payment on your credit report or your documented income-driven repayment amount. A deferred loan with no payment counts at 1% of the balance or a fully amortizing payment.</p>"),
  ("Can I close before I start my new job?",
   "<p>Yes. With a fully signed employment contract or offer letter, your start date can be up to 150 days after closing, or 60 days if you're a 1099 contractor. You'll need reserves to cover each month's payment between closing and your start date.</p>"
@@ -70,7 +70,7 @@ def plain(s):
 
 CMP = [
  ("Doctor loan", True, "0% up to $1.5M (680+) or $2M (720+); 5% up to $2M", "None",
-  "Residents and fellows: deferred loans can be left out. Others: income-driven payment or 1% of the balance", "Up to $2M"),
+  "Residents and fellows: deferred loans can be excluded from qualification. Others: income-driven payment or 1% of the balance", "Up to $2M"),
  ("Conventional", False, "As little as 3%", "PMI if under 20% down",
   "Payment on your credit report; deferred loans count at 1% of the balance or a full payment", "Up to $855,400 in most counties, more in high-cost areas"),
  ("VA", False, "0%", "None; one-time funding fee of 2.15% on first use with under 5% down",
@@ -128,8 +128,8 @@ body = f"""
     <div class="mx-prose" style="max-width:820px">
       <p class="mx-eyebrow">The basics</p>
       <h2 id="mxu-what" class="mx-h2">What is a doctor loan?</h2>
-      <p class="mx-speak">A doctor loan, often called a physician loan, is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump. Most are portfolio loans, meaning the lender keeps the loan instead of selling it to Fannie Mae or Freddie Mac, so it can set its own rules.</p>
-      <p>That's how these programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
+      <p class="mx-speak">A doctor loan is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump.</p>
+      <p>These programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
     </div>
     <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
     <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
