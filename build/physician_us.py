@@ -159,16 +159,16 @@ body = f"""
       <div><p class="mx-eyebrow" style="color:#7FDCEC">Client story</p><h2 id="mxu-story" class="mx-h2">How a Kona physician made Hawaii home</h2></div>
     </div>
     <div class="ss-revs ss-rv">
-      <div class="ss-story">
-        <p>After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.</p>
-        <p>We realigned how her debt-to-income ratio was calculated, placed her in a doctor loan program and closed on her Kona home at a rate lower than she expected.</p>
-        <p style="margin-top:auto !important"><a class="ss-all" href="{STORY}">Read Dr. Danesh's story →</a></p>
-      </div>
       <figure>
         <div class="ss-stars" aria-hidden="true">★★★★★</div>
         <blockquote><p>“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
         <figcaption><i aria-hidden="true">LD</i><span>Dr. Leana – Kona, HI<small>Google review</small></span></figcaption>
       </figure>
+      <div class="ss-story">
+        <p>After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.</p>
+        <p>We realigned how her debt-to-income ratio was calculated, placed her in a doctor loan program and closed on her Kona home at a rate lower than she expected.</p>
+        <p style="margin-top:auto !important"><a class="ss-all" href="{STORY}">Read Dr. Danesh's story →</a></p>
+      </div>
     </div>
   </div>
 </section>
@@ -178,8 +178,8 @@ body = f"""
     <div class="mx-prose" style="max-width:820px">
       <p class="mx-eyebrow">The basics</p>
       <h2 id="mxu-what" class="mx-h2">What is a doctor loan?</h2>
-      <p class="mx-speak">A doctor loan is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump.</p>
-      <p>These programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
+      <p class="mx-speak">A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck.</p>
+      <p>Standard loans can make a new doctor look riskier than they are: high student debt, a short work history and a salary that hasn't started yet. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.</p>
     </div>
     <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
     <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
