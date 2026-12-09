@@ -50,6 +50,8 @@ FAQS = [
   "<p>Retirement and investment accounts count at full value. Gift funds can't be used for reserves.</p>"),
  ("Can I refinance or take cash out with a no doc loan?",
   "<p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't available in Texas.</p>"),
+ ("Can I refinance out of a no doc loan later?",
+  "<p>Yes. There's no prepayment penalty, so you can refinance whenever you qualify for a lower-cost loan. Many borrowers refinance into a conventional or bank statement loan after six on-time payments, once their tax returns or bank statements show their income.</p>"),
  ("Can I use a no doc loan for an investment property?",
   "<p>No. No doc loans are for primary homes and second homes. For a rental, see our <a href=\"/dscr\">DSCR loans</a>, which qualify you on the property's rent.</p>"),
  ("What kinds of homes qualify?",
@@ -67,14 +69,10 @@ def plain(s):
 
 REQ = [
  ("Credit score", "640 minimum"),
- ("Credit history", "Two accounts open 12+ months, or one open 24+ months. First-time buyers can use 12 months of rent payments."),
  ("Down payment", "20%–35% on a primary home and 30%–35% on a second home, depending on your credit score"),
  ("Reserves", "6–9 months of payments, plus 1.5% of the balances on any other financed homes"),
  ("Mortgage history", "No 30-day late payments in the past 12 months"),
  ("Bankruptcy, foreclosure or short sale", "At least 2 years ago"),
- ("Loan amount", "$100,000 to $2.5 million ($2 million on a second home)"),
- ("Homebuyer course", "A $75 online course, required on every loan"),
- ("Escrow", "Taxes and insurance paid through an escrow account"),
 ]
 req_rows = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in REQ)
 LTV = [("720 or higher", "80%", "75%", "70%"), ("700 to 719", "75%", "75%", "70%"), ("680 to 699", "75%", "70%", "70%"),
@@ -119,6 +117,30 @@ HERO_CSS = """
 .mxp .nd-tables th[scope=row]{white-space:normal}
 @media (min-width:981px){.mxp .nd-tables table{min-width:0 !important;width:100%}.mxp .nd-tables thead th{white-space:nowrap;letter-spacing:.05em !important;padding-left:12px !important;padding-right:12px !important}.mxp .nd-tables tbody th,.mxp .nd-tables td{padding-left:12px !important;padding-right:12px !important}}
 @media (max-width:980px){.mxp .nd-tables{grid-template-columns:1fr}}
+.mxp .nd-path{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:40px 0 32px !important;padding:0 !important;list-style:none !important}
+.mxp .nd-path::before,.mxp .nd-path::after{content:"";position:absolute;left:16.66%;right:16.66%;top:30px;height:4px;border-radius:2px;background:#DCE6EB}
+.mxp .nd-path::after{background:linear-gradient(90deg,#1C97AE,#2FBF71);transform:scaleX(0);transform-origin:left;transition:transform 1.8s ease .4s}
+.mxp .nd-path.ss-in::after{transform:scaleX(1)}
+.mxp.mxp .nd-step{list-style:none !important;margin:0 !important;padding:0 !important;position:relative;z-index:1}.mxp .nd-step{text-align:center}
+.mxp .nd-step::before{content:none !important;display:none !important}
+.mxp .nd-dot{width:64px;height:64px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:#fff;border:3px solid #1C97AE;color:#1C97AE;box-shadow:0 10px 24px rgba(14,42,71,.12)}
+.mxp .nd-dot svg{width:26px;height:26px}
+.mxp .nd-end .nd-dot{border-color:#2FBF71;color:#1E9E5A}
+.mxp .nd-step small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#127C8F;margin-bottom:6px}
+.mxp .nd-end small{color:#1E9E5A}
+.mxp .nd-step h3{font-size:20px;font-weight:800;margin:0 0 8px !important}
+.mxp .nd-step p{max-width:300px;margin:0 auto !important;color:#4A5D70}
+.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px}
+.mxp .nd-plan .mx-dlist li{break-inside:avoid}
+@media (max-width:860px){
+ .mxp .nd-path{grid-template-columns:1fr;gap:22px}
+ .mxp .nd-path::before,.mxp .nd-path::after{left:30px;right:auto;top:30px;bottom:30px;width:4px;height:auto}
+ .mxp .nd-path::after{transform:scaleY(0);transform-origin:top}.mxp .nd-path.ss-in::after{transform:scaleY(1)}
+ .mxp.mxp .nd-step{display:grid;grid-template-columns:64px 1fr;gap:16px;text-align:left;align-items:start}
+ .mxp .nd-dot{margin:0}.mxp .nd-step p{margin:0 !important}
+ .mxp .nd-plan .mx-dlist{columns:1}}
+@media (prefers-reduced-motion:reduce){.mxp .nd-path::after{transition:none !important}}
+
 """
 CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
 
@@ -214,7 +236,31 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec" aria-labelledby="mxn-how">
+<section class="mx-sec" aria-labelledby="mxn-path">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Your path forward</p>
+    <h2 id="mxn-path" class="mx-h2">Buy now, refinance later</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:780px">Can't qualify for a conventional loan yet? A no doc loan can get you into the home now. We'll also map out the next 8 to 12 months with you, so you can refinance into a lower-cost conventional or Non-QM loan after six on-time payments.</p>
+    <ol class="nd-path ss-rv" aria-label="Buy now, refinance later timeline">
+      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><div><small>Today</small><h3>Buy with a no doc loan</h3><p>Get the home now on your credit and assets, with a 30-year fixed rate and no prepayment penalty.</p></div></li>
+      <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><small>Months 1–6</small><h3>Make six on-time payments</h3><p>Your new mortgage builds a payment history while you follow your plan.</p></div></li>
+      <li class="nd-step nd-end"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l4 4 4-4h4"/><path d="M17 7v10"/><path d="m13 13 4 4 4-4"/></svg></span><div><small>Months 6–12</small><h3>Refinance to lower your payment</h3><p>Move into a conventional or Non-QM loan once you qualify, with no penalty for paying off your no doc loan.</p></div></li>
+    </ol>
+    <div class="mx-box nd-plan">
+      <h3>Your 8–12 month plan</h3>
+      <ul class="mx-dlist">
+        <li><span class="mx-ck">{ICON['check']}</span><span>File tax returns that show your income, or keep 12–24 months of business bank statements</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Pay down high-interest debt and credit card balances</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Make every payment on time to build your credit score</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Keep your savings in the bank so they're easy to document</span></li>
+        <li><span class="mx-ck">{ICON['check']}</span><span>Review your options with your loan officer at month six</span></li>
+      </ul>
+      <p class="mx-note">Your loan officer builds this plan with you at closing and checks in along the way.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-how">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">How it works</p>
     <h2 id="mxn-how" class="mx-h2">From application to closing</h2>
@@ -226,7 +272,7 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec mx-soft" aria-labelledby="mxn-req">
+<section class="mx-sec" aria-labelledby="mxn-req">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Requirements</p>
     <h2 id="mxn-req" class="mx-h2">What you'll need to qualify</h2>
@@ -252,7 +298,7 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec" aria-labelledby="mxn-fit">
+<section class="mx-sec mx-soft" aria-labelledby="mxn-fit">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Compare</p>
     <h2 id="mxn-fit" class="mx-h2">Other loans to consider</h2>
@@ -262,18 +308,6 @@ body = f"""
       <div class="mx-card"><h3>Conventional loans</h3><p>If your tax returns show enough income, a conventional loan usually has a lower rate and as little as 3% down.</p><a class="mx-more" href="/loanoptions">See all loan options →</a></div>
     </div>
     <p class="mx-note">Buying a condo in a project that doesn't meet Fannie Mae's rules? See our <a href="/nonwarrantable">non-warrantable condo loans</a>.</p>
-  </div>
-</section>
-
-<section class="mx-sec mx-soft" aria-labelledby="mxn-why">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">Why Moxie</p>
-    <h2 id="mxn-why" class="mx-h2">Why use a wholesale lender for a no doc loan</h2>
-    <div class="ss-ways ss-rv">
-      <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>Matched to the right program</h3><p>No doc, bank statement or DSCR: we compare the options for your situation and show you the one that costs the least.</p></div>
-      <div class="mx-card"><span class="mx-ico">{ICON['pct']}</span><h3>Wholesale pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.{DAG}</p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
-      <div class="mx-card"><span class="mx-ico">{ICO['phone']}</span><h3>Talk to a loan expert</h3><p>Not sure which loan fits? A Moxie loan expert can walk you through your options.</p>{call('why', 'mx-more', 'Call ')}</div>
-    </div>
   </div>
 </section>
 
@@ -298,8 +332,7 @@ body = f"""
       <div class="mx-btns">{cta('cta', 'Get pre-approved')}{call('cta', 'mx-btn mx-btn-w')}</div>
     </div>
     <div class="mx-fineprint mx-fine">
-      <p>{DAG} Moxie Mortgage's 30-year fixed rates averaged 0.688% lower than Rocket Mortgage's across 98 weeks from April 2024 to November 2026, comparing the same scenario each week: a $275,000 loan, 740 credit score and 80% loan-to-value. Your rate depends on your credit, loan and market conditions. <a href="/rate-study">See the full rate study</a>.</p>
-      <p>Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes and aren't available in every state. A homebuyer education course is required. This is not a commitment to lend; all loans are subject to credit approval.</p>
+      <p>Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes and aren't available in every state. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.</p>
       <p>Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.</p>
     </div>
   </div>

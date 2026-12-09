@@ -1,6 +1,53 @@
 # Spanish for /no-doc-loans (root mx-nodoc).
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Your path forward":
+  "Tu camino a seguir",
+ "Buy now, refinance later":
+  "Compra ahora, refinancia después",
+ "Can't qualify for a conventional loan yet? A no doc loan can get you into the home now. We'll also map out the next 8 to 12 months with you, so you can refinance into a lower-cost conventional or Non-QM loan after six on-time payments.":
+  "¿Todavía no calificas para un préstamo convencional? Un préstamo sin documentos puede darte la casa ahora. También planearemos contigo los próximos 8 a 12 meses, para que puedas refinanciar a un préstamo convencional o Non-QM de menor costo después de seis pagos puntuales.",
+ "Buy now, refinance later timeline":
+  "Cronología para comprar ahora y refinanciar después",
+ "Today":
+  "Hoy",
+ "Buy with a no doc loan":
+  "Compra con un préstamo sin documentos",
+ "Get the home now on your credit and assets, with a 30-year fixed rate and no prepayment penalty.":
+  "Obtén la casa ahora con tu crédito y tus activos, con tasa fija a 30 años y sin penalidad por pago anticipado.",
+ "Months 1–6":
+  "Meses 1 a 6",
+ "Make six on-time payments":
+  "Haz seis pagos puntuales",
+ "Your new mortgage builds a payment history while you follow your plan.":
+  "Tu nueva hipoteca crea un historial de pagos mientras sigues tu plan.",
+ "Months 6–12":
+  "Meses 6 a 12",
+ "Refinance to lower your payment":
+  "Refinancia para bajar tu pago",
+ "Move into a conventional or Non-QM loan once you qualify, with no penalty for paying off your no doc loan.":
+  "Cámbiate a un préstamo convencional o Non-QM en cuanto califiques, sin penalidad por liquidar tu préstamo sin documentos.",
+ "Your 8–12 month plan":
+  "Tu plan de 8 a 12 meses",
+ "File tax returns that show your income, or keep 12–24 months of business bank statements":
+  "Presenta declaraciones de impuestos que muestren tus ingresos, o guarda de 12 a 24 meses de estados de cuenta de tu negocio",
+ "Pay down high-interest debt and credit card balances":
+  "Reduce las deudas de interés alto y los saldos de tus tarjetas de crédito",
+ "Make every payment on time to build your credit score":
+  "Haz todos tus pagos a tiempo para mejorar tu puntaje de crédito",
+ "Keep your savings in the bank so they're easy to document":
+  "Mantén tus ahorros en el banco para que sea fácil documentarlos",
+ "Review your options with your loan officer at month six":
+  "Revisa tus opciones con tu oficial de préstamos en el sexto mes",
+ "Your loan officer builds this plan with you at closing and checks in along the way.":
+  "Tu oficial de préstamos prepara este plan contigo al cierre y te da seguimiento en el camino.",
+ "Can I refinance out of a no doc loan later?":
+  "¿Puedo refinanciar mi préstamo sin documentos más adelante?",
+ "Yes. There's no prepayment penalty, so you can refinance whenever you qualify for a lower-cost loan. Many borrowers refinance into a conventional or bank statement loan after six on-time payments, once their tax returns or bank statements show their income.":
+  "Sí. No hay penalidad por pago anticipado, así que puedes refinanciar en cuanto califiques para un préstamo de menor costo. Muchos prestatarios refinancian a un préstamo convencional o con estados de cuenta bancarios después de seis pagos puntuales, cuando sus declaraciones de impuestos o estados de cuenta ya muestran sus ingresos.",
+ "Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes and aren't available in every state. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.":
+  "Las condiciones corresponden al programa sin documentos disponible a través de Moxie a diciembre de 2026 y pueden cambiar. Los préstamos sin documentos son para residencias principales y segundas viviendas y no están disponibles en todos los estados. Se requiere un curso de educación para compradores de vivienda. Un refinanciamiento futuro depende de que califiques en ese momento, incluidos tu crédito, tus ingresos y el valor de la propiedad, y de las tasas de entonces; no se garantiza un pago más bajo. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a la aprobación de crédito.",
+
  "Loan options":
   "Opciones de préstamo",
  "· Non-QM":
