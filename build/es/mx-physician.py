@@ -1,6 +1,9 @@
 # Spanish for /physician-loans-hawaii (root mx-physician). Keys are the English text nodes exactly as rendered.
 # House style: tú; "al por mayor" / "al por menor" (never mayorista/minorista). Have a bilingual reviewer confirm.
 T = {
+ "Hawaii median single-family home prices and 20% down payment by county":
+  "Precios medianos de casas unifamiliares en Hawái y pago inicial del 20% por condado",
+
  "A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.":
   "Un préstamo para médicos es un préstamo hipotecario diseñado para profesionales de la salud al inicio de su carrera. Te permite comprar con tan solo 0% de pago inicial, evitar el seguro hipotecario y calificar con un contrato de trabajo firmado, incluso antes de recibir tu primer cheque de pago. Los préstamos para médicos miran hacia dónde va tu carrera, así que los residentes y fellows pueden excluir de la calificación sus préstamos estudiantiles diferidos y cerrar hasta 150 días antes de empezar a trabajar.",
 

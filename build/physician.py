@@ -15,7 +15,7 @@ STORY = "/blog/nominated-for-hawaii-s-doctor-of-the-year-we-helped-her-make-hawa
 HCDN, HCDN_M = "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@7c56298/website/", "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@f1af2af/website/"
 
 # Set to False once every [CONFIRM] item is resolved (and edit the copy it sits next to).
-SHOW_CONFIRM = True
+SHOW_CONFIRM = False
 def confirm(t):
     return f' <span class="mx-confirm" data-mx-noi18n>[CONFIRM: {t}]</span>' if SHOW_CONFIRM else ''
 
@@ -79,7 +79,7 @@ img = (f'<img src="{HCDN}hawaii-hero-800.webp" srcset="{HCDN_M}hawaii-hero-480.w
 
 rows = ''.join(
     f'<tr><th scope="row">{isl}<br><span class="mx-muted" style="font-weight:400;font-size:14px">{cty}</span></th>'
-    f'<td>{money(med)}</td><td>{money(med * 0.2)}</td><td>{money(lim)}</td></tr>' for isl, cty, med, lim in MEDIANS)
+    f'<td>{money(med)}</td><td>{money(med * 0.2)}</td></tr>' for isl, cty, med, lim in MEDIANS)
 
 CMP = [
  ("Doctor loan", True, "0% up to $1.5M (680+) or $2M (720+); 5% up to $2M", "None",
@@ -165,8 +165,8 @@ body = f"""
     </div>
     <div class="mx-tbl-box" role="region" aria-labelledby="mxd-hi" tabindex="0">
       <table>
-        <caption style="position:absolute;left:-9999px">Hawaii median single-family home prices, 20% down payment and 2027 conforming loan limits by county</caption>
-        <thead><tr><th scope="col">Island</th><th scope="col">Median single-family price, Oct 2026</th><th scope="col">20% down on the median</th><th scope="col">2027 conforming limit, 1 unit</th></tr></thead>
+        <caption style="position:absolute;left:-9999px">Hawaii median single-family home prices and 20% down payment by county</caption>
+        <thead><tr><th scope="col">Island</th><th scope="col">Median single-family price, Oct 2026</th><th scope="col">20% down on the median</th></tr></thead>
         <tbody>{rows}</tbody>
       </table>
     </div>
