@@ -28,6 +28,7 @@ NAV = [
 ]
 LOANS = [
     ('/nonqm', 'Self-employed loans', 'Préstamos para trabajadores independientes'),
+    ('/no-doc-loans', 'No doc loans', 'Préstamos sin documentos'),
     ('/dscr', 'DSCR loans', 'Préstamos DSCR'),
     ('/nonwarrantable', 'Non-warrantable condo loans', 'Préstamos para condominios no garantizables'),
     ('/physician-loans', 'Doctor loans', 'Préstamos para médicos'),
