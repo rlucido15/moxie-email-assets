@@ -119,8 +119,7 @@ body = f"""
     <div class="mx-prose">
       <p class="mx-eyebrow">The basics</p>
       <h2 id="mxd-what" class="mx-h2">What is a doctor loan?</h2>
-      <p class="mx-speak">A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck.</p>
-      <p>Standard loans can make a new doctor look riskier than they are: high student debt, a short work history and a salary that hasn't started yet. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.</p>
+      <p class="mx-speak">A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.</p>
     </div>
     <div class="mx-box">
       <h3>Who qualifies</h3>

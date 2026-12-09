@@ -178,8 +178,7 @@ body = f"""
     <div class="mx-prose" style="max-width:820px">
       <p class="mx-eyebrow">The basics</p>
       <h2 id="mxu-what" class="mx-h2">What is a doctor loan?</h2>
-      <p class="mx-speak">A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck.</p>
-      <p>Standard loans can make a new doctor look riskier than they are: high student debt, a short work history and a salary that hasn't started yet. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.</p>
+      <p class="mx-speak">A doctor loan is a home loan designed for medical professionals early in their careers. It lets you buy with as little as 0% down, skip mortgage insurance and qualify on a signed employment contract, even before your first paycheck. Doctor loans look at where your career is headed, so residents and fellows can exclude deferred student loans from qualification and close up to 150 days before they start working.</p>
     </div>
     <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
     <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
