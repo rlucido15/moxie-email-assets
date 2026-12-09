@@ -1,6 +1,16 @@
 # Spanish for /no-doc-loans (root mx-nodoc).
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "Get your 8–⁠12 month plan":
+  "Obtén tu plan de 8 a 12 meses",
+
+ "Get your 8–12 month plan":
+  "Obtén tu plan de 8 a 12 meses",
+ "Schedule a free consultation, and your loan officer will build a plan around your goals. It covers:":
+  "Agenda una consulta gratuita y tu oficial de préstamos preparará un plan según tus metas. Incluye:",
+ "Schedule a consultation":
+  "Agenda una consulta",
+
  "Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.":
   "Sí, en una residencia principal. Los refinanciamientos de tasa y plazo llegan hasta el 80% del valor de tu casa y los de retiro de efectivo hasta el 75%, incluso para pagar deudas. Debes haber sido dueño de la casa por al menos seis meses para retirar efectivo, y la ley no permite el retiro de efectivo en Texas.",
  "In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.":

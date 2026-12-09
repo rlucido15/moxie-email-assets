@@ -131,16 +131,15 @@ html:lang(es) .mxp .nd-h1{display:flex;flex-wrap:wrap;column-gap:.26em}html:lang
 .mxp .nd-end small{color:#1E9E5A}
 .mxp .nd-step h3{font-size:20px;font-weight:800;margin:0 0 8px !important}
 .mxp .nd-step p{max-width:300px;margin:0 auto !important;color:#4A5D70}
-.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px}
-.mxp .nd-plan .mx-dlist li{break-inside:avoid}
 @media (max-width:860px){
  .mxp .nd-path{grid-template-columns:1fr;gap:22px}
  .mxp .nd-path::before,.mxp .nd-path::after{left:30px;right:auto;top:30px;bottom:30px;width:4px;height:auto}
  .mxp .nd-path::after{transform:scaleY(0);transform-origin:top}.mxp .nd-path.ss-in::after{transform:scaleY(1)}
  .mxp.mxp .nd-step{display:grid;grid-template-columns:64px 1fr;gap:16px;text-align:left;align-items:start}
  .mxp .nd-dot{margin:0}.mxp .nd-step p{margin:0 !important}
- .mxp .nd-plan .mx-dlist{columns:1}}
+}
 @media (prefers-reduced-motion:reduce){.mxp .nd-path::after{transition:none !important}}
+.mxp .nd-plan{background:linear-gradient(150deg,#0E2A47 0%,#0B3A57 60%,#127C8F 130%);color:#fff;border-radius:24px;padding:36px 40px !important;box-shadow:0 24px 50px rgba(14,42,71,.22)}.mxp .nd-plan h3{color:#fff !important;font-size:clamp(24px,2.6vw,30px);font-weight:800;margin:0 0 8px !important}.mxp .nd-plan-head p{color:#D3E3EC !important;max-width:640px;margin:0 0 18px !important}.mxp .nd-plan .mx-dlist{columns:2;column-gap:36px;margin:0 0 24px !important}.mxp .nd-plan .mx-dlist li{break-inside:avoid;border-color:rgba(255,255,255,.14) !important;color:#E6EEF3}.mxp .nd-plan .mx-ck{background:rgba(127,220,236,.18);color:#7FDCEC}.mxp .nd-plan .mx-btns{margin:0 !important}@media (max-width:860px){.mxp .nd-plan{padding:28px 22px !important}.mxp .nd-plan .mx-dlist{columns:1}}
 
 """
 CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>'
@@ -246,8 +245,11 @@ body = f"""
       <li class="nd-step"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></span><div><small>Months 1–6</small><h3>Make six on-time payments</h3><p>Your new mortgage builds a payment history while you follow your plan.</p></div></li>
       <li class="nd-step nd-end"><span class="nd-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h6l4 4 4-4h4"/><path d="M17 7v10"/><path d="m13 13 4 4 4-4"/></svg></span><div><small>Months 6–12</small><h3>Refinance to lower your payment</h3><p>Move into a conventional or Non-QM loan once you qualify, with no penalty for paying off your no doc loan.</p></div></li>
     </ol>
-    <div class="mx-box nd-plan">
-      <h3>Your 8–12 month plan</h3>
+    <div class="nd-plan">
+      <div class="nd-plan-head">
+        <h3>Get your 8–⁠12 month plan</h3>
+        <p>Schedule a free consultation, and your loan officer will build a plan around your goals. It covers:</p>
+      </div>
       <ul class="mx-dlist">
         <li><span class="mx-ck">{ICON['check']}</span><span>File tax returns that show your income, or keep 12–24 months of business bank statements</span></li>
         <li><span class="mx-ck">{ICON['check']}</span><span>Pay down high-interest debt and credit card balances</span></li>
@@ -255,7 +257,8 @@ body = f"""
         <li><span class="mx-ck">{ICON['check']}</span><span>Keep your savings in the bank so they're easy to document</span></li>
         <li><span class="mx-ck">{ICON['check']}</span><span>Review your options with your loan officer at month six</span></li>
       </ul>
-      <p class="mx-note">Your loan officer builds this plan with you at closing and checks in along the way.</p>
+      <div class="mx-btns">{cta('plan', 'Schedule a consultation')}{call('plan', 'mx-btn mx-btn-w')}</div>
+    </div>
     </div>
   </div>
 </section>
