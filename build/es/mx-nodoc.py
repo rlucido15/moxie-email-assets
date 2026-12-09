@@ -53,9 +53,9 @@ T = {
  "· Non-QM":
   "· Non-QM",
  "No doc":
-  "Préstamos",
+  "sin documentos",
  "home loans":
-  "hipotecarios sin documentos",
+  "Préstamos hipotecarios",
  "Buy or refinance without tax returns, W-2s or pay stubs. We qualify you on your credit, your assets and the home, with a 30-year fixed rate and no prepayment penalty.":
   "Compra o refinancia sin declaraciones de impuestos, formularios W-2 ni talones de pago. Calificas con tu crédito, tus activos y la propiedad, con una tasa fija a 30 años y sin penalidad por pago anticipado.",
  "No income docs":

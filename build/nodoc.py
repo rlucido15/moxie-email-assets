@@ -91,6 +91,7 @@ WHO = ["Self-employed borrowers whose tax returns show big write-offs", "Busines
 who_items = ''.join(f"\n        <li><span class=\"mx-ck\">{ICON['check']}</span><span>{t}</span></li>" for t in WHO)
 
 HERO_CSS = """
+html:lang(es) .mxp .nd-h1{display:flex;flex-wrap:wrap;column-gap:.26em}html:lang(es) .mxp .nd-h1 .nd-b{order:-1}
 .mxp .nd-card{left:50%;top:50%;width:min(400px,92%);transform:translate(-50%,-50%);padding:24px 26px !important}
 .mxp .nd-list{list-style:none !important;margin:12px 0 0 !important;padding:0 !important}
 .mxp.mxp .nd-list li{list-style:none !important;margin:0 !important;padding:10px 0 !important;display:flex;align-items:center;gap:12px;border-top:1px solid rgba(255,255,255,.12);font-size:16px;font-weight:600;color:#E6EEF3}
@@ -150,7 +151,7 @@ body = f"""
   <div class="mx-wrap">
     <div>
       <p class="ss-eyebrow"><a href="/loanoptions" style="color:inherit">Loan options</a> · Non-QM</p>
-      <h1 id="mxn-h1" class="ss-h1">No doc <span class="ss-grad">home&nbsp;loans</span></h1>
+      <h1 id="mxn-h1" class="ss-h1 nd-h1"><span class="ss-grad nd-a">No doc</span> <span class="nd-b">home&nbsp;loans</span></h1>
       <p class="ss-lede">Buy or refinance without tax returns, W-2s or pay stubs. We qualify you on your credit, your assets and the home, with a 30-year fixed rate and no prepayment penalty.</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
       <p class="ss-trust"><span>No income docs</span><span>Up to $2.5 million</span><span>30-year fixed</span></p>
