@@ -74,8 +74,8 @@ def plain(s):
 
 # ---------------------------------------------------------------- markup
 img = (f'<img src="{HCDN}hawaii-hero-800.webp" srcset="{HCDN_M}hawaii-hero-480.webp 480w, {HCDN_M}hawaii-hero-640.webp 640w, '
-       f'{HCDN}hawaii-hero-800.webp 800w, {HCDN}hawaii-hero-1400.webp 1400w" sizes="(max-width:900px) 100vw, 560px" width="1400" height="900" '
-       f'fetchpriority="high" alt="Hawaii family reviewing paperwork with their agent outside their new home">')
+       f'{HCDN}hawaii-hero-800.webp 800w, {HCDN}hawaii-hero-1400.webp 1400w" sizes="(max-width:900px) 100vw, 480px" width="1400" height="900" '
+       f'loading="lazy" decoding="async" alt="Hawaii family reviewing paperwork with their agent outside their new home">')
 
 rows = ''.join(
     f'<tr><th scope="row">{isl}<br><span class="mx-muted" style="font-weight:400;font-size:14px">{cty}</span></th>'
@@ -96,7 +96,7 @@ cmp_rows = ''.join(
     for n, hl, d, mi, sl, sz in CMP)
 
 body = f"""
-<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{HERO_CSS}</style>
+<style>.mxp .mx-hi-top{{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;margin-bottom:28px}}.mxp .mx-hi-top .mx-lede{{margin-bottom:0 !important}}.mxp .mx-hi-photo{{margin:0 !important;border-radius:20px;overflow:hidden;box-shadow:0 20px 44px rgba(14,42,71,.18)}}.mxp .mx-hi-photo img{{display:block;width:100%;height:auto;aspect-ratio:800/472;object-fit:cover}}@media (max-width:900px){{.mxp .mx-hi-top{{grid-template-columns:1fr;gap:24px}}}}{EXTRA_CSS.strip()}{SS_CSS.strip()}{HERO_CSS}</style>
 <nav class="mx-crumb" aria-label="Breadcrumb"><div class="mx-wrap"><ol><li><a href="/">Home</a></li><li><a href="/physician-loans">Doctor loans</a></li><li><span aria-current="page">Hawaii</span></li></ol></div></nav>
 
 <section class="ss-hero" aria-labelledby="mxd-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
@@ -156,9 +156,14 @@ body = f"""
 
 <section class="mx-sec mx-soft" aria-labelledby="mxd-hi">
   <div class="mx-wrap">
+    <div class="mx-hi-top">
+      <div>
     <p class="mx-eyebrow">Island prices</p>
     <h2 id="mxd-hi" class="mx-h2">Why doctor loans matter in Hawaii</h2>
-    <p class="mx-lede" style="max-width:720px;margin-bottom:28px !important">Island prices push even well-paid doctors past standard limits fast. Here's what 20% down looks like on a median-priced home.</p>
+    <p class="mx-lede" style="max-width:720px">Island prices push even well-paid doctors past standard limits fast. Here's what 20% down looks like on a median-priced home.</p>
+      </div>
+      <figure class="mx-hi-photo">{img}</figure>
+    </div>
     <div class="mx-tbl-box" role="region" aria-labelledby="mxd-hi" tabindex="0">
       <table>
         <caption style="position:absolute;left:-9999px">Hawaii median single-family home prices, 20% down payment and 2027 conforming loan limits by county</caption>
@@ -294,8 +299,8 @@ graph = [ORG] + [
   {"@type": "WebPage", "@id": SITE + PATH + "#webpage", "url": SITE + PATH, "name": TITLE, "description": DESC,
    "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
    "about": {"@id": SITE + "/#org"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + PATH + "#breadcrumb"},
-   "dateModified": "2026-12-09",
-   "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".mx-h1", ".mx-lede", ".mx-speak"]}},
+   "primaryImageOfPage": HCDN + "hawaii-hero-1400.webp", "dateModified": "2026-12-09",
+   "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".mx-speak"]}},
   {"@type": "BreadcrumbList", "@id": SITE + PATH + "#breadcrumb", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
     {"@type": "ListItem", "position": 2, "name": "Doctor loans", "item": SITE + "/physician-loans"},

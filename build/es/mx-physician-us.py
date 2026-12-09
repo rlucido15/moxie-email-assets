@@ -1,6 +1,9 @@
 # Spanish for /physician-loans (root mx-physician-us). Shares most strings with mx-physician.py.
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "One program can finance leasehold when the lease runs at least five years past the end of the loan, so send us the listing before you write an offer.":
+  "Un programa puede financiar leasehold cuando el arrendamiento dura al menos cinco años más que el préstamo, así que envíanos el anuncio antes de hacer una oferta.",
+
  "Down payment on an $850,000 home":
   "Pago inicial en una casa de $850,000",
  "Conventional, 20% down":

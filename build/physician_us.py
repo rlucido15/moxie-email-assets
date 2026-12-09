@@ -60,7 +60,8 @@ FAQS = [
   "<p>A doctor loan tends to win when you want to keep your cash, skip PMI, or need a loan above your county's conforming limit. We'll price your options side by side.</p>"),
  ("What kinds of homes can I buy with a doctor loan?",
   "<p>One-unit primary residences: single-family homes, townhomes, PUDs and Fannie Mae warrantable condos. One program also accepts co-ops. Second homes, investment properties, 2–4 unit homes, condotels and non-warrantable condos aren't eligible.</p>"
-  "<p>One program can finance leasehold when the lease runs at least five years past the end of the loan. If the condo is non-warrantable, see our <a href=\"/nonwarrantable\">non-warrantable condo loans</a>.</p>"),
+  "<p>One program can finance leasehold when the lease runs at least five years past the end of the loan, so send us the listing before you write an offer.</p>"
+  "<p>Buying a rental or a non-warrantable condo instead? See our <a href=\"/dscr\">DSCR loans</a> and <a href=\"/nonwarrantable\">non-warrantable condo loans</a>.</p>"),
  ("Where can I get a doctor loan with Moxie?",
   "<p>In the 50 states and Washington, DC, except New York and Massachusetts, where Moxie can't lend yet. Doctor loans aren't available for homes in U.S. territories.</p>"
   "<p>Buying in Hawaii? See our <a href=\"/physician-loans-hawaii\">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>"),
@@ -123,20 +124,6 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec" aria-labelledby="mxu-what">
-  <div class="mx-wrap" style="display:block">
-    <div class="mx-prose" style="max-width:820px">
-      <p class="mx-eyebrow">The basics</p>
-      <h2 id="mxu-what" class="mx-h2">What is a doctor loan?</h2>
-      <p class="mx-speak">A doctor loan is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump.</p>
-      <p>These programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
-    </div>
-    <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
-    <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
-    <p class="mx-note">At least one borrower whose income qualifies must hold the degree and be in active practice or under contract.</p>
-  </div>
-</section>
-
 <section class="mx-sec mx-soft ss-glasssec" aria-labelledby="mxu-calc">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Down payment</p>
@@ -166,61 +153,6 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec" aria-labelledby="mxu-feat">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">Program features</p>
-    <h2 id="mxu-feat" class="mx-h2">What our doctor loans offer</h2>
-    <p class="mx-muted" style="margin-top:10px !important;max-width:760px">Terms of the doctor loan programs available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.</p>
-    <ul class="ss-tips ss-rv">
-      {tip(ICON['home'], 'Little or nothing down', 'Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.')}
-      {tip(ICON['shield'], 'No PMI', 'No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.')}
-      {tip(ICO['cap'], 'Student loans, counted fairly', 'Residents and fellows can leave deferred, forbearance and $0 income-driven student loans out of their debt-to-income ratio. Attendings can use their documented income-driven payment.')}
-      {tip(ICO['doc'], 'Close before you start working', 'Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.')}
-      {tip(ICO['up'], 'Bigger loan amounts', 'Borrow up to $2 million with debt-to-income ratios up to 50%, without the 10%–20% down most jumbo loans ask for.')}
-      {tip(ICON['pct'], 'Fixed or adjustable', 'Choose a 15-, 20-, 25- or 30-year fixed rate, or a 5/6, 7/6 or 10/6 adjustable-rate mortgage.')}
-    </ul>
-  </div>
-</section>
-
-<section class="mx-sec mx-soft" aria-labelledby="mxu-how">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">How it works</p>
-    <h2 id="mxu-how" class="mx-h2">Buy before your first day</h2>
-    <div class="ss-ways ss-rv">
-      <article class="mx-card"><span class="ss-num">01</span><h3>Get pre-approved on your contract</h3><p>Send your signed employment contract or offer letter. We'll match you with the program that fits your degree, credit and start date.</p></article>
-      <article class="mx-card"><span class="ss-num">02</span><h3>Shop for your home</h3><p>Moving for a new job? Your agent can tour homes for you by video while we keep your approval current as you write offers.</p></article>
-      <article class="mx-card"><span class="ss-num">03</span><h3>Close up to 150 days before you start work</h3><p>Close before your start date, with reserves set aside to cover your payments until your first paycheck.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="mx-sec" aria-labelledby="mxu-cmp">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">Compare</p>
-    <h2 id="mxu-cmp" class="mx-h2">Doctor loan vs. conventional, VA and jumbo</h2>
-    <p class="mx-muted" style="margin:10px 0 28px !important;max-width:720px">How the four most common choices for doctors stack up for a primary home in 2027.</p>
-    <div class="mx-tbl-box" role="region" aria-labelledby="mxu-cmp" tabindex="0">
-      <table>
-        <caption style="position:absolute;left:-9999px">Doctor loan compared with conventional, VA and jumbo loans</caption>
-        <thead><tr><th scope="col">Loan</th><th scope="col">Down payment</th><th scope="col">Mortgage insurance</th><th scope="col">Student loans</th><th scope="col">Loan size</th></tr></thead>
-        <tbody>{cmp_rows}</tbody>
-      </table>
-    </div>
-    <p class="mx-note">Veteran and physician? Compare both. VA's funding fee is waived if you receive VA disability compensation. <a href="/loanoptions">See all loan options</a>.</p>
-  </div>
-</section>
-
-<section class="mx-sec mx-soft" aria-labelledby="mxu-prop">
-  <div class="mx-wrap" style="display:block">
-    <p class="mx-eyebrow">Eligible homes</p>
-    <h2 id="mxu-prop" class="mx-h2">Which homes qualify</h2>
-    <p class="mx-muted" style="margin-top:10px !important;max-width:720px">Doctor loans are for one-unit primary homes, for purchases and rate-and-term refinances.</p>
-    <ul class="ss-props ss-rv">{pill('Single-family homes')}{pill('Townhomes and PUDs')}{pill('Warrantable condos')}{pill('Co-ops, with one program')}{pill('Second homes', False)}{pill('Investment properties', False)}{pill('2–4 unit homes', False)}{pill('Condotels', False)}{pill('Non-warrantable condos', False)}</ul>
-    <div class="mx-callout"><p><strong>Leasehold or a land lease?</strong> One of our doctor loan programs can finance it when the lease runs at least five years past the end of the loan; the other can't. Send us the listing before you write an offer.</p></div>
-    <p class="mx-note">Buying a rental or a non-warrantable condo instead? See our <a href="/dscr">DSCR loans</a> and <a href="/nonwarrantable">non-warrantable condo loans</a>.</p>
-  </div>
-</section>
-
 <section class="mx-sec ss-rev" aria-labelledby="mxu-story">
   <div class="mx-wrap" style="display:block">
     <div class="ss-rev-top">
@@ -238,6 +170,64 @@ body = f"""
         <figcaption><i aria-hidden="true">LD</i><span>Dr. Leana – Kona, HI<small>Google review</small></span></figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxu-what">
+  <div class="mx-wrap" style="display:block">
+    <div class="mx-prose" style="max-width:820px">
+      <p class="mx-eyebrow">The basics</p>
+      <h2 id="mxu-what" class="mx-h2">What is a doctor loan?</h2>
+      <p class="mx-speak">A doctor loan is a mortgage built around how medical careers work: big student loans, a new contract and income that's about to jump.</p>
+      <p>These programs can skip mortgage insurance on a low down payment, count your future salary from a signed contract and treat deferred student loans more gently than standard guidelines do.</p>
+    </div>
+    <h3 class="mx-h2" style="font-size:clamp(22px,2.4vw,28px);margin-top:40px !important">Who qualifies</h3>
+    <ul class="ss-props ss-rv">{pill('MD and DO physicians')}{pill('DDS and DMD dentists')}{pill('Pharmacists (PharmD)')}{pill('Podiatrists (DPM)')}{pill('Veterinarians (DVM)')}{pill('Nurse anesthetists (CRNA)')}{pill('Nurse practitioners')}{pill('Optometrists and PAs, with one program')}{pill('Residents, fellows and interns')}</ul>
+    <p class="mx-note">At least one borrower whose income qualifies must hold the degree and be in active practice or under contract.</p>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxu-feat">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Program features</p>
+    <h2 id="mxu-feat" class="mx-h2">What our doctor loans offer</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:760px">Terms of the doctor loan programs available through Moxie as of December 2026. Programs change, so we'll confirm the latest when you apply.</p>
+    <ul class="ss-tips ss-rv">
+      {tip(ICON['home'], 'Little or nothing down', 'Finance 100% up to $1.5 million with a 680 credit score, or up to $2 million with 720 and up. Gifts can cover the whole down payment and closing costs.')}
+      {tip(ICON['shield'], 'No PMI', 'No private mortgage insurance, even with less than 20% down. A conventional loan with under 20% down adds monthly PMI.')}
+      {tip(ICO['cap'], 'Student loans, counted fairly', 'Residents and fellows can leave deferred, forbearance and $0 income-driven student loans out of their debt-to-income ratio. Attendings can use their documented income-driven payment.')}
+      {tip(ICO['doc'], 'Close before you start working', 'Qualify with a signed contract or offer letter and close up to 150 days before your start date, or 60 days on a 1099 contract. Plan reserves to cover your payments until day one.')}
+      {tip(ICO['up'], 'Bigger loan amounts', 'Borrow up to $2 million with debt-to-income ratios up to 50%, without the 10%–20% down most jumbo loans ask for.')}
+      {tip(ICON['pct'], 'Fixed or adjustable', 'Choose a 15-, 20-, 25- or 30-year fixed rate, or a 5/6, 7/6 or 10/6 adjustable-rate mortgage.')}
+    </ul>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxu-how">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">How it works</p>
+    <h2 id="mxu-how" class="mx-h2">Buy before your first day</h2>
+    <div class="ss-ways ss-rv">
+      <article class="mx-card"><span class="ss-num">01</span><h3>Get pre-approved on your contract</h3><p>Send your signed employment contract or offer letter. We'll match you with the program that fits your degree, credit and start date.</p></article>
+      <article class="mx-card"><span class="ss-num">02</span><h3>Shop for your home</h3><p>Moving for a new job? Your agent can tour homes for you by video while we keep your approval current as you write offers.</p></article>
+      <article class="mx-card"><span class="ss-num">03</span><h3>Close up to 150 days before you start work</h3><p>Close before your start date, with reserves set aside to cover your payments until your first paycheck.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxu-cmp">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Compare</p>
+    <h2 id="mxu-cmp" class="mx-h2">Doctor loan vs. conventional, VA and jumbo</h2>
+    <p class="mx-muted" style="margin:10px 0 28px !important;max-width:720px">How the four most common choices for doctors stack up for a primary home in 2027.</p>
+    <div class="mx-tbl-box" role="region" aria-labelledby="mxu-cmp" tabindex="0">
+      <table>
+        <caption style="position:absolute;left:-9999px">Doctor loan compared with conventional, VA and jumbo loans</caption>
+        <thead><tr><th scope="col">Loan</th><th scope="col">Down payment</th><th scope="col">Mortgage insurance</th><th scope="col">Student loans</th><th scope="col">Loan size</th></tr></thead>
+        <tbody>{cmp_rows}</tbody>
+      </table>
+    </div>
+    <p class="mx-note">Veteran and physician? Compare both. VA's funding fee is waived if you receive VA disability compensation. <a href="/loanoptions">See all loan options</a>.</p>
   </div>
 </section>
 
@@ -384,7 +374,7 @@ graph = [ORG] + [
   {"@type": "WebPage", "@id": SITE + PATH + "#webpage", "url": SITE + PATH, "name": TITLE, "description": DESC,
    "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
    "about": {"@id": SITE + "/#org"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + PATH + "#breadcrumb"}, "dateModified": "2026-12-07",
-   "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".mx-h1", ".mx-lede", ".mx-speak"]}},
+   "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".mx-speak"]}},
   {"@type": "BreadcrumbList", "@id": SITE + PATH + "#breadcrumb", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
     {"@type": "ListItem", "position": 2, "name": "Loan options", "item": SITE + "/loanoptions"},
