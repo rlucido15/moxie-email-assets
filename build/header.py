@@ -25,7 +25,13 @@ NAV = [
     ('/buy', 'Buy', 'Comprar'),
     ('/refinance', 'Refinance', 'Refinanciar'),
     ('/heloc', 'HELOC', 'Línea de Crédito'),
-    ('/loanoptions', 'Loan Options', 'Préstamos'),
+]
+LOANS = [
+    ('/nonqm', 'Self-employed loans', 'Préstamos para trabajadores independientes'),
+    ('/dscr', 'DSCR loans', 'Préstamos DSCR'),
+    ('/nonwarrantable', 'Non-warrantable condo loans', 'Préstamos para condominios no garantizables'),
+    ('/physician-loans', 'Doctor loans', 'Préstamos para médicos'),
+    ('/loanoptions', 'All loan options', 'Todas las opciones de préstamo'),
 ]
 RES = [
     ('/about', 'About Moxie', 'Sobre Moxie'),
@@ -74,6 +80,8 @@ header.md-header,.md-header{display:none !important}
 .mxh-dd.open>button svg{transform:rotate(180deg)}
 .mxh-menu{position:absolute;left:0;top:calc(100% + 10px);min-width:480px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 24px 60px rgba(14,42,71,.18);padding:18px;display:none;grid-template-columns:1fr 1.25fr;gap:4px 20px}
 .mxh-dd.open .mxh-menu{display:grid}
+.mxh-menu.mxh-menu1{min-width:300px;grid-template-columns:1fr}
+.mxh-menu1 a:last-child{margin-top:6px;border-top:1px solid var(--line);border-radius:0 0 10px 10px;padding-top:12px;color:var(--teal);font-weight:700}
 .mxh-menu h3{margin:4px 12px 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700}
 .mxh-menu a{display:block;padding:10px 12px;border-radius:10px;font-weight:600;font-size:16px;white-space:nowrap}
 .mxh-menu a:hover,.mxh-menu a[aria-current=page]{background:#E3F5F9;color:var(--teal)}
@@ -141,7 +149,9 @@ apply_cta = f'<a href="{APPLY}" class="mxh-cta" data-mx-nolang><span data-es="Ob
 nav_items = ''.join(f'<li>{a(h, en, es)}</li>' for h, en, es in NAV)
 menu = ('<div><h3 data-es="Recursos">Resources</h3>' + ''.join(a(h, en, es) for h, en, es in RES) + '</div>'
         '<div><h3 data-es="Calculadoras">Calculators</h3>' + ''.join(a(h, en, es) for h, en, es in CALC) + '</div>')
+loans_menu = ''.join(a(h, en, es) for h, en, es in LOANS)
 panel = (''.join(a(h, en, es) for h, en, es in NAV)
+         + '<h3 data-es="Préstamos">Loan Options</h3>' + ''.join(a(h, en, es) for h, en, es in LOANS)
          + '<h3 data-es="Recursos">Resources</h3>' + ''.join(a(h, en, es) for h, en, es in RES)
          + '<h3 data-es="Calculadoras">Calculators</h3>' + ''.join(a(h, en, es) for h, en, es in CALC) + apply_cta)
 
@@ -170,6 +180,8 @@ html = f"""<!--
     <a href="/" class="mxh-logo" aria-label="Moxie Mortgage home" data-es-aria="Moxie Mortgage, inicio">{LOGO_SVG}</a>
     <nav class="mxh-nav" aria-label="Main" data-es-aria="Principal"><ul>
       {nav_items}
+      <li class="mxh-dd"><button type="button" aria-expanded="false" aria-controls="mxh-loans"><span data-es="Préstamos">Loan Options</span>{CHEV}</button>
+        <div class="mxh-menu mxh-menu1" id="mxh-loans">{loans_menu}</div></li>
       <li class="mxh-dd"><button type="button" aria-expanded="false" aria-controls="mxh-res"><span data-es="Recursos">Resources</span>{CHEV}</button>
         <div class="mxh-menu" id="mxh-res">{menu}</div></li>
     </ul></nav>
@@ -198,21 +210,26 @@ html = f"""<!--
   h.querySelectorAll('.mxh-nav a, .mxh-panel a').forEach(function (l) {{
     try {{ var p = new URL(l.href, location.href); if (p.origin === location.origin && (p.pathname.replace(/[/]+$/, '') || '/') === here && here !== '/') l.setAttribute('aria-current', 'page'); }} catch (e) {{}}
   }});
-  if (h.querySelector('.mxh-menu a[aria-current]')) h.querySelector('.mxh-dd>button').setAttribute('aria-current', 'page');
+  h.querySelectorAll('.mxh-dd').forEach(function (d) {{ if (d.querySelector('.mxh-menu a[aria-current]')) d.querySelector('button').setAttribute('aria-current', 'page'); }});
   // language toggle
   var btns = h.querySelectorAll('[data-mx-lang]');
   function paint() {{ btns.forEach(function (b) {{ b.setAttribute('aria-pressed', b.getAttribute('data-mx-lang') === MX.i18n.lang ? 'true' : 'false'); }}); }}
   btns.forEach(function (b) {{ b.addEventListener('click', function () {{ MX.i18n.set(b.getAttribute('data-mx-lang')); }}); }});
   document.addEventListener('mx:lang', paint); paint();
-  // resources dropdown: click/tap to open, hover on desktop, Esc / outside click to close
-  var dd = h.querySelector('.mxh-dd'), ddb = dd.querySelector('button'), t;
-  function setDD(o) {{ dd.classList.toggle('open', o); ddb.setAttribute('aria-expanded', o ? 'true' : 'false'); }}
-  ddb.addEventListener('click', function () {{ setDD(!dd.classList.contains('open')); }});
-  if (window.matchMedia('(hover: hover)').matches) {{
-    dd.addEventListener('mouseenter', function () {{ clearTimeout(t); setDD(true); }});
-    dd.addEventListener('mouseleave', function () {{ t = setTimeout(function () {{ setDD(false); }}, 180); }});
-  }}
-  document.addEventListener('click', function (e) {{ if (!dd.contains(e.target)) setDD(false); }});
+  // dropdowns (Loan Options, Resources): click/tap to open, hover on desktop, Esc / outside click to close
+  var dds = Array.prototype.slice.call(h.querySelectorAll('.mxh-dd'));
+  function openDD(d, o) {{ d.classList.toggle('open', o); d.querySelector('button').setAttribute('aria-expanded', o ? 'true' : 'false'); }}
+  function setDD(o, keep) {{ dds.forEach(function (d) {{ if (d !== keep) openDD(d, false); }}); if (keep) openDD(keep, o); }}
+  var hover = window.matchMedia('(hover: hover)').matches;
+  dds.forEach(function (d) {{
+    var t;
+    d.querySelector('button').addEventListener('click', function () {{ setDD(!d.classList.contains('open'), d); }});
+    if (hover) {{
+      d.addEventListener('mouseenter', function () {{ clearTimeout(t); setDD(true, d); }});
+      d.addEventListener('mouseleave', function () {{ t = setTimeout(function () {{ openDD(d, false); }}, 180); }});
+    }}
+  }});
+  document.addEventListener('click', function (e) {{ dds.forEach(function (d) {{ if (!d.contains(e.target)) openDD(d, false); }}); }});
   document.addEventListener('keydown', function (e) {{ if (e.key === 'Escape') {{ setDD(false); setPanel(false); }} }});
   var wrap = document.getElementById('mx-header-wrap');
   // follow on scroll: once the visitor scrolls past the full header, pin a slim glass version to the top

@@ -161,10 +161,10 @@ MX.region = function (qs, override, cb) {
   var finish = function (r) { if (done) return; done = true; MX.store.sset('mx_region', r || ''); cb(/^hawaii$/i.test(r || '')); };
   setTimeout(function () { finish(''); }, 2500);
   fetch('https://get.geojs.io/v1/ip/geo.json').then(function (r) { return r.json(); })
-    .then(function (d) { finish(d && d.region); })
+    .then(function (d) { finish(d && (d.country_code || '').toUpperCase() === 'US' ? d.region : ''); })
     .catch(function () {
       fetch('https://ipapi.co/json/').then(function (r) { return r.json(); })
-        .then(function (d) { finish(d && d.region); }).catch(function () { finish(''); });
+        .then(function (d) { finish(d && (d.country_code || '').toUpperCase() === 'US' ? d.region : ''); }).catch(function () { finish(''); });
     });
 };
 MX.applyHero = function (root, v) {
