@@ -31,7 +31,7 @@ LOANS = [
     ('/no-doc-loans', 'No doc loans', 'Préstamos sin documentos'),
     ('/dscr', 'DSCR loans', 'Préstamos DSCR'),
     ('/nonwarrantable', 'Non-warrantable condo loans', 'Préstamos para condominios no garantizables'),
-    ('/physician-loans', 'Doctor loans', 'Préstamos para médicos'),
+    ('/doctor-loans', 'Doctor loans', 'Préstamos para médicos'),
     ('/loanoptions', 'All loan options', 'Todas las opciones de préstamo'),
 ]
 RES = [

@@ -13,7 +13,7 @@ from common import *
 from phys_shared import ICO, EXTRA_CSS
 from ss_style import SS_CSS, SS_JS
 
-PAGE = "physician-loans"
+PAGE = "doctor-loans"
 PATH = "/" + PAGE
 TITLE = "Doctor Loans: 0–5% Down, No PMI | Moxie Mortgage"
 DESC = ("Doctor loans, also called physician loans, with as little as 0% down, no PMI, up to $2 million and closing on your "
@@ -64,7 +64,7 @@ FAQS = [
   "<p>Buying a rental or a non-warrantable condo instead? See our <a href=\"/dscr\">DSCR loans</a> and <a href=\"/nonwarrantable\">non-warrantable condo loans</a>.</p>"),
  ("Where can I get a doctor loan with Moxie?",
   "<p>In the 50 states and Washington, DC, except New York and Massachusetts, where Moxie can't lend yet. Doctor loans aren't available for homes in U.S. territories.</p>"
-  "<p>Buying in Hawaii? See our <a href=\"/physician-loans-hawaii\">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>"),
+  "<p>Buying in Hawaii? See our <a href=\"/doctor-loans-hawaii\">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>"),
 ]
 def plain(s):
     return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s.replace('</p><p>', ' ')))).strip().replace(' .', '.').replace(' ,', ',')
@@ -136,7 +136,7 @@ body = f"""
         <div class="ss-f"><span class="ss-lab" id="mxp-cr-l">Credit score</span><div class="ss-tog" role="group" aria-labelledby="mxp-cr-l"><button type="button" data-cr="720" aria-pressed="true">720 or higher</button><button type="button" data-cr="680" aria-pressed="false">680 to 719</button></div></div>
         <p class="ss-hint">Doctor loans go up to $2 million, for one-unit primary homes.</p>
         <p class="ss-note" data-when="over" hidden>Doctor loans are for homes priced up to $2 million. Above that, ask us about jumbo options.</p>
-        <p class="ss-note" data-when="hi" hidden>Buying in Hawaii? See our <a href="/physician-loans-hawaii">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>
+        <p class="ss-note" data-when="hi" hidden>Buying in Hawaii? See our <a href="/doctor-loans-hawaii">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>
         <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
       </div>
       <div class="ss-out" aria-live="polite"><span id="mxp-inel" hidden>Ineligible</span>

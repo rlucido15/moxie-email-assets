@@ -6,7 +6,7 @@ Visible [CONFIRM] markers (class mx-confirm) are Moxie-specific facts to confirm
 import re, html
 from common import *
 
-PAGE = "physician-loans-hawaii"
+PAGE = "doctor-loans-hawaii"
 PATH = "/" + PAGE
 TITLE = "Doctor Loans in Hawaii: Physician Home Loans | Moxie"
 DESC = ("Hawaii doctor loans, also called physician loans, with 0–5% down, no PMI and closing on your signed contract. "
@@ -239,7 +239,7 @@ body = f"""
     <div class="mx-grid">
       <div class="mx-card"><span class="mx-ico">{ICON['grid']}</span><h3>Matched to the right program</h3><p>Our doctor loan programs differ on degrees, credit scores, loan limits and leasehold. We match your file to the one that fits and work with your contract and start date.</p></div>
       <div class="mx-card"><span class="mx-ico">{ICON['pct']}</span><h3>Wholesale pricing</h3><p>Moxie's rates averaged 0.688% lower than Rocket Mortgage's from April 2024 to November 2026.{DAG}</p><a class="mx-more" href="/rate-study">See the rate study →</a></div>
-      <div class="mx-card"><span class="mx-ico">{ICO['phone']}</span><h3>A Hawaii team</h3><p>Talk to our Hawaii loan team at 808.818.5618 or aloha@moxiemortgage.com. Moxie serves 51 states and territories, so we can help with a <a href="/physician-loans">mainland home</a> too.</p><a class="mx-more" href="mailto:aloha@moxiemortgage.com">Email our Hawaii team →</a></div>
+      <div class="mx-card"><span class="mx-ico">{ICO['phone']}</span><h3>A Hawaii team</h3><p>Talk to our Hawaii loan team at 808.818.5618 or aloha@moxiemortgage.com. Moxie serves 51 states and territories, so we can help with a <a href="/doctor-loans">mainland home</a> too.</p><a class="mx-more" href="mailto:aloha@moxiemortgage.com">Email our Hawaii team →</a></div>
     </div>
   </div>
 </section>
@@ -301,7 +301,7 @@ graph = [ORG] + [
    "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".mx-speak"]}},
   {"@type": "BreadcrumbList", "@id": SITE + PATH + "#breadcrumb", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-    {"@type": "ListItem", "position": 2, "name": "Doctor loans", "item": SITE + "/physician-loans"},
+    {"@type": "ListItem", "position": 2, "name": "Doctor loans", "item": SITE + "/doctor-loans"},
     {"@type": "ListItem", "position": 3, "name": "Hawaii", "item": SITE + PATH}]},
   faq_schema([(q, plain(a)) for q, a in FAQS]),
 ]
