@@ -1,6 +1,15 @@
 # Spanish for /physician-loans-hawaii (root mx-physician). Keys are the English text nodes exactly as rendered.
 # House style: tú; "al por mayor" / "al por menor" (never mayorista/minorista). Have a bilingual reviewer confirm.
 T = {
+ "Doctor home loans":
+  "Préstamos hipotecarios para médicos",
+ "in Hawaii":
+  "en Hawái",
+ "Up to $2 million":
+  "Hasta $2 millones",
+ "Conventional, 20% down":
+  "Convencional, 20% de pago inicial",
+
  "Close before you start working":
   "Cierra antes de empezar a trabajar",
  "Ineligible":

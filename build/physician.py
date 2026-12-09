@@ -25,7 +25,10 @@ def cta(pos, text, cls='mx-btn mx-btn-p'):
 def call(pos, cls='mx-btn mx-btn-o'):
     return f'<a class="{cls}" data-call="{pos}" href="tel:{HI_TEL}">Call {HI_PHONE}</a>'
 
-from phys_shared import ICO, EXTRA_CSS
+from phys_shared import ICO, EXTRA_CSS, HERO_CSS, hero_card, hero_js
+from ss_style import SS_CSS, SS_JS
+HIB = (f'<div class="ss-hib"><span class="ss-hib-i" aria-hidden="true">{ICO["phone"]}</span><span><strong>Hawaii loan team</strong>'
+       f'<a data-call="badge" href="tel:{HI_TEL}">{HI_PHONE}</a></span></div>')
 
 # ---------------------------------------------------------------- data
 MEDIANS = [  # (island, county, Oct 2026 median single-family, 2027 one-unit conforming limit)
@@ -93,26 +96,20 @@ cmp_rows = ''.join(
     for n, hl, d, mi, sl, sz in CMP)
 
 body = f"""
-<style>{EXTRA_CSS.strip()}</style>
+<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{HERO_CSS}</style>
 <nav class="mx-crumb" aria-label="Breadcrumb"><div class="mx-wrap"><ol><li><a href="/">Home</a></li><li><a href="/physician-loans">Doctor loans</a></li><li><span aria-current="page">Hawaii</span></li></ol></div></nav>
 
-<section class="mx-hero" aria-labelledby="mxd-h1">
+<section class="ss-hero" aria-labelledby="mxd-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
   <div class="mx-wrap">
-    <div class="mx-hero-copy">
-      <p class="mx-eyebrow mx-rise">Doctor loans · Oahu, Maui, Kauai, Hawaii Island</p>
-      <h1 id="mxd-h1" class="mx-h1 mx-rise">Doctor home loans in Hawaii</h1>
-      <p class="mx-lede mx-rise mx-d2">Buy your island home with as little as 0% down and no PMI, and close on your signed contract before your first day.</p>
-      <div class="mx-btns mx-rise mx-d2">{cta('hero', 'Get pre-approved')}{call('hero')}</div>
-      <ul class="mx-stats mx-rise mx-d2">
-        <li><strong>0%–5%</strong><span>Down payment</span></li>
-        <li><strong>$0</strong><span>Monthly PMI</span></li>
-        <li><strong>150 days</strong><span>Close up to this early</span></li>
-      </ul>
-      <p class="mx-note">Program terms as of December 2026. Yours depend on your credit, loan size and profession.</p>
+    <div>
+      <p class="ss-eyebrow">Doctor loans · Oahu, Maui, Kauai, Hawaii Island</p>
+      <h1 id="mxd-h1" class="ss-h1">Doctor home loans <span class="ss-grad">in&nbsp;Hawaii</span></h1>
+      <p class="ss-lede">Buy your island home with as little as 0% down and no PMI, and close on your signed contract before your first day.</p>
+      <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
+      <p class="ss-trust"><span>No PMI</span><span>Up to $2 million</span><span>Close before you start working</span></p>
     </div>
-    <div class="mx-hero-media mx-fade">
-      <div class="mx-photo">{img}</div>
-      <div class="mx-badge"><span class="mx-badge-i">{ICO['phone']}</span><span><strong style="display:block;font-size:16px">Hawaii loan team</strong><a data-call="badge" href="tel:{HI_TEL}" style="font-weight:700">{HI_PHONE}</a></span></div>
+    <div class="ss-stage">
+      {hero_card(230000, HIB)}
     </div>
   </div>
 </section>
@@ -289,13 +286,15 @@ var V = MX.visitor();
 MX.region(V.qs, V.override, function (hi) {{
   root.querySelectorAll('[data-mx-mainland]').forEach(function (el) {{ el.hidden = !!hi; }});
 }});
+{hero_js(230000).replace('{{','{').replace('}}','}')}
+{SS_JS.strip()}
 """
 
 graph = [ORG] + [
   {"@type": "WebPage", "@id": SITE + PATH + "#webpage", "url": SITE + PATH, "name": TITLE, "description": DESC,
    "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
    "about": {"@id": SITE + "/#org"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + PATH + "#breadcrumb"},
-   "primaryImageOfPage": HCDN + "hawaii-hero-1400.webp", "dateModified": "2026-12-06",
+   "dateModified": "2026-12-09",
    "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".mx-h1", ".mx-lede", ".mx-speak"]}},
   {"@type": "BreadcrumbList", "@id": SITE + PATH + "#breadcrumb", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
@@ -312,5 +311,6 @@ def tie(m):
     return f'<{m.group(1)}{m.group(2)}>{a}&nbsp;{b}</{m.group(1)}>'
 body = re.sub(r'<(h1|h2|h3)([^>]*)>(.*?)</\1>', tie, body, flags=re.S)
 out = wrap('mx-physician', body, script, jsonld(graph), 'PHYSICIAN LOANS IN HAWAII PAGE (' + PATH + ')')
+out = out.replace('<div class="mxp" id="mx-physician">', '<div class="mxp ss-js" id="mx-physician">', 1)
 open('/home/claude/build/out/moxie-physician-hawaii-embed.html', 'w', encoding='utf-8').write(out)
 print('physician ok', len(out) // 1024, 'KB | title', len(TITLE), '| desc', len(DESC))
