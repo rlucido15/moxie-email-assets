@@ -1,6 +1,9 @@
 # Spanish for /no-doc-loans (root mx-nodoc).
 # House style: tú; "al por mayor" / "al por menor".
 T = {
+ "No DTI required":
+  "Sin requisito de DTI",
+
  "Your path forward":
   "Tu camino a seguir",
  "Buy now, refinance later":

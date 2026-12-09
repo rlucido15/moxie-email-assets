@@ -157,7 +157,7 @@ body = f"""
       <p class="ss-trust"><span>No income docs</span><span>Up to $2.5 million</span><span>30-year fixed</span></p>
     </div>
     <div class="ss-stage" aria-hidden="true">
-      <div class="ss-card nd-card"><div class="nd-chip"><i>{CHECK_SVG}</i><span>Credit + assets</span></div>
+      <div class="ss-card nd-card"><div class="nd-chip"><i>{CHECK_SVG}</i><span>No DTI required</span></div>
         <small>Documents you won't need</small>
         <ul class="nd-list" id="nd-list">{doc_items}</ul>
         <span class="nd-stamp" id="nd-stamp"><span aria-hidden="true">&#10003; </span><span>No income docs</span></span>
