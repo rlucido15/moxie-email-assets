@@ -166,7 +166,7 @@ body = f"""
   </div>
 </section>
 
-<section class="ss-band" aria-label="No doc loan highlights">
+<section class="ss-band ss-band-soft" aria-label="No doc loan highlights">
   <div class="mx-wrap" style="flex-direction:column;align-items:stretch">
     <ul class="ss-stats ss-rv">
       <li><b>0</b><span>income documents needed</span></li>

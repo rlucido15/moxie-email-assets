@@ -190,7 +190,7 @@
  .ss-card{position:relative;animation:none;inset:auto !important;width:auto !important}.ss-c4{grid-column:1/-1;order:-1}.ss-c5{grid-column:1/-1}
  .ss-c1 .ss-big,.ss-c2 .ss-big{white-space:nowrap;font-size:clamp(16px,4.8vw,24px) !important}}
 @media (max-width:420px){.ss-card{padding:14px}}
-.ss-band{margin-top:-40px;position:relative;z-index:2}
+.ss-band{margin-top:-40px;position:relative;z-index:2}.ss-band.ss-band-soft{background:linear-gradient(transparent 40px,var(--soft) 40px)}
 .ss-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media (max-width:860px){.ss-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ss-stats li:last-child{grid-column:1/-1}}
 .mxp .ss-stats li{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(14,42,71,.08);padding:20px !important}
@@ -340,7 +340,7 @@
   </div>
 </section>
 
-<section class="ss-band" aria-label="No doc loan highlights">
+<section class="ss-band ss-band-soft" aria-label="No doc loan highlights">
   <div class="mx-wrap" style="flex-direction:column;align-items:stretch">
     <ul class="ss-stats ss-rv">
       <li><b>0</b><span>income documents needed</span></li>
@@ -746,7 +746,7 @@ MX.applyHero = function (root, v) {
 };
 var root = document.getElementById('mx-nodoc');
 MX.fullBleed(root);
-MX.i18n.load(root, 'https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@008dfa3/website/es/mx-nodoc.json');
+MX.i18n.load(root, 'https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@eb9175b/website/es/mx-nodoc.json');
 
 root.classList.add('ss-js');
 var PAGE = 'no-doc-loans', ST = ["AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO", "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"], NOLEND = ["NY", "MA"], NOPROG = ["DC", "ME", "MD", "NV", "PA", "WA", "WV"], N2A = {"alabama":"AL","alaska":"AK","arizona":"AZ","arkansas":"AR","california":"CA","colorado":"CO","connecticut":"CT","delaware":"DE","district of columbia":"DC","florida":"FL","georgia":"GA","hawaii":"HI","idaho":"ID","illinois":"IL","indiana":"IN","iowa":"IA","kansas":"KS","kentucky":"KY","louisiana":"LA","maine":"ME","maryland":"MD","massachusetts":"MA","michigan":"MI","minnesota":"MN","mississippi":"MS","missouri":"MO","montana":"MT","nebraska":"NE","nevada":"NV","new hampshire":"NH","new jersey":"NJ","new mexico":"NM","new york":"NY","north carolina":"NC","north dakota":"ND","ohio":"OH","oklahoma":"OK","oregon":"OR","pennsylvania":"PA","rhode island":"RI","south carolina":"SC","south dakota":"SD","tennessee":"TN","texas":"TX","utah":"UT","vermont":"VT","virginia":"VA","washington":"WA","west virginia":"WV","wisconsin":"WI","wyoming":"WY"};

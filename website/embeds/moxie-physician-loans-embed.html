@@ -190,7 +190,7 @@
  .ss-card{position:relative;animation:none;inset:auto !important;width:auto !important}.ss-c4{grid-column:1/-1;order:-1}.ss-c5{grid-column:1/-1}
  .ss-c1 .ss-big,.ss-c2 .ss-big{white-space:nowrap;font-size:clamp(16px,4.8vw,24px) !important}}
 @media (max-width:420px){.ss-card{padding:14px}}
-.ss-band{margin-top:-40px;position:relative;z-index:2}
+.ss-band{margin-top:-40px;position:relative;z-index:2}.ss-band.ss-band-soft{background:linear-gradient(transparent 40px,var(--soft) 40px)}
 .ss-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 @media (max-width:860px){.ss-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ss-stats li:last-child{grid-column:1/-1}}
 .mxp .ss-stats li{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px rgba(14,42,71,.08);padding:20px !important}
@@ -291,7 +291,7 @@
   </div>
 </section>
 
-<section class="ss-band" aria-label="Doctor loan highlights">
+<section class="ss-band ss-band-soft" aria-label="Doctor loan highlights">
   <div class="mx-wrap" style="flex-direction:column;align-items:stretch">
     <ul class="ss-stats ss-rv">
       <li><b>0%</b><span>minimum down payment</span></li>
