@@ -31,10 +31,10 @@ T = {
   "Los préstamos para médicos son para casas de hasta $2 millones. Por encima de esa cifra, pregúntanos por opciones jumbo.",
  "Why use a wholesale lender for a doctor loan":
   "Por qué usar un prestamista al por mayor para un préstamo para médicos",
- "Dr. Leana – Kona, HI":
-  "Dra. Leana – Kona, HI",
- "Dr. Leana – Kona, HI · Google review":
-  "Dra. Leana – Kona, HI · Reseña de Google",
+ "Dr. Danesh – Kona, HI":
+  "Dra. Danesh – Kona, HI",
+ "Dr. Danesh – Kona, HI · Google review":
+  "Dra. Danesh – Kona, HI · Reseña de Google",
 
  "“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”":
   "“Moxie Mortgage me ayudó a comprar mi primera casa en Hawái con un programa de préstamo especial para médicos. Hicieron que el proceso fuera fácil y estuvieron en constante comunicación conmigo. Sumamente profesionales y confiables.”",
@@ -234,8 +234,8 @@ T = {
   "Historia de un cliente",
  "How a Kona physician made Hawaii home":
   "Cómo una médica de Kona hizo de Hawái su hogar",
- "After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.":
-  "Después de mudarse a Hawái, la Dra. Leana Danesh, luego nominada a Médica del Año de Hawái, trabajaba con un prestamista tradicional que no cumplió sus promesas. Su agente, Patrick, la refirió a Moxie.",
+ "After moving to Hawaii, Dr. Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.":
+  "Después de mudarse a Hawái, la Dra. Danesh, luego nominada a Médica del Año de Hawái, trabajaba con un prestamista tradicional que no cumplió sus promesas. Su agente, Patrick, la refirió a Moxie.",
  "We realigned how her debt-to-income ratio was calculated, placed her in a doctor loan program and closed on her Kona home at a rate lower than she expected.":
   "Replanteamos cómo se calculaba su relación deuda-ingreso, la ubicamos en un programa de préstamos para médicos y cerramos la compra de su casa en Kona con una tasa más baja de lo que esperaba.",
  "Read Dr. Danesh's story →":

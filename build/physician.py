@@ -220,14 +220,14 @@ body = f"""
     <div>
       <p class="mx-eyebrow">Client story</p>
       <h2 id="mxd-story" class="mx-h2">How a Kona physician made Hawaii home</h2>
-      <p style="margin-top:18px !important;font-size:18px">After moving to Hawaii, Dr. Leana Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.</p>
+      <p style="margin-top:18px !important;font-size:18px">After moving to Hawaii, Dr. Danesh, later nominated for Hawaii's Doctor of the Year, was working with a traditional lender that didn't deliver on its promises. Her agent, Patrick, referred her to Moxie.</p>
       <p style="margin-top:14px !important;font-size:18px">We realigned how her debt-to-income ratio was calculated, placed her in a doctor loan program and closed on her Kona home at a rate lower than she expected.</p>
       <p style="margin-top:22px !important"><a class="mx-lnk" href="{STORY}">Read Dr. Danesh's story →</a></p>
     </div>
     <figure class="mx-quote">
       <div class="mx-stars" aria-hidden="true">★★★★★</div>
       <blockquote><p>“Moxie Mortgage helped me purchase my first home in Hawaii through a unique physician loan program. They made the process smooth and were in constant communication with me. Extremely professional and reliable.”</p></blockquote>
-      <figcaption>Dr. Leana – Kona, HI · Google review</figcaption>
+      <figcaption>Dr. Danesh – Kona, HI · Google review</figcaption>
     </figure>
   </div>
 </section>
