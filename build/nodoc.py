@@ -13,9 +13,9 @@ from ss_style import SS_CSS, SS_JS
 
 PAGE = "no-doc-loans"
 PATH = "/" + PAGE
-TITLE = "No Doc Loans: No Income Docs or Tax Returns | Moxie"
-DESC = ("No doc mortgage loans that qualify you on your credit, assets and the home instead of tax returns, W-2s or pay "
-        "stubs. 30-year fixed, up to $2.5 million.")
+TITLE = "No Doc Loans & Refinance Without Tax Returns | Moxie"
+DESC = ("No doc mortgages and refinances with no income verification. Qualify on credit, assets and the home "
+        "instead of tax returns, W-2s or pay stubs. Up to $2.5M.")
 NOLEND = ["NY", "MA"]                                   # NEXA not licensed yet (as of Nov 2026)
 NOPROG = ["DC", "ME", "MD", "NV", "PA", "WA", "WV"]      # program's ineligible states
 
@@ -48,8 +48,15 @@ FAQS = [
  ("How much do I need in reserves?",
   "<p>Six to nine months of your full payment, including taxes, insurance and HOA dues. If you own other financed homes, add 1.5% of their mortgage balances.</p>"
   "<p>Retirement and investment accounts count at full value. Gift funds can't be used for reserves.</p>"),
- ("Can I refinance or take cash out with a no doc loan?",
+ ("Can I get a no doc refinance?",
   "<p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.</p>"),
+ ("Can I get a mortgage without tax returns?",
+  "<p>Yes. A no doc loan doesn't use tax returns, W-2s or pay stubs at all. If you'd rather show some income, a <a href=\"/nonqm\">bank statement loan</a> qualifies you on 12 or 24 months of deposits instead of tax returns, and a <a href=\"/dscr\">DSCR loan</a> qualifies a rental on its rent.</p>"),
+ ("Is there a mortgage with no income verification?",
+  "<p>Yes. With a no doc loan, your income isn't stated on the application or verified, and there's no debt-to-income ratio. The lender verifies your credit, your assets and the home's value instead.</p>"
+  "<p>It's a 30-year fixed loan with escrow for taxes and insurance, and no balloon payment or prepayment penalty.</p>"),
+ ("What's the difference between a no doc loan and a bank statement loan?",
+  "<p>A bank statement loan still verifies your income, using 12 or 24 months of personal or business deposits, and you need to meet a debt-to-income ratio. A no doc loan skips income entirely, so it usually needs a larger down payment.</p>"),
  ("Can I refinance out of a no doc loan later?",
   "<p>Yes. There's no prepayment penalty, so you can refinance whenever you qualify for a lower-cost loan. Many borrowers refinance into a conventional or bank statement loan after six on-time payments, once their tax returns or bank statements show their income.</p>"),
  ("Can I use a no doc loan for an investment property?",
@@ -285,7 +292,52 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec mx-soft" aria-labelledby="mxn-fit">
+<section class="mx-sec mx-soft" aria-labelledby="mxn-refi">
+  <div class="mx-wrap mx-two">
+    <div class="mx-prose">
+      <p class="mx-eyebrow">Refinance</p>
+      <h2 id="mxn-refi" class="mx-h2">No doc refinance</h2>
+      <p class="mx-speak">Refinance your primary home without tax returns, W-2s or pay stubs. Lower your rate, change your term or take cash out, including to pay off higher-interest debt. You'll qualify on your credit, your equity and your reserves, just like a no doc purchase.</p>
+      <div class="mx-btns">{{CTA_REFI}}</div>
+    </div>
+    <div class="mx-box">
+      <h3>Refinance terms</h3>
+      <ul class="mx-dlist">{{REFI_ITEMS}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-tax">
+  <div class="mx-wrap mx-two">
+    <div class="mx-prose">
+      <p class="mx-eyebrow">No tax returns</p>
+      <h2 id="mxn-tax" class="mx-h2">Get a mortgage without tax returns</h2>
+      <p class="mx-speak">Write-offs can make your tax returns show far less income than you really earn. A no doc loan doesn't use tax returns at all, so your deductions can't hold you back. If you'd rather qualify on some income, we have other options that skip tax returns too.</p>
+    </div>
+    <div class="mx-box">
+      <h3>Loans that skip tax returns</h3>
+      <ul class="mx-dlist">{{TAX_ITEMS}}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="mx-sec mx-soft" aria-labelledby="mxn-noinc">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">No income verification</p>
+    <h2 id="mxn-noinc" class="mx-h2">A mortgage with no income verification</h2>
+    <p class="mx-muted mx-speak" style="margin-top:10px !important;max-width:760px">Your income isn't stated on the application or verified, and there's no debt-to-income ratio to meet. Instead, the lender verifies three things you can show.</p>
+    <div class="ss-ways ss-rv">
+      <article class="mx-card"><h3>Your credit</h3><p>A 640 score or higher, with no mortgage late payments in the past 12 months.</p></article>
+      <article class="mx-card"><h3>Your assets</h3><p>Money for the down payment, closing costs and 6–9 months of reserves, from a recent statement or a secure account connection.</p></article>
+      <article class="mx-card"><h3>The home</h3><p>A full appraisal plus a desk review confirms its value.</p></article>
+    </div>
+    <p class="mx-note">Today's no income verification loans aren't the stated-income loans of the 2000s: they're 30-year fixed with escrow for taxes and insurance, and no balloon payment or prepayment penalty.</p>
+  </div>
+</section>
+
+<section class="mx-sec" aria-labelledby="mxn-fit">
   <div class="mx-wrap" style="display:block">
     <p class="mx-eyebrow">Compare</p>
     <h2 id="mxn-fit" class="mx-h2">Other loans to consider</h2>
@@ -298,7 +350,7 @@ body = f"""
   </div>
 </section>
 
-<section class="mx-sec" aria-labelledby="mxn-faq">
+<section class="mx-sec mx-soft" aria-labelledby="mxn-faq">
   <div class="mx-wrap mx-two mx-two-faq">
     <div>
       <p class="mx-eyebrow">FAQs</p>
@@ -325,6 +377,15 @@ body = f"""
   </div>
 </section>
 """
+
+REFI = ["Primary homes only", "Rate-and-term refinance up to 80% of your home's value", "Cash-out refinance up to 75%, including debt payoff",
+        "Own the home at least six months to take cash out", "Cash-out isn't permitted by law in Texas", "30-year fixed, with no prepayment penalty"]
+TAX = [("No doc loan", "no income documents at all", None), ("Bank statement loan", "12 or 24 months of deposits", "/nonqm"),
+       ("1099 loan", "your 1099s instead of tax returns", "/nonqm"), ("DSCR loan", "a rental's rent, for investment properties", "/dscr")]
+li = lambda t: f"\n        <li><span class=\"mx-ck\">{ICON['check']}</span><span>{t}</span></li>"
+body = (body.replace('{REFI_ITEMS}', ''.join(li(t) for t in REFI))
+            .replace('{TAX_ITEMS}', ''.join(li(f'<a href="{u}">{a}</a>: {b}' if u else f'<b>{a}</b>: {b}') for a, b, u in TAX))
+            .replace('{CTA_REFI}', cta('refi', 'Start my refinance') + call('refi', 'mx-btn mx-btn-o')))
 
 def tie(m):
     inner = m.group(3)
@@ -424,7 +485,7 @@ else MX.region(V.qs, V.override, function (hi) {{
 graph = [ORG] + [
   {"@type": "WebPage", "@id": SITE + PATH + "#webpage", "url": SITE + PATH, "name": TITLE, "description": DESC,
    "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
-   "about": {"@id": SITE + "/#org"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + PATH + "#breadcrumb"}, "dateModified": "2026-12-09",
+   "about": {"@id": SITE + "/#org"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + PATH + "#breadcrumb"}, "dateModified": "2026-12-14",
    "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".mx-speak"]}},
   {"@type": "BreadcrumbList", "@id": SITE + PATH + "#breadcrumb", "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},

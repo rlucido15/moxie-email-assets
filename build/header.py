@@ -206,6 +206,18 @@ html = f"""<!--
     h.style.width = document.documentElement.clientWidth + 'px'; h.style.marginLeft = (-left) + 'px';
   }}
   fit(); window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  // links to the loan application (apply.moxiemortgage.com) get rel="nofollow", on every page and in every embed,
+  // so search engines stop crawling its ?src= tracking links
+  function nofollow(scope) {{
+    (scope || document).querySelectorAll('a[href*="apply.moxiemortgage.com"]').forEach(function (l) {{
+      var r = (l.getAttribute('rel') || '').split(/\\s+/).filter(Boolean);
+      if (r.indexOf('nofollow') < 0) {{ r.push('nofollow'); l.setAttribute('rel', r.join(' ')); }}
+    }});
+  }}
+  nofollow();
+  document.addEventListener('DOMContentLoaded', function () {{ nofollow(); }});
+  window.addEventListener('load', function () {{ nofollow(); }});
+  try {{ new MutationObserver(function () {{ nofollow(); }}).observe(document.body || document.documentElement, {{ childList: true, subtree: true }}); }} catch (e) {{}}
   // highlight the current page
   var here = location.pathname.replace(/[/]+$/, '') || '/';
   h.querySelectorAll('.mxh-nav a, .mxh-panel a').forEach(function (l) {{
