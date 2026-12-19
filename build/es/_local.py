@@ -394,3 +394,118 @@ for _pre, _es in [("in Hawaii", "en Hawái"), ("on Oahu", "en Oahu"), ("on Maui"
     T[f"Self-employed? Buy {_pre} without tax returns"] = f"¿Trabajas por tu cuenta? Compra {_es} sin declaraciones de\u00a0impuestos"
     T[f"Yes. Self-employed buyers {_pre} can qualify with 12 or 24 months of bank statements, 1099s, a CPA-prepared profit and loss statement or their assets, instead of tax returns. Most programs look for two years in business, and some accept one. See all"] = \
       f"Sí. Los compradores independientes {_es} pueden calificar con 12 o 24 meses de estados de cuenta bancarios, formularios 1099, un estado de pérdidas y ganancias preparado por un contador o sus activos, en lugar de declaraciones de impuestos. La mayoría de los programas piden dos años con el negocio, y algunos aceptan uno. Consulta todas las"
+
+# ---- accolades (Dec 19)
+T["Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Scotsman Guide Top Originator and 40 Under 40 Top Emerging Star. Updated December 2026."] = \
+  "Revisado por Robert Lucido Jr., fundador, NMLS #2549484. Scotsman Guide Top Originator y 40 Under 40 Top Emerging Star. Actualizado en diciembre de 2026."
+T["No tax returns, W-2s or pay stubs. Qualify on your credit, assets and the home."] = "Sin declaraciones de impuestos, W-2 ni talones de pago. Califica con tu crédito, tus activos y la propiedad."
+
+# ---- Arizona pages (Dec 19)
+_AZ_TAIL = " 2027 conforming loan limits from the FHFA. Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24. Programs, limits and requirements can change. This is not a commitment to lend; all loans are subject to credit approval."
+_AZ_TAIL_ES = " Límites de préstamo conforme de 2027 según la FHFA. Impuesto de transferencia de Arizona: Constitución de Arizona, Art. IX, Sec. 24. Los programas, límites y requisitos pueden cambiar. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a aprobación de crédito."
+for _a, _b in [("Median price: Redfin, metro Phoenix, January to June 2026.", "Precio mediano: Redfin, área metropolitana de Phoenix, de enero a junio de 2026."),
+               ("Median price: Redfin, metro Tucson, January to June 2026.", "Precio mediano: Redfin, área metropolitana de Tucson, de enero a junio de 2026."),
+               ("Median price: Zillow, median sale price in Mesa, September 2026.", "Precio mediano: Zillow, precio mediano de venta en Mesa, septiembre de 2026."),
+               ("Median prices: Redfin, metro Phoenix and Tucson, January to June 2026.", "Precios medianos: Redfin, áreas metropolitanas de Phoenix y Tucson, de enero a junio de 2026.")]:
+    T[_a + _AZ_TAIL] = _b + _AZ_TAIL_ES
+for _n, _es in [("Arizona", "Arizona"), ("Mesa", "Mesa"), ("Phoenix", "Phoenix"), ("Tucson", "Tucson")]:
+    T[f"Buying in {_n}: what to know"] = f"Comprar en {_es}: lo que debes saber"
+    T[f"Home loans in {_n}"] = f"Préstamos hipotecarios en {_es}"
+    T[f"Ready to buy in {_n}?"] = f"¿Listo para comprar en {_es}?"
+    T[f"{_n} mortgage questions"] = f"Preguntas sobre hipotecas en {_es}"
+    T[f"{_n} market highlights"] = f"Datos clave del mercado de {_es}"
+    T[_n] = _es
+    T[f"Can I get a mortgage in {_n} if I'm self-employed?"] = f"¿Puedo obtener una hipoteca en {_es} si trabajo por mi cuenta?"
+    T[f"What do self-employed buyers in {_n} need to apply?"] = f"¿Qué necesitan los compradores independientes en {_es} para solicitar?"
+    T[f"Self-employed? Buy in {_n} without tax returns"] = f"¿Trabajas por tu cuenta? Compra en {_es} sin declaraciones de\u00a0impuestos"
+    T[f"Yes. Self-employed buyers in {_n} can qualify with 12 or 24 months of bank statements, 1099s, a CPA-prepared profit and loss statement or their assets, instead of tax returns. Most programs look for two years in business, and some accept one. See all"] = \
+      f"Sí. Los compradores independientes en {_es} pueden calificar con 12 o 24 meses de estados de cuenta bancarios, formularios 1099, un estado de pérdidas y ganancias preparado por un contador o sus activos, en lugar de declaraciones de impuestos. La mayoría de los programas piden dos años con el negocio, y algunos aceptan uno. Consulta todas las"
+T.update({
+"$367K": "$367K", "$427K": "$427K", "$464K": "$464K", "5559 S Sossaman Rd": "5559 S Sossaman Rd", "Up to 4%": "Hasta 4%",
+"Mesa, AZ": "Mesa, AZ", "Phoenix & Maricopa County": "Phoenix y el condado de Maricopa", "Tucson & Pima County": "Tucson y el condado de Pima",
+"Phoenix and Maricopa County": "Phoenix y el condado de Maricopa", "Tucson and Pima County": "Tucson y el condado de Pima",
+"All of Arizona": "Todo Arizona", "All of Maricopa County": "Todo el condado de Maricopa", "All of Pima County": "Todo el condado de Pima",
+"Headquartered in Mesa": "Con sede en Mesa", "Solar and trades": "Energía solar y oficios",
+"Arizona home loans · Based in Mesa": "Préstamos hipotecarios en Arizona · Con sede en Mesa",
+"Mesa, Arizona · Our home office": "Mesa, Arizona · Nuestra oficina principal",
+"Phoenix · Maricopa County": "Phoenix · Condado de Maricopa", "Tucson · Pima County": "Tucson · Condado de Pima",
+"Our office": "Nuestra oficina", "Median sale price (Sept 2026)": "Precio mediano de venta (sept. 2026)",
+"Metro median price (2026)": "Precio mediano metropolitano (2026)", "Phoenix metro median (2026)": "Mediana metropolitana de Phoenix (2026)",
+"Tucson metro median (2026)": "Mediana metropolitana de Tucson (2026)",
+"2027 conforming loan limit in Maricopa County": "Límite de préstamo conforme de 2027 en el condado de Maricopa",
+"2027 conforming loan limit in Pima County": "Límite de préstamo conforme de 2027 en el condado de Pima",
+"2027 conforming loan limit in every Arizona county": "Límite de préstamo conforme de 2027 en todos los condados de Arizona",
+"state or local transfer tax on Arizona home sales": "de impuesto estatal o local de transferencia en la venta de casas en Arizona",
+"down payment help statewide through HOME+PLUS, with income limits": "de ayuda para el pago inicial en todo el estado con HOME+PLUS, con límites de ingresos",
+"median sale price in Mesa, September 2026": "precio mediano de venta en Mesa, septiembre de 2026",
+"median sale price in metro Phoenix, January to June 2026": "precio mediano de venta en el área metropolitana de Phoenix, de enero a junio de 2026",
+"median sale price in metro Tucson, January to June 2026": "precio mediano de venta en el área metropolitana de Tucson, de enero a junio de 2026",
+"No transfer tax": "Sin impuesto de transferencia",
+"Arizona's constitution bans real estate transfer taxes. You'll pay a small recording fee instead, so closing costs run lower than in many states.": "La constitución de Arizona prohíbe los impuestos de transferencia de bienes raíces. Solo pagas una pequeña tarifa de registro, así que los costos de cierre son menores que en muchos estados.",
+"Community property": "Bienes gananciales",
+"Arizona is a community property state. If you're married, your spouse may need to sign some documents, and on FHA and VA loans their debts can count even if they're not on the loan.": "Arizona es un estado de bienes gananciales. Si estás casado, es posible que tu cónyuge deba firmar algunos documentos, y en los préstamos FHA y VA sus deudas pueden contar aunque no esté en el préstamo.",
+"HOAs and solar": "HOA y paneles solares",
+"Many Arizona homes have an HOA or leased solar panels. We review HOA dues and any solar lease or loan early, since both affect your payment and approval.": "Muchas casas en Arizona tienen una asociación de propietarios (HOA) o paneles solares arrendados. Revisamos desde el principio las cuotas de la HOA y cualquier arrendamiento o préstamo solar, ya que ambos afectan tu pago y tu aprobación.",
+"Down payment help": "Ayuda para el pago inicial",
+"Arizona's HOME+PLUS program offers up to 4% toward the down payment or closing costs in every county, with income limits. Ask us whether it or another option fits you.": "El programa HOME+PLUS de Arizona ofrece hasta un 4% para el pago inicial o los costos de cierre en todos los condados, con límites de ingresos. Pregúntanos si este u otro programa te conviene.",
+"Building new": "Construcción nueva",
+"Builders in East Mesa and Eastmark often offer incentives if you use their lender. We'll compare their offer with ours so you can see the real cost.": "Los constructores en East Mesa y Eastmark suelen ofrecer incentivos si usas su prestamista. Comparamos su oferta con la nuestra para que veas el costo real.",
+"Pools": "Piscinas",
+"Pools are common here. Appraisers note whether the pool and its equipment are safe and working, so flag any issues from your inspection early.": "Las piscinas son comunes aquí. Los tasadores revisan si la piscina y su equipo son seguros y funcionan, así que avísanos pronto de cualquier problema de la inspección.",
+"Military families": "Familias militares",
+"VA loans work well for families near Luke Air Force Base: 0% down and no monthly mortgage insurance.": "Los préstamos VA son ideales para familias cerca de la Base Aérea Luke: 0% de pago inicial y sin seguro hipotecario mensual.",
+"VA loans work well for families at Davis-Monthan Air Force Base: 0% down and no monthly mortgage insurance.": "Los préstamos VA son ideales para familias de la Base Aérea Davis-Monthan: 0% de pago inicial y sin seguro hipotecario mensual.",
+"Wells and septic": "Pozos y fosas sépticas",
+"Homes outside city limits, like parts of Vail and Picture Rocks, may have a well or septic system that needs extra inspections.": "Las casas fuera de los límites de la ciudad, como en partes de Vail y Picture Rocks, pueden tener pozo o fosa séptica que requieren inspecciones adicionales.",
+"Buy or refinance anywhere in Arizona with a wholesale lender headquartered in Mesa. We shop lenders for you and know the HOA, solar and new construction questions that come up here.": "Compra o refinancia en cualquier parte de Arizona con un prestamista al por mayor con sede en Mesa. Buscamos entre prestamistas por ti y conocemos las preguntas sobre HOA, paneles solares y construcción nueva que surgen aquí.",
+"We're headquartered in Mesa. Buy your first home, move up in East Mesa or build new in Eastmark, with a wholesale lender right down the road.": "Tenemos nuestra sede en Mesa. Compra tu primera casa, múdate a algo más grande en East Mesa o construye en Eastmark, con un prestamista al por mayor muy cerca de ti.",
+"From a condo in Midtown to a house in Scottsdale, Gilbert or Peoria, we shop wholesale lenders to finance your home anywhere in Maricopa County.": "Desde un condominio en Midtown hasta una casa en Scottsdale, Gilbert o Peoria, buscamos entre prestamistas al por mayor para financiar tu casa en cualquier parte del condado de Maricopa.",
+"From midtown Tucson to Oro Valley, Marana and Sahuarita, we shop wholesale lenders to finance your home anywhere in Pima County.": "Desde el centro de Tucson hasta Oro Valley, Marana y Sahuarita, buscamos entre prestamistas al por mayor para financiar tu casa en cualquier parte del condado de Pima.",
+"Arizona runs on builders, contractors, Realtors and small business owners, and their tax returns rarely show what they really earn.": "Arizona funciona gracias a constructores, contratistas, agentes de bienes raíces y dueños de pequeños negocios, y sus declaraciones de impuestos rara vez muestran lo que realmente ganan.",
+"Mesa is home to us and to plenty of self-employed buyers, from East Valley contractors and builders to Realtors and small business owners.": "Mesa es nuestro hogar y el de muchos compradores independientes, desde contratistas y constructores del East Valley hasta agentes de bienes raíces y dueños de pequeños negocios.",
+"From Scottsdale business owners to Phoenix contractors, Realtors and 1099 tech workers, we finance self-employed buyers across Maricopa County.": "Desde dueños de negocios en Scottsdale hasta contratistas, agentes de bienes raíces y trabajadores de tecnología 1099 en Phoenix, financiamos a compradores independientes en todo el condado de Maricopa.",
+"From Tucson contractors and small business owners to 1099 healthcare workers and Realtors, we finance self-employed buyers across Pima County.": "Desde contratistas y dueños de pequeños negocios en Tucson hasta profesionales de la salud 1099 y agentes de bienes raíces, financiamos a compradores independientes en todo el condado de Pima.",
+"What is the conforming loan limit in Arizona for 2027?": "¿Cuál es el límite de préstamo conforme en Arizona para 2027?",
+"$855,400 for a one-unit home in every Arizona county. Loans above that amount are jumbo loans.": "$855,400 para una vivienda de una unidad en todos los condados de Arizona. Los préstamos por encima de ese monto son préstamos jumbo.",
+"Is there a transfer tax when you buy a home in Arizona?": "¿Hay impuesto de transferencia al comprar una casa en Arizona?",
+"No. Arizona's constitution bans real estate transfer taxes. The county charges a small fee to record the deed, and your other closing costs still apply.": "No. La constitución de Arizona prohíbe los impuestos de transferencia de bienes raíces. El condado cobra una pequeña tarifa para registrar la escritura, y tus demás costos de cierre siguen aplicando.",
+"Does my spouse have to be on the loan in Arizona?": "¿Mi cónyuge tiene que estar en el préstamo en Arizona?",
+"No, but Arizona is a community property state. Your spouse may need to sign certain closing documents, and on FHA and VA loans their monthly debts are counted even if they're not on the loan.": "No, pero Arizona es un estado de bienes gananciales. Es posible que tu cónyuge deba firmar ciertos documentos de cierre, y en los préstamos FHA y VA sus deudas mensuales se cuentan aunque no esté en el préstamo.",
+"Is there down payment assistance in Arizona?": "¿Hay ayuda para el pago inicial en Arizona?",
+"Yes. Arizona's HOME+PLUS program offers up to 4% of the loan amount toward the down payment or closing costs in every county, with income and credit requirements. Some cities and counties run their own programs too. Ask us which options fit you.": "Sí. El programa HOME+PLUS de Arizona ofrece hasta un 4% del monto del préstamo para el pago inicial o los costos de cierre en todos los condados, con requisitos de ingresos y crédito. Algunas ciudades y condados también tienen sus propios programas. Pregúntanos qué opciones te convienen.",
+"Is Moxie an Arizona lender?": "¿Moxie es un prestamista de Arizona?",
+"Yes. Moxie is headquartered at 5559 S Sossaman Rd in Mesa. We lend across Arizona, including": "Sí. Moxie tiene su sede en 5559 S Sossaman Rd, en Mesa. Prestamos en todo Arizona, incluidos",
+"Where is Moxie's Mesa office?": "¿Dónde está la oficina de Moxie en Mesa?",
+"Our headquarters is at 5559 S Sossaman Rd, Bldg 1, Ste 101, Mesa, AZ 85212. Call 480.660.2518 to talk with our team.": "Nuestra sede está en 5559 S Sossaman Rd, Bldg 1, Ste 101, Mesa, AZ 85212. Llama al 480.660.2518 para hablar con nuestro equipo.",
+"Should I use the builder's lender in Mesa?": "¿Debo usar el prestamista del constructor en Mesa?",
+"Not automatically. Builder incentives can be worth it, but they sometimes come with a higher rate or fees. Get a quote from us too, and we'll compare both offers line by line before you decide.": "No necesariamente. Los incentivos del constructor pueden valer la pena, pero a veces vienen con una tasa o cargos más altos. Pídenos también una cotización y compararemos ambas ofertas punto por punto antes de que decidas.",
+"How much do I need to put down on a house in Mesa?": "¿Cuánto necesito de pago inicial para una casa en Mesa?",
+"As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan. Arizona's HOME+PLUS program can help cover the down payment and closing costs.": "Desde 3% con un préstamo convencional para compradores primerizos, 3.5% con un préstamo FHA y 0% con un préstamo VA. El programa HOME+PLUS de Arizona puede ayudarte a cubrir el pago inicial y los costos de cierre.",
+"What is the 2027 conforming loan limit in Mesa?": "¿Cuál es el límite de préstamo conforme de 2027 en Mesa?",
+"$855,400 for a one-unit home in Maricopa County. Loans above that are jumbo loans.": "$855,400 para una vivienda de una unidad en el condado de Maricopa. Los préstamos por encima de ese monto son préstamos jumbo.",
+"How much do I need to put down on a house in Phoenix?": "¿Cuánto necesito de pago inicial para una casa en Phoenix?",
+"As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan. At the metro median of about $464,000, 3.5% down is about $16,240.": "Desde 3% con un préstamo convencional para compradores primerizos, 3.5% con un préstamo FHA y 0% con un préstamo VA. Con la mediana metropolitana de unos $464,000, un 3.5% de pago inicial son unos $16,240.",
+"What is the 2027 conforming loan limit in Maricopa County?": "¿Cuál es el límite de préstamo conforme de 2027 en el condado de Maricopa?",
+"$855,400 for a one-unit home. Loans above that are jumbo loans, which are common in Scottsdale, Paradise Valley and parts of Gilbert and Chandler.": "$855,400 para una vivienda de una unidad. Los préstamos por encima de ese monto son préstamos jumbo, comunes en Scottsdale, Paradise Valley y partes de Gilbert y Chandler.",
+"Do you lend in Scottsdale, Chandler and Gilbert?": "¿Prestan en Scottsdale, Chandler y Gilbert?",
+"Yes. We lend across Maricopa County, including Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Glendale, Peoria, Surprise and Queen Creek. Our office is in": "Sí. Prestamos en todo el condado de Maricopa, incluidos Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Glendale, Peoria, Surprise y Queen Creek. Nuestra oficina está en",
+"Can I buy a home with leased solar panels?": "¿Puedo comprar una casa con paneles solares arrendados?",
+"Yes, in most cases. The lender reviews the solar lease or loan, and the payment may count toward your debts. Send us the solar agreement early so it doesn't hold up closing.": "Sí, en la mayoría de los casos. El prestamista revisa el arrendamiento o préstamo solar, y el pago puede contar en tus deudas. Envíanos el contrato solar pronto para que no retrase el cierre.",
+"How much do I need to put down on a house in Tucson?": "¿Cuánto necesito de pago inicial para una casa en Tucson?",
+"As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan or a USDA loan in eligible areas. At the metro median of about $367,000, 3.5% down is about $12,845.": "Desde 3% con un préstamo convencional para compradores primerizos, 3.5% con un préstamo FHA y 0% con un préstamo VA o un préstamo USDA en zonas elegibles. Con la mediana metropolitana de unos $367,000, un 3.5% de pago inicial son unos $12,845.",
+"Can I use a VA loan near Davis-Monthan Air Force Base?": "¿Puedo usar un préstamo VA cerca de la Base Aérea Davis-Monthan?",
+"Yes. Eligible veterans and active-duty service members can buy with 0% down and no monthly mortgage insurance anywhere in the Tucson area.": "Sí. Los veteranos elegibles y los miembros en servicio activo pueden comprar con 0% de pago inicial y sin seguro hipotecario mensual en cualquier parte del área de Tucson.",
+"Are there USDA loans near Tucson?": "¿Hay préstamos USDA cerca de Tucson?",
+"Yes, in eligible rural areas outside the city. USDA loans need 0% down, but the home must be in an eligible area and your household income must be under the program's limit.": "Sí, en zonas rurales elegibles fuera de la ciudad. Los préstamos USDA requieren 0% de pago inicial, pero la casa debe estar en una zona elegible y los ingresos de tu hogar deben estar por debajo del límite del programa.",
+"Can I finance a rental near the University of Arizona?": "¿Puedo financiar una propiedad de alquiler cerca de la Universidad de Arizona?",
+"qualifies you on the property's rent instead of your personal income, and works for single-family and 2–4 unit rentals.": "te permite calificar con la renta de la propiedad en lugar de tus ingresos personales, y funciona para alquileres unifamiliares y de 2 a 4 unidades.",
+"We help buyers in Mesa, East Mesa, Eastmark, Las Sendas, Red Mountain, Dobson Ranch, Gilbert, Queen Creek, Chandler and Apache Junction.": "Ayudamos a compradores en Mesa, East Mesa, Eastmark, Las Sendas, Red Mountain, Dobson Ranch, Gilbert, Queen Creek, Chandler y Apache Junction.",
+"We help buyers in Phoenix, Mesa, Tucson, Chandler, Gilbert, Scottsdale, Tempe, Glendale, Peoria, Flagstaff, Prescott and Yuma.": "Ayudamos a compradores en Phoenix, Mesa, Tucson, Chandler, Gilbert, Scottsdale, Tempe, Glendale, Peoria, Flagstaff, Prescott y Yuma.",
+"We help buyers in Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, Queen Creek and Cave Creek.": "Ayudamos a compradores en Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, Queen Creek y Cave Creek.",
+"We help buyers in Tucson, Oro Valley, Marana, Sahuarita, Vail, Green Valley, Catalina Foothills, Rita Ranch and Tanque Verde.": "Ayudamos a compradores en Tucson, Oro Valley, Marana, Sahuarita, Vail, Green Valley, Catalina Foothills, Rita Ranch y Tanque Verde.",
+})
+for _k in ["Arizona runs on builders", "Mesa is home to us", "From Scottsdale business", "From Tucson contractors"]:
+    for _kk in [k for k in list(T) if k.startswith(_k) and not k.endswith(_SE_TAIL)]:
+        T[_kk + _SE_TAIL] = T[_kk] + _SE_TAIL_ES
+for _n, _es in [("Hawaii", "Hawái"), ("Maryland", "Maryland"), ("Arizona", "Arizona")]:
+    T[f"Full guide: self-employed loans in {_n} →"] = f"Guía completa: préstamos para independientes en {_es}\u00a0→"

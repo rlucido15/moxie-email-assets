@@ -251,9 +251,119 @@ M = [
   near=[("Eldersburg", "/eldersburg-md-mortgage"), ("Baltimore", "/baltimore-md-mortgage")],
   places=["Ellicott City", "Columbia", "Clarksville", "Elkridge", "Marriottsville", "West Friendship", "Woodstock", "Howard County"]),
 ]
+AZ_KNOW = {
+ "tax": ("No transfer tax", "Arizona's constitution bans real estate transfer taxes. You'll pay a small recording fee instead, so closing costs run lower than in many states."),
+ "cp": ("Community property", "Arizona is a community property state. If you're married, your spouse may need to sign some documents, and on FHA and VA loans their debts can count even if they're not on the loan."),
+ "hoa": ("HOAs and solar", "Many Arizona homes have an HOA or leased solar panels. We review HOA dues and any solar lease or loan early, since both affect your payment and approval."),
+ "dpa": ("Down payment help", "Arizona's HOME+PLUS program offers up to 4% toward the down payment or closing costs in every county, with income limits. Ask us whether it or another option fits you."),
+}
+AZ_TAX_FAQ = ("Is there a transfer tax when you buy a home in Arizona?",
+  "<p>No. Arizona's constitution bans real estate transfer taxes. The county charges a small fee to record the deed, and your other closing costs still apply.</p>")
+AZ_CP_FAQ = ("Does my spouse have to be on the loan in Arizona?",
+  "<p>No, but Arizona is a community property state. Your spouse may need to sign certain closing documents, and on FHA and VA loans their monthly debts are counted even if they're not on the loan.</p>")
+AZ_M = [
+ dict(slug="arizona-mortgage", es="Arizona", pre="in Arizona", short="az", hi=False, st="AZ", name="Arizona", area="Arizona", kind="State",
+  title="Arizona Mortgage Lender: Mesa-Based Home Loans | Moxie",
+  desc="Arizona home loans from a Mesa-based wholesale lender, including self-employed loans without tax returns. FHA, VA, conventional and jumbo. 480.660.2518.",
+  eyebrow="Arizona home loans · Based in Mesa", h1a="Arizona", h1b="mortgage&nbsp;lender",
+  lede="Buy or refinance anywhere in Arizona with a wholesale lender headquartered in Mesa. We shop lenders for you and know the HOA, solar and new construction questions that come up here.",
+  trust=["Headquartered in Mesa", "New construction", "VA loans"],
+  glance=[("2027 conforming limit", money(BASE_LIM)), ("Phoenix metro median (2026)", "$464,000"), ("Tucson metro median (2026)", "$367,000"), ("Call us", PHONE)],
+  stats=[(money(BASE_LIM), "2027 conforming loan limit in every Arizona county"), ("$0", "state or local transfer tax on Arizona home sales"), ("Up to 4%", "down payment help statewide through HOME+PLUS, with income limits")],
+  loans=["conv", "fha", "va", "jumbo", "dpa", "nodoc", "dscr", "refi"],
+  know=[AZ_KNOW["tax"], AZ_KNOW["cp"], AZ_KNOW["hoa"], AZ_KNOW["dpa"]],
+  faqs=[("What is the conforming loan limit in Arizona for 2027?",
+         "<p>$855,400 for a one-unit home in every Arizona county. Loans above that amount are jumbo loans.</p>"),
+        AZ_TAX_FAQ, AZ_CP_FAQ,
+        ("Is there down payment assistance in Arizona?",
+         "<p>Yes. Arizona's HOME+PLUS program offers up to 4% of the loan amount toward the down payment or closing costs in every county, with income and credit requirements. Some cities and counties run their own programs too. Ask us which options fit you.</p>"),
+        ("Is Moxie an Arizona lender?",
+         "<p>Yes. Moxie is headquartered at 5559 S Sossaman Rd in Mesa. We lend across Arizona, including <a href=\"/phoenix-az-mortgage\">Phoenix and Maricopa County</a>, <a href=\"/mesa-az-mortgage\">Mesa</a> and <a href=\"/tucson-az-mortgage\">Tucson and Pima County</a>.</p>")],
+  near=[("Mesa", "/mesa-az-mortgage"), ("Phoenix", "/phoenix-az-mortgage"), ("Tucson", "/tucson-az-mortgage")],
+  places=["Phoenix", "Mesa", "Tucson", "Chandler", "Gilbert", "Scottsdale", "Tempe", "Glendale", "Peoria", "Flagstaff", "Prescott", "Yuma"]),
+
+ dict(slug="mesa-az-mortgage", es="Mesa", pre="in Mesa", short="mesa", hi=False, st="AZ", name="Mesa", area="Mesa, AZ", kind="City",
+  title="Mesa Mortgage Lender: Local Home Loans in Mesa, AZ | Moxie",
+  desc="Mesa home loans from a lender headquartered in Mesa, including self-employed loans without tax returns. FHA, VA, conventional, jumbo and new builds.",
+  eyebrow="Mesa, Arizona · Our home office", h1a="Mesa", h1b="mortgage&nbsp;lender",
+  lede="We're headquartered in Mesa. Buy your first home, move up in East Mesa or build new in Eastmark, with a wholesale lender right down the road.",
+  trust=["Headquartered in Mesa", "New construction", "First-time buyers"],
+  glance=[("Our office", "5559 S Sossaman Rd"), ("Median sale price (Sept 2026)", "$427,000"), ("2027 conforming limit", money(BASE_LIM)), ("Call us", PHONE)],
+  stats=[("$427K", "median sale price in Mesa, September 2026"), (money(BASE_LIM), "2027 conforming loan limit in Maricopa County"), ("3.5%", "minimum down with an FHA loan")],
+  loans=["conv", "fha", "va", "dpa", "jumbo", "nodoc", "dscr", "refi"],
+  know=[("Building new", "Builders in East Mesa and Eastmark often offer incentives if you use their lender. We'll compare their offer with ours so you can see the real cost."),
+        AZ_KNOW["hoa"], AZ_KNOW["cp"], AZ_KNOW["tax"]],
+  faqs=[("Where is Moxie's Mesa office?",
+         "<p>Our headquarters is at 5559 S Sossaman Rd, Bldg 1, Ste 101, Mesa, AZ 85212. Call 480.660.2518 to talk with our team.</p>"),
+        ("Should I use the builder's lender in Mesa?",
+         "<p>Not automatically. Builder incentives can be worth it, but they sometimes come with a higher rate or fees. Get a quote from us too, and we'll compare both offers line by line before you decide.</p>"),
+        ("How much do I need to put down on a house in Mesa?",
+         "<p>As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan. Arizona's HOME+PLUS program can help cover the down payment and closing costs.</p>"),
+        ("What is the 2027 conforming loan limit in Mesa?",
+         "<p>$855,400 for a one-unit home in Maricopa County. Loans above that are jumbo loans.</p>"),
+        AZ_TAX_FAQ],
+  near=[("All of Arizona", "/arizona-mortgage"), ("Phoenix", "/phoenix-az-mortgage"), ("Tucson", "/tucson-az-mortgage")],
+  places=["Mesa", "East Mesa", "Eastmark", "Las Sendas", "Red Mountain", "Dobson Ranch", "Gilbert", "Queen Creek", "Chandler", "Apache Junction"]),
+
+ dict(slug="phoenix-az-mortgage", es="Phoenix", pre="in Phoenix", short="phx", hi=False, st="AZ", name="Phoenix", area="Phoenix & Maricopa County", kind="City",
+  title="Phoenix Mortgage Lender: Maricopa County Home Loans | Moxie",
+  desc="Phoenix and Maricopa County home loans, including self-employed loans without tax returns. FHA, VA, conventional, jumbo and DSCR. Based in Mesa.",
+  eyebrow="Phoenix · Maricopa County", h1a="Phoenix", h1b="mortgage&nbsp;lender",
+  lede="From a condo in Midtown to a house in Scottsdale, Gilbert or Peoria, we shop wholesale lenders to finance your home anywhere in Maricopa County.",
+  trust=["All of Maricopa County", "Jumbo loans", "VA loans"],
+  glance=[("Metro median price (2026)", "$464,000"), ("2027 conforming limit", money(BASE_LIM)), ("3.5% down at the median", "$16,240"), ("Call us", PHONE)],
+  stats=[("$464K", "median sale price in metro Phoenix, January to June 2026"), (money(BASE_LIM), "2027 conforming loan limit in Maricopa County"), ("0%", "down for eligible veterans with a VA loan")],
+  loans=["conv", "fha", "va", "jumbo", "dpa", "dscr", "nodoc", "refi"],
+  know=[AZ_KNOW["hoa"],
+        ("Pools", "Pools are common here. Appraisers note whether the pool and its equipment are safe and working, so flag any issues from your inspection early."),
+        ("Military families", "VA loans work well for families near Luke Air Force Base: 0% down and no monthly mortgage insurance."),
+        AZ_KNOW["cp"]],
+  faqs=[("How much do I need to put down on a house in Phoenix?",
+         "<p>As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan. At the metro median of about $464,000, 3.5% down is about $16,240.</p>"),
+        ("What is the 2027 conforming loan limit in Maricopa County?",
+         "<p>$855,400 for a one-unit home. Loans above that are jumbo loans, which are common in Scottsdale, Paradise Valley and parts of Gilbert and Chandler.</p>"),
+        ("Do you lend in Scottsdale, Chandler and Gilbert?",
+         "<p>Yes. We lend across Maricopa County, including Phoenix, Scottsdale, Tempe, Chandler, Gilbert, Glendale, Peoria, Surprise and Queen Creek. Our office is in <a href=\"/mesa-az-mortgage\">Mesa</a>.</p>"),
+        ("Can I buy a home with leased solar panels?",
+         "<p>Yes, in most cases. The lender reviews the solar lease or loan, and the payment may count toward your debts. Send us the solar agreement early so it doesn't hold up closing.</p>"),
+        AZ_TAX_FAQ],
+  near=[("All of Arizona", "/arizona-mortgage"), ("Mesa", "/mesa-az-mortgage"), ("Tucson", "/tucson-az-mortgage")],
+  places=["Phoenix", "Scottsdale", "Tempe", "Chandler", "Gilbert", "Glendale", "Peoria", "Surprise", "Goodyear", "Queen Creek", "Cave Creek"]),
+
+ dict(slug="tucson-az-mortgage", es="Tucson", pre="in Tucson", short="tuc", hi=False, st="AZ", name="Tucson", area="Tucson & Pima County", kind="City",
+  title="Tucson Mortgage Lender: Pima County Home Loans | Moxie",
+  desc="Tucson and Pima County home loans, including self-employed loans without tax returns. FHA, VA, conventional, USDA and DPA options. Call 480.660.2518.",
+  eyebrow="Tucson · Pima County", h1a="Tucson", h1b="mortgage&nbsp;lender",
+  lede="From midtown Tucson to Oro Valley, Marana and Sahuarita, we shop wholesale lenders to finance your home anywhere in Pima County.",
+  trust=["All of Pima County", "VA for military families", "First-time buyers"],
+  glance=[("Metro median price (2026)", "$367,000"), ("2027 conforming limit", money(BASE_LIM)), ("3.5% down at the median", "$12,845"), ("Call us", PHONE)],
+  stats=[("$367K", "median sale price in metro Tucson, January to June 2026"), (money(BASE_LIM), "2027 conforming loan limit in Pima County"), ("0%", "down with a VA loan, or a USDA loan in eligible areas")],
+  loans=["conv", "fha", "va", "usda", "dpa", "dscr", "nodoc", "refi"],
+  know=[("Military families", "VA loans work well for families at Davis-Monthan Air Force Base: 0% down and no monthly mortgage insurance."),
+        ("Wells and septic", "Homes outside city limits, like parts of Vail and Picture Rocks, may have a well or septic system that needs extra inspections."),
+        AZ_KNOW["hoa"], AZ_KNOW["cp"]],
+  faqs=[("How much do I need to put down on a house in Tucson?",
+         "<p>As little as 3% on a conventional loan for first-time buyers, 3.5% on an FHA loan, and 0% on a VA loan or a USDA loan in eligible areas. At the metro median of about $367,000, 3.5% down is about $12,845.</p>"),
+        ("Can I use a VA loan near Davis-Monthan Air Force Base?",
+         "<p>Yes. Eligible veterans and active-duty service members can buy with 0% down and no monthly mortgage insurance anywhere in the Tucson area.</p>"),
+        ("Are there USDA loans near Tucson?",
+         "<p>Yes, in eligible rural areas outside the city. USDA loans need 0% down, but the home must be in an eligible area and your household income must be under the program's limit.</p>"),
+        ("Can I finance a rental near the University of Arizona?",
+         "<p>Yes. A <a href=\"/dscr\">DSCR loan</a> qualifies you on the property's rent instead of your personal income, and works for single-family and 2–4 unit rentals.</p>"),
+        AZ_TAX_FAQ],
+  near=[("All of Arizona", "/arizona-mortgage"), ("Mesa", "/mesa-az-mortgage"), ("Phoenix", "/phoenix-az-mortgage")],
+  places=["Tucson", "Oro Valley", "Marana", "Sahuarita", "Vail", "Green Valley", "Catalina Foothills", "Rita Ranch", "Tanque Verde"]),
+]
+for _m in AZ_M: _m['src'] = {
+  "arizona-mortgage": "Median prices: Redfin, metro Phoenix and Tucson, January to June 2026.",
+  "mesa-az-mortgage": "Median price: Zillow, median sale price in Mesa, September 2026.",
+  "phoenix-az-mortgage": "Median price: Redfin, metro Phoenix, January to June 2026.",
+  "tucson-az-mortgage": "Median price: Redfin, metro Tucson, January to June 2026."}[_m['slug']]
+M += AZ_M
 
 SE = {'hawaii-mortgage': ('Hawaii runs on small business, from tour operators and contractors to Realtors and vacation rental hosts.', ['Business owners', 'Realtors and agents', 'Contractors and builders', 'Tourism and hospitality', 'Vacation rental hosts', '1099 and gig workers']), 'oahu-mortgage': ('From Honolulu business owners and contractors to Realtors, consultants and 1099 workers, we finance self-employed buyers across Oahu.', ['Small business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Restaurant and retail owners', '1099 workers']), 'maui-mortgage': ('Many Maui buyers own a business, build homes or work in tourism, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Consultants']), 'big-island-mortgage': ('From Kona tour operators to Hilo contractors and Waimea ranchers, plenty of Big Island buyers work for themselves.', ['Business owners', 'Contractors and builders', 'Farmers and ranchers', 'Tourism and hospitality', 'Realtors and agents', '1099 workers']), 'kauai-mortgage': ('Many Kauai buyers run their own business, build homes or work remotely as consultants, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Remote consultants']), 'baltimore-md-mortgage': ('From contractors and small business owners to rideshare drivers and 1099 healthcare workers, we finance self-employed buyers across Baltimore.', ['Small business owners', 'Contractors and trades', 'Rideshare and gig workers', '1099 healthcare workers', 'Realtors and agents', 'Investors']), 'eldersburg-md-mortgage': ('Carroll County has plenty of contractors, builders and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Consultants', 'Sales professionals', '1099 workers']), 'ellicott-city-md-mortgage': ('Howard County is full of consultants, IT contractors and business owners whose write-offs make tax returns look smaller than their real income.', ['Business owners', 'Consultants and contractors', 'Tech and IT', 'Private practice doctors', 'Sales professionals', 'Realtors and agents'])}
 DESC = {'hawaii-mortgage': 'Hawaii home loans on every island, including self-employed loans without tax returns. Conventional, VA, jumbo, condo and leasehold financing. 808.818.5618.', 'oahu-mortgage': 'Oahu and Honolulu home loans, including self-employed loans without tax returns. Condo, leasehold, VA and jumbo financing from a wholesale lender.', 'maui-mortgage': 'Maui home loans, including self-employed loans without tax returns. Conventional, jumbo, second home and condo financing. 2027 Maui limit $1,299,500.', 'big-island-mortgage': 'Big Island home loans in Kona, Hilo and Puna, including self-employed loans without tax returns. Conventional, VA, FHA and USDA. Call 808.818.5618.', 'kauai-mortgage': 'Kauai home loans in Lihue, Kapaa, Poipu and Princeville, including self-employed loans without tax returns. Jumbo, VA and condo financing.', 'baltimore-md-mortgage': 'Baltimore home loans, including self-employed loans without tax returns. FHA, conventional, VA, renovation and DSCR financing. Call 480.660.2518.', 'eldersburg-md-mortgage': 'Eldersburg and Sykesville home loans, including self-employed loans without tax returns. Conventional, FHA, VA, USDA and jumbo in Carroll County.', 'ellicott-city-md-mortgage': 'Ellicott City and Howard County home loans, including self-employed loans without tax returns. Conventional, jumbo, VA and doctor loans.'}
+SE.update({'arizona-mortgage': ('Arizona runs on builders, contractors, Realtors and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Realtors and agents', 'Small business owners', 'Solar and trades', 'Rideshare and gig workers', 'Investors']), 'mesa-az-mortgage': ('Mesa is home to us and to plenty of self-employed buyers, from East Valley contractors and builders to Realtors and small business owners.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Sales professionals', 'Tech and consultants', '1099 workers']), 'phoenix-az-mortgage': ('From Scottsdale business owners to Phoenix contractors, Realtors and 1099 tech workers, we finance self-employed buyers across Maricopa County.', ['Business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Rideshare and gig workers', 'Investors']), 'tucson-az-mortgage': ('From Tucson contractors and small business owners to 1099 healthcare workers and Realtors, we finance self-employed buyers across Pima County.', ['Small business owners', 'Contractors and trades', '1099 healthcare workers', 'Realtors and agents', 'Consultants', 'Investors'])})
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -264,7 +374,8 @@ SE_OPTS = [
 SE_NODOC = ("No doc loans", "No income documents at all. Qualify on your credit, your assets and the home.", "/no-doc-loans")
 SE_CALC = ("Self-employed income calculator", "See how lenders may count your self-employed income before you apply.", "/self-employed-calculator")
 for _m in M:
-    _m['desc'] = DESC[_m['slug']]
+    _m.setdefault('st', 'HI' if _m['hi'] else 'MD')
+    _m['desc'] = DESC.get(_m['slug'], _m['desc'])
     _m['loans'] = ['self'] + [k for k in _m['loans'] if k != 'self'][:7]
     _m['trust'] = ['Self-employed loans'] + _m['trust']
     _m['faqs'] = _m['faqs'][:1] + [
@@ -273,6 +384,7 @@ for _m in M:
       (f"What do self-employed buyers {_m['pre']} need to apply?",
        "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
 
+STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona'}
 def plain(s):
     return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s.replace('</p><p>', ' ')))).strip().replace(' .', '.').replace(' ,', ',')
 
@@ -364,7 +476,7 @@ def build(m):
 </section>"""
     bg = ['mx-soft', ''] if isl else ['', 'mx-soft']
     se_lede, who = SE[page]
-    opts = SE_OPTS + [SE_NODOC if m['hi'] else SE_CALC]
+    opts = SE_OPTS + [SE_CALC if m['st'] == 'MD' else SE_NODOC]
     se = f"""
 <section id="lc-se" class="mx-sec lc-se" aria-labelledby="lc-se-h">
   <div class="mx-wrap" style="display:block">
@@ -374,10 +486,11 @@ def build(m):
     <div class="lc-who"><b>Who we help</b>{''.join(f'<span>{w}</span>' for w in who)}</div>
     <div class="lc-seg ss-rv">{''.join(f'<a href="{u}"><h3>{h}</h3><p>{p}</p><span>Learn more →</span></a>' for h, p, u in opts)}</div>
     <div class="mx-btns">{cta('se', 'See if you qualify')}<a class="mx-btn mx-btn-w" data-cta="se_calc" href="/self-employed-calculator">Self-employed calculator</a></div>
+    <a class="lc-jump" href="/self-employed-loans-{STATE_NAME[m['st']].lower()}">Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→</a>
   </div>
 </section>"""
-    md_note = '' if m['hi'] else ' Maryland transfer tax rules from the Annotated Code of Maryland.'
-    src = ('Median prices: October 2026 single-family medians from local MLS and title company reports.' if m['hi']
+    md_note = {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.'}.get(m['st'], '')
+    src = m.get('src') or ('Median prices: October 2026 single-family medians from local MLS and title company reports.' if m['hi']
            else 'Median prices: Redfin, three months ending November 2026.')
     body = f"""
 <style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{LOC_CSS.strip()}</style>
@@ -441,7 +554,7 @@ def build(m):
       <p class="mx-eyebrow">FAQs</p>
       <h2 id="lc-faq" class="mx-h2">{m['name'][0].upper() + m['name'][1:]} mortgage&nbsp;questions</h2>
       <p class="mx-muted" style="margin-top:14px !important">Don't see yours? Call {call('faq', 'mx-nowrap', '')}.</p>
-      <p class="lc-rev">Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Updated December&nbsp;2026.</p>
+      <p class="lc-rev">Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Scotsman Guide Top Originator and 40 Under 40 Top Emerging Star. Updated December&nbsp;2026.</p>
     </div>
     {faq_details(m['faqs'])}
   </div>
@@ -486,25 +599,27 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
 }});
 {SS_JS.strip()}
 """
-    hi_crumb = [{"@type": "ListItem", "position": 2, "name": "Hawaii", "item": SITE + "/hawaii-mortgage"}] if m['hi'] and page != 'hawaii-mortgage' else []
+    hi_crumb = ([{"@type": "ListItem", "position": 2, "name": "Hawaii", "item": SITE + "/hawaii-mortgage"}] if m['hi'] and page != 'hawaii-mortgage' else
+                [{"@type": "ListItem", "position": 2, "name": "Arizona", "item": SITE + "/arizona-mortgage"}] if m['st'] == 'AZ' and page != 'arizona-mortgage' else [])
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}] + hi_crumb
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": m['area'], "item": SITE + path})
-    region = "HI" if m['hi'] else "MD"
+    region = m['st']
     graph = [ORG,
       {"@type": "WebPage", "@id": SITE + path + "#webpage", "url": SITE + path, "name": m['title'], "description": m['desc'],
        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
        "about": [{"@id": SITE + path + "#service"}, {"@id": SITE + path + "#self-employed"}], "inLanguage": "en-US", "breadcrumb": {"@id": SITE + path + "#breadcrumb"}, "dateModified": DATE,
        "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".lc-se-lede"]},
        "lastReviewed": DATE, "reviewedBy": {"@type": "Person", "name": "Robert Lucido Jr.", "jobTitle": "Founder & Managing Director",
-         "worksFor": {"@id": SITE + "/#org"}, "identifier": "NMLS #2549484"}},
+         "worksFor": {"@id": SITE + "/#org"}, "identifier": "NMLS #2549484",
+         "award": ["Scotsman Guide Top Originator", "Scotsman Guide 40 Under 40 Top Emerging Stars (2026)"]}},
       {"@type": "Service", "@id": SITE + path + "#service", "serviceType": "Mortgage lending", "name": m['h1a'] + " home loans",
        "provider": {"@id": SITE + "/#org"}, "url": SITE + path, "telephone": "+1-" + ph.replace('.', '-'),
        "areaServed": [{"@type": "AdministrativeArea" if m['kind'] != "City" else "City", "name": p.replace('the ', ''),
-                       "containedInPlace": {"@type": "State", "name": "Hawaii" if m['hi'] else "Maryland"}} for p in m['places']]},
+                       "containedInPlace": {"@type": "State", "name": STATE_NAME[m['st']]}} for p in m['places']]},
       {"@type": "Service", "@id": SITE + path + "#self-employed", "serviceType": "Self-employed mortgage loans",
        "name": "Self-employed home loans " + m['pre'], "description": "Bank statement, 1099, P&L, asset-based and DSCR loans for self-employed borrowers " + m['pre'] + ".",
        "provider": {"@id": SITE + "/#org"}, "url": SITE + path + "#lc-se", "audience": {"@type": "Audience", "audienceType": "Self-employed borrowers"},
-       "areaServed": {"@type": "State", "name": "Hawaii" if m['hi'] else "Maryland"}},
+       "areaServed": {"@type": "State", "name": STATE_NAME[m['st']]}},
       {"@type": "BreadcrumbList", "@id": SITE + path + "#breadcrumb", "itemListElement": crumbs},
       faq_schema([(q, plain(a)) for q, a in m['faqs']])]
     out = wrap(root, body, script, jsonld(graph), f'{m["area"].upper()} LOCAL PAGE ({path})')
