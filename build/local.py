@@ -364,6 +364,7 @@ M += AZ_M
 SE = {'hawaii-mortgage': ('Hawaii runs on small business, from tour operators and contractors to Realtors and vacation rental hosts.', ['Business owners', 'Realtors and agents', 'Contractors and builders', 'Tourism and hospitality', 'Vacation rental hosts', '1099 and gig workers']), 'oahu-mortgage': ('From Honolulu business owners and contractors to Realtors, consultants and 1099 workers, we finance self-employed buyers across Oahu.', ['Small business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Restaurant and retail owners', '1099 workers']), 'maui-mortgage': ('Many Maui buyers own a business, build homes or work in tourism, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Consultants']), 'big-island-mortgage': ('From Kona tour operators to Hilo contractors and Waimea ranchers, plenty of Big Island buyers work for themselves.', ['Business owners', 'Contractors and builders', 'Farmers and ranchers', 'Tourism and hospitality', 'Realtors and agents', '1099 workers']), 'kauai-mortgage': ('Many Kauai buyers run their own business, build homes or work remotely as consultants, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Remote consultants']), 'baltimore-md-mortgage': ('From contractors and small business owners to rideshare drivers and 1099 healthcare workers, we finance self-employed buyers across Baltimore.', ['Small business owners', 'Contractors and trades', 'Rideshare and gig workers', '1099 healthcare workers', 'Realtors and agents', 'Investors']), 'eldersburg-md-mortgage': ('Carroll County has plenty of contractors, builders and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Consultants', 'Sales professionals', '1099 workers']), 'ellicott-city-md-mortgage': ('Howard County is full of consultants, IT contractors and business owners whose write-offs make tax returns look smaller than their real income.', ['Business owners', 'Consultants and contractors', 'Tech and IT', 'Private practice doctors', 'Sales professionals', 'Realtors and agents'])}
 DESC = {'hawaii-mortgage': 'Hawaii home loans on every island, including self-employed loans without tax returns. Conventional, VA, jumbo, condo and leasehold financing. 808.818.5618.', 'oahu-mortgage': 'Oahu and Honolulu home loans, including self-employed loans without tax returns. Condo, leasehold, VA and jumbo financing from a wholesale lender.', 'maui-mortgage': 'Maui home loans, including self-employed loans without tax returns. Conventional, jumbo, second home and condo financing. 2027 Maui limit $1,299,500.', 'big-island-mortgage': 'Big Island home loans in Kona, Hilo and Puna, including self-employed loans without tax returns. Conventional, VA, FHA and USDA. Call 808.818.5618.', 'kauai-mortgage': 'Kauai home loans in Lihue, Kapaa, Poipu and Princeville, including self-employed loans without tax returns. Jumbo, VA and condo financing.', 'baltimore-md-mortgage': 'Baltimore home loans, including self-employed loans without tax returns. FHA, conventional, VA, renovation and DSCR financing. Call 480.660.2518.', 'eldersburg-md-mortgage': 'Eldersburg and Sykesville home loans, including self-employed loans without tax returns. Conventional, FHA, VA, USDA and jumbo in Carroll County.', 'ellicott-city-md-mortgage': 'Ellicott City and Howard County home loans, including self-employed loans without tax returns. Conventional, jumbo, VA and doctor loans.'}
 SE.update({'arizona-mortgage': ('Arizona runs on builders, contractors, Realtors and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Realtors and agents', 'Small business owners', 'Solar and trades', 'Rideshare and gig workers', 'Investors']), 'mesa-az-mortgage': ('Mesa is home to us and to plenty of self-employed buyers, from East Valley contractors and builders to Realtors and small business owners.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Sales professionals', 'Tech and consultants', '1099 workers']), 'phoenix-az-mortgage': ('From Scottsdale business owners to Phoenix contractors, Realtors and 1099 tech workers, we finance self-employed buyers across Maricopa County.', ['Business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Rideshare and gig workers', 'Investors']), 'tucson-az-mortgage': ('From Tucson contractors and small business owners to 1099 healthcare workers and Realtors, we finance self-employed buyers across Pima County.', ['Small business owners', 'Contractors and trades', '1099 healthcare workers', 'Realtors and agents', 'Consultants', 'Investors'])})
+exec(open('/home/claude/build/mnoh_data.py', encoding='utf-8').read())
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -384,7 +385,9 @@ for _m in M:
       (f"What do self-employed buyers {_m['pre']} need to apply?",
        "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
 
-STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona'}
+STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio'}
+ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage')}
+NO_NODOC = ('MD', 'MN', 'OH')
 def plain(s):
     return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s.replace('</p><p>', ' ')))).strip().replace(' .', '.').replace(' ,', ',')
 
@@ -439,6 +442,7 @@ LOC_CSS = """
 .mxp .lc-isl span{display:block;font-size:14px;color:#5B7085}
 @media (max-width:1100px){.mxp .lc-isl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:620px){.mxp .lc-isl{grid-template-columns:1fr}}
+@media (min-width:1101px){.mxp .lc-isl3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mxp .lc-near{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .mxp .lc-near a{display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;border:1px solid #CFE0E8;background:#fff;font-weight:700;color:#0E2A47 !important;text-decoration:none !important}
 .mxp .lc-near a:hover{border-color:#1C97AE;color:#127C8F !important}
@@ -474,9 +478,19 @@ def build(m):
     <div class="lc-isl ss-rv">{''.join(f'<a href="{u}"><h3>{n}</h3><span>{c}</span><div class="lc-m">{money(v)}</div><span>median single-family price</span></a>' for n, c, v, u in cards)}</div>
   </div>
 </section>"""
+    if m.get('cards'):
+        isl = f"""
+<section class="mx-sec" aria-labelledby="lc-isl">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">By city</p>
+    <h2 id="lc-isl" class="mx-h2">{m['cards_title']}</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:760px">{m['cards_note']}</p>
+    <div class="lc-isl lc-isl3 ss-rv">{''.join(f'<a href="{u}"><h3>{n}</h3><span>{c}</span><div class="lc-m">{v}</div><span>median sale price</span></a>' for n, c, v, u in m['cards'])}</div>
+  </div>
+</section>"""
     bg = ['mx-soft', ''] if isl else ['', 'mx-soft']
     se_lede, who = SE[page]
-    opts = SE_OPTS + [SE_CALC if m['st'] == 'MD' else SE_NODOC]
+    opts = SE_OPTS + [SE_CALC if m['st'] in NO_NODOC else SE_NODOC]
     se = f"""
 <section id="lc-se" class="mx-sec lc-se" aria-labelledby="lc-se-h">
   <div class="mx-wrap" style="display:block">
@@ -489,7 +503,9 @@ def build(m):
     <a class="lc-jump" href="/self-employed-loans-{STATE_NAME[m['st']].lower()}">Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→</a>
   </div>
 </section>"""
-    md_note = {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.'}.get(m['st'], '')
+    md_note = {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.',
+               'MN': ' Minnesota deed and mortgage registry tax rates from the Minnesota Department of Revenue; down payment programs from Minnesota Housing.',
+               'OH': ' Ohio conveyance fee rates from Ohio Revised Code 319.54 and 322.02; down payment programs from the Ohio Housing Finance Agency.'}.get(m['st'], '')
     src = m.get('src') or ('Median prices: October 2026 single-family medians from local MLS and title company reports.' if m['hi']
            else 'Median prices: Redfin, three months ending November 2026.')
     body = f"""
@@ -599,8 +615,8 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
 }});
 {SS_JS.strip()}
 """
-    hi_crumb = ([{"@type": "ListItem", "position": 2, "name": "Hawaii", "item": SITE + "/hawaii-mortgage"}] if m['hi'] and page != 'hawaii-mortgage' else
-                [{"@type": "ListItem", "position": 2, "name": "Arizona", "item": SITE + "/arizona-mortgage"}] if m['st'] == 'AZ' and page != 'arizona-mortgage' else [])
+    hub = ST_HUB.get(m['st'])
+    hi_crumb = [{"@type": "ListItem", "position": 2, "name": hub[0], "item": SITE + hub[1]}] if hub and path != hub[1] else []
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}] + hi_crumb
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": m['area'], "item": SITE + path})
     region = m['st']
@@ -612,7 +628,7 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
        "lastReviewed": DATE, "reviewedBy": {"@type": "Person", "name": "Robert Lucido Jr.", "jobTitle": "Founder & Managing Director",
          "worksFor": {"@id": SITE + "/#org"}, "identifier": "NMLS #2549484",
          "award": ["Scotsman Guide Top Originator", "Scotsman Guide 40 Under 40 Top Emerging Stars (2026)"]}},
-      {"@type": "Service", "@id": SITE + path + "#service", "serviceType": "Mortgage lending", "name": m['h1a'] + " home loans",
+      {"@type": "Service", "@id": SITE + path + "#service", "serviceType": "Mortgage lending", "name": plain(m['h1a']) + " home loans",
        "provider": {"@id": SITE + "/#org"}, "url": SITE + path, "telephone": "+1-" + ph.replace('.', '-'),
        "areaServed": [{"@type": "AdministrativeArea" if m['kind'] != "City" else "City", "name": p.replace('the ', ''),
                        "containedInPlace": {"@type": "State", "name": STATE_NAME[m['st']]}} for p in m['places']]},

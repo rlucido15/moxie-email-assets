@@ -46,6 +46,26 @@ S = [
           "<p>On many programs, yes. A co-borrower can qualify with pay stubs and W-2s while you qualify on bank statements. Arizona is a community property state, so your spouse may need to sign some documents even if they're not on the loan.</p>"),
          ("Can I use a bank statement loan for a new build in Arizona?",
           "<p>Yes, for a home that's finished at closing, including new construction from a builder. Compare the builder's incentives with our quote before you commit to their lender.</p>")]),
+ dict(st="MN", slug="self-employed-loans-minnesota", short="mn", name="Minnesota", es="Minnesota", hi=False,
+  title="Minnesota Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  desc="Self-employed in Minnesota? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Across the Twin Cities.",
+  lede="Own a business, work 1099 or consult? Qualify in Minneapolis, St. Paul and across the Twin Cities with bank statements, 1099s, a P&L or your assets instead of tax returns.",
+  who=["Small business owners", "Contractors and trades", "Consultants and IT", "Realtors and agents", "1099 healthcare workers", "Rideshare and gig workers"],
+  markets=[("Minneapolis", "/minneapolis-mn-mortgage"), ("St. Paul", "/st-paul-mn-mortgage"), ("Lakeville", "/lakeville-mn-mortgage"), ("Shakopee", "/shakopee-mn-mortgage"), ("Blaine", "/blaine-mn-mortgage"), ("All of Minnesota", "/minnesota-mortgage")],
+  extra=[("Can I use Minnesota Housing down payment help with a bank statement loan?",
+          "<p>Usually not. Minnesota Housing's Start Up and Step Up programs pair with conventional and government loans that use standard income documents. If your tax returns show enough income, they may fit; if not, a bank statement loan with a larger down payment is the usual path. We'll compare both.</p>"),
+         ("Does being self-employed change Minnesota's mortgage registry tax?",
+          "<p>No. Buyers pay the 0.23% mortgage registry tax on the loan amount (0.24% in Hennepin and Ramsey counties) no matter how they qualify.</p>")]),
+ dict(st="OH", slug="self-employed-loans-ohio", short="oh", name="Ohio", es="Ohio", hi=False,
+  title="Ohio Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  desc="Self-employed in Ohio? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. From Youngstown to Cincinnati.",
+  lede="Own a business, work 1099 or run a trade? Qualify in Youngstown and across Ohio with bank statements, 1099s, a P&L or your assets instead of tax returns.",
+  who=["Small business owners", "Contractors and trades", "Truckers and owner-operators", "Realtors and agents", "1099 healthcare workers", "Investors"],
+  markets=[("Youngstown", "/youngstown-oh-mortgage"), ("All of Ohio", "/ohio-mortgage")],
+  extra=[("Can I use OHFA down payment help with a bank statement loan?",
+          "<p>Usually not. OHFA's programs pair with conventional, FHA, VA and USDA loans that use standard income documents. If your tax returns show enough income, they may fit; if not, a bank statement loan with a larger down payment is the usual path.</p>"),
+         ("Can I finance a rental in Ohio without tax returns?",
+          "<p>Yes. A <a href=\"/dscr\">DSCR loan</a> qualifies you on the property's rent instead of your income, and works for single-family and 2–4 unit rentals.</p>")]),
 ]
 
 COMMON_FAQ = lambda n: [
@@ -83,7 +103,7 @@ def build(m):
     n = m['name']
     cta = lambda pos, text, cls='mx-btn mx-btn-p': f'<a class="{cls}" data-cta="{pos}" href="{APPLY}?src={page}_{pos}">{text}</a>'
     call = lambda pos, cls='mx-btn mx-btn-o', pre='Call ': f'<a class="{cls}" data-call="{pos}" href="tel:{tel}">{pre}{ph}</a>'
-    opts = SE_OPTS + [SE_CALC if m['st'] == 'MD' else SE_NODOC]
+    opts = SE_OPTS + [SE_CALC if m['st'] in ('MD', 'MN', 'OH') else SE_NODOC]
     glance = [("Tax returns", "Not required"), ("Bank statements", "12 or 24 months"), ("Time in business", "Usually 2 years"), ("Call us", ph)]
     glance_html = ''.join(f'<div><dt>{a}</dt><dd>{f"<a data-call=\"card\" href=\"tel:{tel}\">{b}</a>" if b == ph else b}</dd></div>' for a, b in glance)
     faqs = COMMON_FAQ(n)[:1] + m['extra'] + COMMON_FAQ(n)[1:]

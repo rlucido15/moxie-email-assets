@@ -9,7 +9,7 @@ from se_state import S
 def esc(s): return s.replace('&nbsp;', ' ')
 def glance_card(m):
     rows = ''.join(f'<div class="li" style="font-size:20px"><span style="color:#5b6b7d;font-weight:500">{a}</span><span>{b}</span></div>' for a, b in m['glance'][:3])
-    return f'<div class="card"><small>At a glance · {esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; Self-employed loans</span></div>'
+    return f'<div class="card"><small>{("At a glance · " if len(m["area"]) <= 22 else "") + esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; Self-employed loans</span></div>'
 
 PAGES = {}
 for m in M:
