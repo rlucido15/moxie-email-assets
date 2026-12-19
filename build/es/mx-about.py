@@ -49,6 +49,8 @@ T = {
     "Moxie serves clients across 51 states and U.S. territories.": "Moxie atiende a clientes en 51 estados y territorios de EE. UU.",
     "What kind of lender is Moxie Mortgage?": "¿Qué tipo de prestamista es Moxie Mortgage?",
     "Moxie is a nationwide correspondent lender. It combines the control and organization of a direct lender with the flexibility and product depth of the broker channel, with access to over 300 investors at wholesale pricing.": "Moxie es un prestamista corresponsal en todo el país. Combina el control y la organización de un prestamista directo con la flexibilidad y la variedad de productos de los corredores, con acceso a más de 300 inversionistas a precios mayoristas.",
+    "Is Moxie Mortgage a mortgage broker or a lender?": "¿Moxie Mortgage es un corredor hipotecario o un prestamista?",
+    "Moxie Mortgage is a correspondent lender, which works like a blend of the two. Like a direct lender, Moxie funds your loan at the closing table. Like a mortgage broker, Moxie can shop over 300 investors at wholesale pricing to find the right program for you.": "Moxie Mortgage es un prestamista corresponsal, que funciona como una combinación de ambos. Como un prestamista directo, Moxie financia tu préstamo en la mesa de cierre. Como un corredor hipotecario, Moxie puede comparar más de 300 inversionistas a precios mayoristas para encontrar el programa adecuado para ti.",
     "What our clients say about Moxie": "Lo que dicen nuestros clientes sobre Moxie",
     "Helping you unlock doors": "Te ayudamos a abrir puertas",
     "One property at a time.": "Una propiedad a la vez.",

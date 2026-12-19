@@ -18,6 +18,7 @@ FAQ = [
  ("Who founded Moxie Mortgage?", "Robert Lucido Jr founded Moxie Mortgage after spending over seven years helping lead one of the largest real estate teams in the country."),
  ("Where does Moxie Mortgage lend?", "Moxie serves clients across 51 states and U.S. territories."),
  ("What kind of lender is Moxie Mortgage?", "Moxie is a nationwide correspondent lender. It combines the control and organization of a direct lender with the flexibility and product depth of the broker channel, with access to over 300 investors at wholesale pricing."),
+ ("Is Moxie Mortgage a mortgage broker or a lender?", "Moxie Mortgage is a correspondent lender, which works like a blend of the two. Like a direct lender, Moxie funds your loan at the closing table. Like a mortgage broker, Moxie can shop over 300 investors at wholesale pricing to find the right program for you."),
 ]
 REVIEWS = [
  ("Morgan West", "Robert and team did amazing! As a first-time homebuyer, each step of the way I was met with knowledge, quick responses, questions answered and an accurate timeline to make sure I would close in a timely manner."),
