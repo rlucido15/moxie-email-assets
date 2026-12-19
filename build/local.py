@@ -14,7 +14,7 @@ from common import *
 from phys_shared import ICO, EXTRA_CSS
 from ss_style import SS_CSS, SS_JS
 
-DATE = "2026-12-18"
+DATE = "2026-12-19"
 money = lambda n: "${:,.0f}".format(n)
 LOANS = {
  "conv": ("Conventional loans", "As little as 3% down for first-time buyers, with PMI that comes off as you build equity.", "/loanoptions#conventional-30"),
@@ -252,6 +252,27 @@ M = [
   places=["Ellicott City", "Columbia", "Clarksville", "Elkridge", "Marriottsville", "West Friendship", "Woodstock", "Howard County"]),
 ]
 
+SE = {'hawaii-mortgage': ('Hawaii runs on small business, from tour operators and contractors to Realtors and vacation rental hosts.', ['Business owners', 'Realtors and agents', 'Contractors and builders', 'Tourism and hospitality', 'Vacation rental hosts', '1099 and gig workers']), 'oahu-mortgage': ('From Honolulu business owners and contractors to Realtors, consultants and 1099 workers, we finance self-employed buyers across Oahu.', ['Small business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Restaurant and retail owners', '1099 workers']), 'maui-mortgage': ('Many Maui buyers own a business, build homes or work in tourism, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Consultants']), 'big-island-mortgage': ('From Kona tour operators to Hilo contractors and Waimea ranchers, plenty of Big Island buyers work for themselves.', ['Business owners', 'Contractors and builders', 'Farmers and ranchers', 'Tourism and hospitality', 'Realtors and agents', '1099 workers']), 'kauai-mortgage': ('Many Kauai buyers run their own business, build homes or work remotely as consultants, and their tax returns rarely show what they really earn.', ['Business owners', 'Realtors and agents', 'Builders and contractors', 'Tourism and hospitality', 'Vacation rental owners', 'Remote consultants']), 'baltimore-md-mortgage': ('From contractors and small business owners to rideshare drivers and 1099 healthcare workers, we finance self-employed buyers across Baltimore.', ['Small business owners', 'Contractors and trades', 'Rideshare and gig workers', '1099 healthcare workers', 'Realtors and agents', 'Investors']), 'eldersburg-md-mortgage': ('Carroll County has plenty of contractors, builders and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Consultants', 'Sales professionals', '1099 workers']), 'ellicott-city-md-mortgage': ('Howard County is full of consultants, IT contractors and business owners whose write-offs make tax returns look smaller than their real income.', ['Business owners', 'Consultants and contractors', 'Tech and IT', 'Private practice doctors', 'Sales professionals', 'Realtors and agents'])}
+DESC = {'hawaii-mortgage': 'Hawaii home loans on every island, including self-employed loans without tax returns. Conventional, VA, jumbo, condo and leasehold financing. 808.818.5618.', 'oahu-mortgage': 'Oahu and Honolulu home loans, including self-employed loans without tax returns. Condo, leasehold, VA and jumbo financing from a wholesale lender.', 'maui-mortgage': 'Maui home loans, including self-employed loans without tax returns. Conventional, jumbo, second home and condo financing. 2027 Maui limit $1,299,500.', 'big-island-mortgage': 'Big Island home loans in Kona, Hilo and Puna, including self-employed loans without tax returns. Conventional, VA, FHA and USDA. Call 808.818.5618.', 'kauai-mortgage': 'Kauai home loans in Lihue, Kapaa, Poipu and Princeville, including self-employed loans without tax returns. Jumbo, VA and condo financing.', 'baltimore-md-mortgage': 'Baltimore home loans, including self-employed loans without tax returns. FHA, conventional, VA, renovation and DSCR financing. Call 480.660.2518.', 'eldersburg-md-mortgage': 'Eldersburg and Sykesville home loans, including self-employed loans without tax returns. Conventional, FHA, VA, USDA and jumbo in Carroll County.', 'ellicott-city-md-mortgage': 'Ellicott City and Howard County home loans, including self-employed loans without tax returns. Conventional, jumbo, VA and doctor loans.'}
+SE_OPTS = [
+ ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
+ ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
+ ("P&amp;L loans", "Qualify with a profit and loss statement prepared by your CPA or tax preparer.", "/nonqm"),
+ ("Asset-based loans", "Qualify on your savings, investments and retirement accounts instead of income.", "/nonqm"),
+ ("DSCR loans", "Buying a rental? Qualify on the property's rent instead of your income.", "/dscr"),
+]
+SE_NODOC = ("No doc loans", "No income documents at all. Qualify on your credit, your assets and the home.", "/no-doc-loans")
+SE_CALC = ("Self-employed income calculator", "See how lenders may count your self-employed income before you apply.", "/self-employed-calculator")
+for _m in M:
+    _m['desc'] = DESC[_m['slug']]
+    _m['loans'] = ['self'] + [k for k in _m['loans'] if k != 'self'][:7]
+    _m['trust'] = ['Self-employed loans'] + _m['trust']
+    _m['faqs'] = _m['faqs'][:1] + [
+      (f"Can I get a mortgage {_m['pre']} if I'm self-employed?",
+       f"<p>Yes. Self-employed buyers {_m['pre']} can qualify with 12 or 24 months of bank statements, 1099s, a CPA-prepared profit and loss statement or their assets, instead of tax returns. Most programs look for two years in business, and some accept one. See all <a href=\"/nonqm\">self-employed loan options</a>.</p>"),
+      (f"What do self-employed buyers {_m['pre']} need to apply?",
+       "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
+
 def plain(s):
     return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s.replace('</p><p>', ' ')))).strip().replace(' .', '.').replace(' ,', ',')
 
@@ -263,6 +284,25 @@ def tie(m):
     return f'<{m.group(1)}{m.group(2)}>{a}&nbsp;{b}</{m.group(1)}>'
 
 LOC_CSS = """
+.mxp .lc-se{background:linear-gradient(135deg,#0E2A47 0%,#061A30 60%,#020215 100%);color:#fff}
+.mxp .lc-se .mx-eyebrow{color:#7FDCEC !important}
+.mxp .lc-se .mx-h2{color:#fff !important}
+.mxp .lc-se .lc-se-lede{color:#D7E6EE !important;max-width:820px;margin-top:12px !important;font-size:18px;line-height:1.55}
+.mxp .lc-who{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.mxp .lc-who b{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7FDCEC;margin-right:6px}
+.mxp .lc-who span{padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);font-size:14px;font-weight:700;color:#fff;margin:0 !important}
+.mxp .lc-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.mxp .lc-seg a{display:flex;flex-direction:column;min-width:0;text-decoration:none !important;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px 20px;transition:background .2s,border-color .2s}
+.mxp .lc-seg a:hover{background:rgba(255,255,255,.1);border-color:#1C97AE}
+.mxp .lc-seg h3{margin:0 0 6px !important;font-size:19px;color:#fff !important;text-wrap:balance}
+.mxp .lc-seg p{margin:0 0 12px !important;color:#C9DCE5 !important;flex:1;overflow-wrap:anywhere}
+.mxp .lc-seg span{font-weight:800;color:#7FDCEC}
+@media (max-width:980px){.mxp .lc-seg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.mxp .lc-seg{grid-template-columns:1fr}}
+.mxp .lc-se .mx-btns{margin-top:28px}
+.mxp .lc-jump{display:inline-block;margin:18px 0 8px;font-weight:800;color:#7FDCEC !important;text-decoration:none !important;border-bottom:2px solid rgba(127,220,236,.4)}
+.mxp .lc-jump:hover{border-color:#7FDCEC}
+.mxp .lc-rev{font-size:14px;color:#5B7085;margin-top:18px !important}
 .mxp .lc-h1,.mxp .mx-h2,.mxp .lc-loans h3,.mxp .ss-tips h3,.mxp .ss-ways h3,.mxp .mx-faq h3{text-wrap:balance}
 .mxp .lc-card{left:50%;top:50%;width:min(400px,92%);transform:translate(-50%,-50%);padding:24px 26px !important}
 .mxp .lc-card small{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#7FDCEC;margin-bottom:6px}
@@ -323,6 +363,19 @@ def build(m):
   </div>
 </section>"""
     bg = ['mx-soft', ''] if isl else ['', 'mx-soft']
+    se_lede, who = SE[page]
+    opts = SE_OPTS + [SE_NODOC if m['hi'] else SE_CALC]
+    se = f"""
+<section id="lc-se" class="mx-sec lc-se" aria-labelledby="lc-se-h">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Self-employed home loans</p>
+    <h2 id="lc-se-h" class="mx-h2">Self-employed? Buy {m['pre']} without tax&nbsp;returns</h2>
+    <p class="lc-se-lede">{se_lede} Instead of tax returns, you can qualify on bank deposits, 1099s, a profit and loss statement or your assets.</p>
+    <div class="lc-who"><b>Who we help</b>{''.join(f'<span>{w}</span>' for w in who)}</div>
+    <div class="lc-seg ss-rv">{''.join(f'<a href="{u}"><h3>{h}</h3><p>{p}</p><span>Learn more →</span></a>' for h, p, u in opts)}</div>
+    <div class="mx-btns">{cta('se', 'See if you qualify')}<a class="mx-btn mx-btn-w" data-cta="se_calc" href="/self-employed-calculator">Self-employed calculator</a></div>
+  </div>
+</section>"""
     md_note = '' if m['hi'] else ' Maryland transfer tax rules from the Annotated Code of Maryland.'
     src = ('Median prices: October 2026 single-family medians from local MLS and title company reports.' if m['hi']
            else 'Median prices: Redfin, three months ending November 2026.')
@@ -335,6 +388,7 @@ def build(m):
       <h1 id="lc-h1" class="ss-h1 lc-h1" data-es="Prestamista hipotecario en&nbsp;<span class=&quot;ss-grad&quot;>{m['es']}</span>"><span class="ss-grad">{m['h1a']}</span> {m['h1b']}</h1>
       <p class="ss-lede">{m['lede']}</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
+      <a class="lc-jump" href="#lc-se" data-cta="se_jump">Self-employed? Skip the tax returns&nbsp;↓</a>
       <p class="ss-trust">{''.join(f'<span>{t}</span>' for t in m['trust'])}</p>
     </div>
     <div class="ss-stage">
@@ -350,6 +404,7 @@ def build(m):
     <ul class="ss-stats ss-rv">{stats}</ul>
   </div>
 </section>
+{se}
 {isl}
 <section class="mx-sec {bg[0]}" aria-labelledby="lc-loans">
   <div class="mx-wrap" style="display:block">
@@ -386,6 +441,7 @@ def build(m):
       <p class="mx-eyebrow">FAQs</p>
       <h2 id="lc-faq" class="mx-h2">{m['name'][0].upper() + m['name'][1:]} mortgage&nbsp;questions</h2>
       <p class="mx-muted" style="margin-top:14px !important">Don't see yours? Call {call('faq', 'mx-nowrap', '')}.</p>
+      <p class="lc-rev">Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Updated December&nbsp;2026.</p>
     </div>
     {faq_details(m['faqs'])}
   </div>
@@ -437,12 +493,18 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
     graph = [ORG,
       {"@type": "WebPage", "@id": SITE + path + "#webpage", "url": SITE + path, "name": m['title'], "description": m['desc'],
        "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "Moxie Mortgage", "publisher": {"@id": SITE + "/#org"}},
-       "about": {"@id": SITE + path + "#service"}, "inLanguage": "en-US", "breadcrumb": {"@id": SITE + path + "#breadcrumb"}, "dateModified": DATE,
-       "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede"]}},
+       "about": [{"@id": SITE + path + "#service"}, {"@id": SITE + path + "#self-employed"}], "inLanguage": "en-US", "breadcrumb": {"@id": SITE + path + "#breadcrumb"}, "dateModified": DATE,
+       "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".ss-h1", ".ss-lede", ".lc-se-lede"]},
+       "lastReviewed": DATE, "reviewedBy": {"@type": "Person", "name": "Robert Lucido Jr.", "jobTitle": "Founder & Managing Director",
+         "worksFor": {"@id": SITE + "/#org"}, "identifier": "NMLS #2549484"}},
       {"@type": "Service", "@id": SITE + path + "#service", "serviceType": "Mortgage lending", "name": m['h1a'] + " home loans",
        "provider": {"@id": SITE + "/#org"}, "url": SITE + path, "telephone": "+1-" + ph.replace('.', '-'),
        "areaServed": [{"@type": "AdministrativeArea" if m['kind'] != "City" else "City", "name": p.replace('the ', ''),
                        "containedInPlace": {"@type": "State", "name": "Hawaii" if m['hi'] else "Maryland"}} for p in m['places']]},
+      {"@type": "Service", "@id": SITE + path + "#self-employed", "serviceType": "Self-employed mortgage loans",
+       "name": "Self-employed home loans " + m['pre'], "description": "Bank statement, 1099, P&L, asset-based and DSCR loans for self-employed borrowers " + m['pre'] + ".",
+       "provider": {"@id": SITE + "/#org"}, "url": SITE + path + "#lc-se", "audience": {"@type": "Audience", "audienceType": "Self-employed borrowers"},
+       "areaServed": {"@type": "State", "name": "Hawaii" if m['hi'] else "Maryland"}},
       {"@type": "BreadcrumbList", "@id": SITE + path + "#breadcrumb", "itemListElement": crumbs},
       faq_schema([(q, plain(a)) for q, a in m['faqs']])]
     out = wrap(root, body, script, jsonld(graph), f'{m["area"].upper()} LOCAL PAGE ({path})')

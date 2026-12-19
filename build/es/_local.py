@@ -339,3 +339,58 @@ T = {
 "We help buyers in Ellicott City, Columbia, Clarksville, Elkridge, Marriottsville, West Friendship, Woodstock and Howard County.": "Ayudamos a compradores en Ellicott City, Columbia, Clarksville, Elkridge, Marriottsville, West Friendship, Woodstock y el condado de Howard.",
 }
 R = [['^Call (\\d{3}\\.\\d{3}\\.\\d{4})$', 'Llama al $1']]
+
+# ---- self-employed section (Dec 19)
+T.update({
+"Self-employed home loans": "Préstamos para independientes",
+"Who we help": "A quién ayudamos",
+"See if you qualify": "Averigua si calificas",
+"Self-employed calculator": "Calculadora para independientes",
+"Self-employed? Skip the tax returns ↓": "¿Trabajas por tu cuenta? Sin declaraciones de impuestos\u00a0↓",
+"Bank statement loans": "Préstamos con estados de cuenta bancarios",
+"Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.": "Califica con 12 o 24 meses de depósitos bancarios personales o de tu negocio. Sin declaraciones de impuestos.",
+"1099 loans": "Préstamos con 1099",
+"Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.": "¿Te pagan con formularios 1099? Califica con lo que muestran tus 1099, no con lo que queda después de las deducciones.",
+"P&L loans": "Préstamos con estado de pérdidas y ganancias",
+"Qualify with a profit and loss statement prepared by your CPA or tax preparer.": "Califica con un estado de pérdidas y ganancias preparado por tu contador o preparador de impuestos.",
+"Asset-based loans": "Préstamos basados en activos",
+"Qualify on your savings, investments and retirement accounts instead of income.": "Califica con tus ahorros, inversiones y cuentas de jubilación en lugar de tus ingresos.",
+"Buying a rental? Qualify on the property's rent instead of your income.": "¿Vas a comprar una propiedad de alquiler? Califica con la renta de la propiedad en lugar de tus ingresos.",
+"No doc loans": "Préstamos sin documentos",
+"No income documents at all. Qualify on your credit, your assets and the home.": "Ningún documento de ingresos. Califica con tu crédito, tus activos y la propiedad.",
+"Self-employed income calculator": "Calculadora de ingresos para independientes",
+"See how lenders may count your self-employed income before you apply.": "Descubre cómo los prestamistas podrían calcular tus ingresos como independiente antes de solicitar.",
+"Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Updated December 2026.": "Revisado por Robert Lucido Jr., fundador, NMLS #2549484. Actualizado en diciembre de 2026.",
+"Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.": "Normalmente, 12 o 24 meses de estados de cuenta bancarios personales o de tu negocio, prueba de que tienes un negocio (como una licencia comercial, una carta de tu contador o tu sitio web) y ahorros para el pago inicial y las reservas. Los requisitos de crédito, pago inicial y reservas varían según el programa, por eso los comparamos entre prestamistas por ti.",
+"self-employed loan options": "opciones de préstamo para independientes",
+"Business owners": "Dueños de negocios", "Small business owners": "Dueños de pequeños negocios",
+"Realtors and agents": "Agentes de bienes raíces", "Contractors and builders": "Contratistas y constructores",
+"Builders and contractors": "Constructores y contratistas", "Contractors and trades": "Contratistas y oficios",
+"Tourism and hospitality": "Turismo y hotelería", "Vacation rental hosts": "Anfitriones de alquileres vacacionales",
+"Vacation rental owners": "Dueños de alquileres vacacionales", "1099 and gig workers": "Trabajadores 1099 y por encargo",
+"1099 workers": "Trabajadores 1099", "1099 healthcare workers": "Profesionales de la salud 1099",
+"Tech and consultants": "Tecnología y consultores", "Restaurant and retail owners": "Dueños de restaurantes y tiendas",
+"Consultants": "Consultores", "Remote consultants": "Consultores remotos", "Farmers and ranchers": "Agricultores y ganaderos",
+"Rideshare and gig workers": "Conductores y trabajadores por encargo", "Investors": "Inversionistas",
+"Sales professionals": "Profesionales de ventas", "Consultants and contractors": "Consultores y contratistas",
+"Tech and IT": "Tecnología e informática", "Private practice doctors": "Médicos con práctica privada",
+"Hawaii runs on small business, from tour operators and contractors to Realtors and vacation rental hosts.": "Hawái funciona gracias a los pequeños negocios, desde operadores turísticos y contratistas hasta agentes de bienes raíces y anfitriones de alquileres vacacionales.",
+"From Honolulu business owners and contractors to Realtors, consultants and 1099 workers, we finance self-employed buyers across Oahu.": "Desde dueños de negocios y contratistas de Honolulu hasta agentes de bienes raíces, consultores y trabajadores 1099, financiamos a compradores independientes en todo Oahu.",
+"Many Maui buyers own a business, build homes or work in tourism, and their tax returns rarely show what they really earn.": "Muchos compradores en Maui tienen un negocio, construyen casas o trabajan en turismo, y sus declaraciones de impuestos rara vez muestran lo que realmente ganan.",
+"From Kona tour operators to Hilo contractors and Waimea ranchers, plenty of Big Island buyers work for themselves.": "Desde operadores turísticos en Kona hasta contratistas en Hilo y ganaderos en Waimea, muchos compradores en la Isla Grande trabajan por su cuenta.",
+"Many Kauai buyers run their own business, build homes or work remotely as consultants, and their tax returns rarely show what they really earn.": "Muchos compradores en Kauai tienen su propio negocio, construyen casas o trabajan a distancia como consultores, y sus declaraciones de impuestos rara vez muestran lo que realmente ganan.",
+"From contractors and small business owners to rideshare drivers and 1099 healthcare workers, we finance self-employed buyers across Baltimore.": "Desde contratistas y dueños de pequeños negocios hasta conductores de viajes compartidos y profesionales de la salud 1099, financiamos a compradores independientes en todo Baltimore.",
+"Carroll County has plenty of contractors, builders and small business owners, and their tax returns rarely show what they really earn.": "En el condado de Carroll hay muchos contratistas, constructores y dueños de pequeños negocios, y sus declaraciones de impuestos rara vez muestran lo que realmente ganan.",
+"Howard County is full of consultants, IT contractors and business owners whose write-offs make tax returns look smaller than their real income.": "El condado de Howard está lleno de consultores, contratistas de informática y dueños de negocios cuyas deducciones hacen que sus declaraciones de impuestos parezcan menores que sus ingresos reales.",
+})
+_SE_TAIL = " Instead of tax returns, you can qualify on bank deposits, 1099s, a profit and loss statement or your assets."
+_SE_TAIL_ES = " En lugar de declaraciones de impuestos, puedes calificar con depósitos bancarios, formularios 1099, un estado de pérdidas y ganancias o tus activos."
+for _k in [k for k in list(T) if k.startswith(("Hawaii runs", "From Honolulu", "Many Maui", "From Kona", "Many Kauai", "From contractors", "Carroll County has", "Howard County is full"))]:
+    T[_k + _SE_TAIL] = T[_k] + _SE_TAIL_ES
+for _pre, _es in [("in Hawaii", "en Hawái"), ("on Oahu", "en Oahu"), ("on Maui", "en Maui"), ("on the Big Island", "en la Isla Grande"), ("on Kauai", "en Kauai"),
+                  ("in Baltimore", "en Baltimore"), ("in Eldersburg", "en Eldersburg"), ("in Ellicott City", "en Ellicott City")]:
+    T[f"Can I get a mortgage {_pre} if I'm self-employed?"] = f"¿Puedo obtener una hipoteca {_es} si trabajo por mi cuenta?"
+    T[f"What do self-employed buyers {_pre} need to apply?"] = f"¿Qué necesitan los compradores independientes {_es} para solicitar?"
+    T[f"Self-employed? Buy {_pre} without tax returns"] = f"¿Trabajas por tu cuenta? Compra {_es} sin declaraciones de\u00a0impuestos"
+    T[f"Yes. Self-employed buyers {_pre} can qualify with 12 or 24 months of bank statements, 1099s, a CPA-prepared profit and loss statement or their assets, instead of tax returns. Most programs look for two years in business, and some accept one. See all"] = \
+      f"Sí. Los compradores independientes {_es} pueden calificar con 12 o 24 meses de estados de cuenta bancarios, formularios 1099, un estado de pérdidas y ganancias preparado por un contador o sus activos, en lugar de declaraciones de impuestos. La mayoría de los programas piden dos años con el negocio, y algunos aceptan uno. Consulta todas las"
