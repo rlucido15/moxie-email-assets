@@ -10,14 +10,14 @@ from local import LOC_CSS, PIN, plain, tie, DATE
 
 PAGE, ROOT, PATH = 'locations', 'mx-locations', '/locations'
 TITLE = "Where We Lend: 51 States & Territories | Moxie Mortgage"
-DESC = "Moxie Mortgage lends in 51 states and territories from our Mesa, AZ headquarters. Local loan guides for Hawaii, Arizona, Maryland, Minnesota and Ohio."
+DESC = "Moxie Mortgage lends in 51 states and territories from our Mesa, AZ headquarters. Local guides for Hawaii, Arizona, California, Maryland, Minnesota and Ohio."
 STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii",
           "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Michigan", "Minnesota",
           "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire", "New Jersey", "New Mexico", "North Carolina",
           "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee",
           "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"]
 assert len(STATES) == 48
-LINKED = {"Hawaii": "/hawaii-mortgage", "Arizona": "/arizona-mortgage", "Maryland": "/baltimore-md-mortgage", "Minnesota": "/minnesota-mortgage", "Ohio": "/ohio-mortgage"}
+LINKED = {"Hawaii": "/hawaii-mortgage", "Arizona": "/arizona-mortgage", "Maryland": "/baltimore-md-mortgage", "Minnesota": "/minnesota-mortgage", "Ohio": "/ohio-mortgage", "California": "/silicon-valley-mortgage"}
 GROUPS = [
  ("Hawaii", "/hawaii-mortgage", "Every island, with a Hawaii loan team at 808.818.5618.",
   [("Oahu", "/oahu-mortgage"), ("Maui", "/maui-mortgage"), ("Big Island", "/big-island-mortgage"), ("Kauai", "/kauai-mortgage"),
@@ -25,6 +25,10 @@ GROUPS = [
  ("Arizona", "/arizona-mortgage", "Our headquarters is in Mesa, so Arizona is home.",
   [("Mesa", "/mesa-az-mortgage"), ("Phoenix and Maricopa County", "/phoenix-az-mortgage"), ("Tucson and Pima County", "/tucson-az-mortgage"),
    ("Self-employed loans in Arizona", "/self-employed-loans-arizona")]),
+ ("California", "/silicon-valley-mortgage", "Silicon Valley, with loans built for tech pay.",
+  [("San Jose", "/san-jose-mortgage"), ("Palo Alto and Menlo Park", "/palo-alto-menlo-park-mortgage"),
+   ("Mountain View and Sunnyvale", "/mountain-view-sunnyvale-mortgage"), ("Cupertino and Santa Clara", "/cupertino-santa-clara-mortgage"),
+   ("Home loans for tech employees", "/tech-employee-mortgage"), ("Self-employed loans in California", "/self-employed-loans-california")]),
  ("Maryland", None, "From Baltimore to Howard and Carroll counties.",
   [("Baltimore", "/baltimore-md-mortgage"), ("Ellicott City", "/ellicott-city-md-mortgage"), ("Eldersburg", "/eldersburg-md-mortgage"),
    ("Self-employed loans in Maryland", "/self-employed-loans-maryland")]),
@@ -41,7 +45,7 @@ FAQS = [
  ("Do I need to live near your office to work with you?",
   "<p>No. Our headquarters is in Mesa, Arizona, but most of our clients never visit an office. You can apply online, sign electronically and close with a local title or escrow company where you're buying.</p>"),
  ("Do you have local loan guides for my area?",
-  "<p>We have guides for <a href=\"/hawaii-mortgage\">Hawaii</a>, <a href=\"/arizona-mortgage\">Arizona</a>, Maryland, <a href=\"/minnesota-mortgage\">Minnesota</a> and <a href=\"/ohio-mortgage\">Ohio</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
+  "<p>We have guides for <a href=\"/hawaii-mortgage\">Hawaii</a>, <a href=\"/arizona-mortgage\">Arizona</a>, <a href=\"/silicon-valley-mortgage\">California</a>, Maryland, <a href=\"/minnesota-mortgage\">Minnesota</a> and <a href=\"/ohio-mortgage\">Ohio</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
  ("Can I get a self-employed loan in my state?",
   "<p>Bank statement, 1099, P&amp;L and DSCR loans are available in most of the places we lend. No doc loans aren't available in every state, including Maryland. See <a href=\"/nonqm\">self-employed loans</a> or call 480.660.2518.</p>"),
 ]
@@ -79,7 +83,7 @@ def build():
     <div>
       <p class="ss-eyebrow">Where we lend</p>
       <h1 id="lo-h1" class="ss-h1 lc-h1" data-es="Prestamista hipotecario en <span class=&quot;ss-grad&quot;>51 estados y&nbsp;territorios</span>">Mortgage lender in <span class="ss-grad">51 states and territories</span></h1>
-      <p class="ss-lede">Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for Hawaii, Arizona, Maryland, Minnesota and Ohio.</p>
+      <p class="ss-lede">Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for Hawaii, Arizona, California, Maryland, Minnesota and Ohio.</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
       <p class="ss-trust"><span>48 states</span><span>Puerto Rico and U.S. territories</span><span>Self-employed loans</span></p>
     </div>

@@ -66,6 +66,17 @@ S = [
           "<p>Usually not. OHFA's programs pair with conventional, FHA, VA and USDA loans that use standard income documents. If your tax returns show enough income, they may fit; if not, a bank statement loan with a larger down payment is the usual path.</p>"),
          ("Can I finance a rental in Ohio without tax returns?",
           "<p>Yes. A <a href=\"/dscr\">DSCR loan</a> qualifies you on the property's rent instead of your income, and works for single-family and 2–4 unit rentals.</p>")]),
+ dict(st="CA", slug="self-employed-loans-california", short="ca", name="California", es="California", hi=False,
+  title="California Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  desc="Self-employed in California? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Jumbo sizes available.",
+  lede="Founder, consultant or 1099 contractor? Qualify in Silicon Valley and across California with bank statements, 1099s, a P&L or your assets instead of tax returns.",
+  who=["Startup founders", "1099 tech contractors", "Consultants", "Small business owners", "Realtors and agents", "Investors"],
+  markets=[("Silicon Valley", "/silicon-valley-mortgage"), ("San Jose", "/san-jose-mortgage"), ("Palo Alto &amp; Menlo Park", "/palo-alto-menlo-park-mortgage"),
+           ("Mountain View &amp; Sunnyvale", "/mountain-view-sunnyvale-mortgage"), ("Cupertino &amp; Santa Clara", "/cupertino-santa-clara-mortgage")],
+  extra=[("Can I get a jumbo-size loan without tax returns in California?",
+          "<p>Often, yes. Many bank statement and asset-based programs lend well above the $1,283,100 high-balance limit that applies in Santa Clara and San Mateo counties. Larger loans usually need a bigger down payment and more reserves.</p>"),
+         ("I'm a founder paid mostly in equity. Can I qualify?",
+          "<p>Possibly. If your company is private, its stock usually can't count as income. An asset-based loan can qualify you on your savings and investment accounts instead, and a bank statement loan can work if you take regular draws from your business.</p>")]),
 ]
 
 COMMON_FAQ = lambda n: [
@@ -103,7 +114,7 @@ def build(m):
     n = m['name']
     cta = lambda pos, text, cls='mx-btn mx-btn-p': f'<a class="{cls}" data-cta="{pos}" href="{APPLY}?src={page}_{pos}">{text}</a>'
     call = lambda pos, cls='mx-btn mx-btn-o', pre='Call ': f'<a class="{cls}" data-call="{pos}" href="tel:{tel}">{pre}{ph}</a>'
-    opts = SE_OPTS + [SE_CALC if m['st'] in ('MD', 'MN', 'OH') else SE_NODOC]
+    opts = SE_OPTS + [SE_CALC if m['st'] in ('MD', 'MN', 'OH', 'CA') else SE_NODOC]
     glance = [("Tax returns", "Not required"), ("Bank statements", "12 or 24 months"), ("Time in business", "Usually 2 years"), ("Call us", ph)]
     glance_html = ''.join(f'<div><dt>{a}</dt><dd>{f"<a data-call=\"card\" href=\"tel:{tel}\">{b}</a>" if b == ph else b}</dd></div>' for a, b in glance)
     faqs = COMMON_FAQ(n)[:1] + m['extra'] + COMMON_FAQ(n)[1:]

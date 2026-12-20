@@ -9,7 +9,7 @@ from se_state import S
 def esc(s): return s.replace('&nbsp;', ' ')
 def glance_card(m):
     rows = ''.join(f'<div class="li" style="font-size:20px"><span style="color:#5b6b7d;font-weight:500">{a}</span><span>{b}</span></div>' for a, b in m['glance'][:3])
-    return f'<div class="card"><small>{("At a glance · " if len(m["area"]) <= 22 else "") + esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; Self-employed loans</span></div>'
+    return f'<div class="card"><small>{("At a glance · " if len(m["area"]) <= 22 else "") + esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; {"RSU and bonus income" if m.get("tech") else "Self-employed loans"}</span></div>'
 
 PAGES = {}
 for m in M:
@@ -20,7 +20,7 @@ for m in M:
     chip = f'<div class="chip">Call <span>{ph}</span></div>' if m['hi'] else ''
     PAGES['local-' + m['slug']] = f'''<div class="s">{bg}<img class="l" src="{LOGO}">
   <div class="t"><h1><em>{name}</em> mortgage&nbsp;lender</h1>
-  <p>Conventional, FHA, VA and jumbo loans, plus self-employed loans without tax&nbsp;returns.</p></div>
+  <p>{"We count your RSUs and bonus. Jumbo, high-balance and self-employed loans too." if m.get("tech") else "Conventional, FHA, VA and jumbo loans, plus self-employed loans without tax&nbsp;returns."}</p></div>
   {card}{chip}<div class="f">{FOOT}</div></div>'''
 for s in S:
     PAGES[s['slug']] = f'''<div class="s"><img class="l" src="{LOGO}">
@@ -31,6 +31,17 @@ for s in S:
   <div class="li"><span>1099s or a P&amp;L</span><span class="no g">&#10003;</span></div>
   <div class="li"><span>Your assets</span><span class="no g">&#10003;</span></div></div>
   <div class="f">{FOOT}</div></div>'''
+
+PAGES['tech-employee-mortgage'] = f'''<div class="s"><img class="l" src="{LOGO}">
+  <div class="t"><h1>Home loans that count your&nbsp;<em>RSUs</em></h1>
+  <p>Qualify with vested RSUs, bonuses and stock. Jumbo loans and H-1B buyers&nbsp;welcome.</p></div>
+  <div class="card"><div class="li"><span>Vested RSUs</span><span class="no g">&#10003;</span></div>
+  <div class="li"><span>Annual bonus</span><span class="no g">&#10003;</span></div>
+  <div class="li"><span>Stock and ESPP</span><span class="no g">&#10003;</span></div>
+  <div class="li"><span>H-1B visa holders</span><span class="no g">&#10003;</span></div></div>
+  <div class="f">{FOOT}</div></div>'''
+ONLY = __import__('os').environ.get('ONLY')
+if ONLY: PAGES = {k: v for k, v in PAGES.items() if any(x in k for x in ONLY.split(','))}
 
 async def main():
     async with async_playwright() as p:

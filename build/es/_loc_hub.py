@@ -44,3 +44,10 @@ T.update({
 ", with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.": ", y vienen más. Estés donde estés, comparamos programas de préstamo entre prestamistas al por mayor por ti.",
 "Minnesota": "Minnesota", "Ohio": "Ohio",
 })
+T.update({
+"Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for Hawaii, Arizona, California, Maryland, Minnesota and Ohio.": "Moxie Mortgage es un prestamista al por mayor con sede en Mesa, Arizona. Ayudamos a compradores y propietarios en todo el país, con guías locales para Hawái, Arizona, California, Maryland, Minnesota y Ohio.",
+"Silicon Valley, with loans built for tech pay.": "Silicon Valley, con préstamos pensados para el sueldo tecnológico.",
+"San Jose": "San José", "Palo Alto and Menlo Park": "Palo Alto y Menlo Park", "Mountain View and Sunnyvale": "Mountain View y Sunnyvale",
+"Cupertino and Santa Clara": "Cupertino y Santa Clara", "Home loans for tech employees": "Préstamos para empleados de tecnología",
+"Self-employed loans in California": "Préstamos para independientes en California",
+})

@@ -31,6 +31,7 @@ LOANS = {
  "doc_hi": ("Doctor loans", "As little as 0% down and no PMI for doctors, dentists and other medical professionals.", "/doctor-loans-hawaii"),
  "doc": ("Doctor loans", "As little as 0% down and no PMI for doctors, dentists and other medical professionals.", "/doctor-loans"),
  "heloc": ("HELOCs", "Tap your equity without touching your first mortgage, with funding in as few as 3 days.", "/heloc"),
+ "tech": ("RSU and tech pay loans", "Qualify with vested RSUs, bonuses and stock, the way tech compensation really works.", "/tech-employee-mortgage"),
  "refi": ("Refinancing", "Lower your payment, shorten your term or take cash out.", "/refinance"),
 }
 HI_MED = {"oahu": 1150000, "maui": 1179000, "kauai": 1300000, "big": 509000}
@@ -365,6 +366,7 @@ SE = {'hawaii-mortgage': ('Hawaii runs on small business, from tour operators an
 DESC = {'hawaii-mortgage': 'Hawaii home loans on every island, including self-employed loans without tax returns. Conventional, VA, jumbo, condo and leasehold financing. 808.818.5618.', 'oahu-mortgage': 'Oahu and Honolulu home loans, including self-employed loans without tax returns. Condo, leasehold, VA and jumbo financing from a wholesale lender.', 'maui-mortgage': 'Maui home loans, including self-employed loans without tax returns. Conventional, jumbo, second home and condo financing. 2027 Maui limit $1,299,500.', 'big-island-mortgage': 'Big Island home loans in Kona, Hilo and Puna, including self-employed loans without tax returns. Conventional, VA, FHA and USDA. Call 808.818.5618.', 'kauai-mortgage': 'Kauai home loans in Lihue, Kapaa, Poipu and Princeville, including self-employed loans without tax returns. Jumbo, VA and condo financing.', 'baltimore-md-mortgage': 'Baltimore home loans, including self-employed loans without tax returns. FHA, conventional, VA, renovation and DSCR financing. Call 480.660.2518.', 'eldersburg-md-mortgage': 'Eldersburg and Sykesville home loans, including self-employed loans without tax returns. Conventional, FHA, VA, USDA and jumbo in Carroll County.', 'ellicott-city-md-mortgage': 'Ellicott City and Howard County home loans, including self-employed loans without tax returns. Conventional, jumbo, VA and doctor loans.'}
 SE.update({'arizona-mortgage': ('Arizona runs on builders, contractors, Realtors and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Realtors and agents', 'Small business owners', 'Solar and trades', 'Rideshare and gig workers', 'Investors']), 'mesa-az-mortgage': ('Mesa is home to us and to plenty of self-employed buyers, from East Valley contractors and builders to Realtors and small business owners.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Sales professionals', 'Tech and consultants', '1099 workers']), 'phoenix-az-mortgage': ('From Scottsdale business owners to Phoenix contractors, Realtors and 1099 tech workers, we finance self-employed buyers across Maricopa County.', ['Business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Rideshare and gig workers', 'Investors']), 'tucson-az-mortgage': ('From Tucson contractors and small business owners to 1099 healthcare workers and Realtors, we finance self-employed buyers across Pima County.', ['Small business owners', 'Contractors and trades', '1099 healthcare workers', 'Realtors and agents', 'Consultants', 'Investors'])})
 exec(open('/home/claude/build/mnoh_data.py', encoding='utf-8').read())
+exec(open('/home/claude/build/ca_data.py', encoding='utf-8').read())
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -385,9 +387,19 @@ for _m in M:
       (f"What do self-employed buyers {_m['pre']} need to apply?",
        "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
 
-STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio'}
-ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage')}
-NO_NODOC = ('MD', 'MN', 'OH')
+STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio', 'CA': 'California'}
+ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage'), 'CA': ('Silicon Valley', '/silicon-valley-mortgage')}
+NO_NODOC = ('MD', 'MN', 'OH', 'CA')
+TECH_CARDS = [
+ ("RSUs", "Vested RSUs in a publicly traded company can count as income, usually after 12 months of history at your current employer and with at least three more years on your vesting schedule."),
+ ("Bonuses", "Annual bonuses usually count once you have a two-year history with them. With a strong file, a shorter history can work."),
+ ("ESPP and vested stock", "Shares you already own can fund your down payment or count as reserves. If you sell, we'll document the sale and the deposit."),
+ ("Starting a new job", "Relocating for a new role? Many programs let you close on a signed offer letter before your first paycheck."),
+ ("H-1B and other visas", "If you have a valid work visa and a Social Security number, you can get a conventional loan on the same terms as a U.S. citizen."),
+ ("Stock-rich, salary-light", "Founders and early employees can qualify on investment balances with an asset-based loan, instead of salary."),
+]
+TECH_CSS = ".mxp .lc-tech{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}.mxp .lc-tech .mx-card{padding:22px 20px !important}.mxp .lc-tech h3{font-size:19px !important}@media (max-width:980px){.mxp .lc-tech{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:620px){.mxp .lc-tech{grid-template-columns:1fr}}"
+
 def plain(s):
     return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s.replace('</p><p>', ' ')))).strip().replace(' .', '.').replace(' ,', ',')
 
@@ -503,13 +515,26 @@ def build(m):
     <a class="lc-jump" href="/self-employed-loans-{STATE_NAME[m['st']].lower()}">Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→</a>
   </div>
 </section>"""
+    tech = ''
+    if m.get('tech'):
+        tech = f"""
+<section id="lc-tech" class="mx-sec" aria-labelledby="lc-tech-h">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">Tech compensation</p>
+    <h2 id="lc-tech-h" class="mx-h2">Paid in RSUs? Here's how lenders count&nbsp;it</h2>
+    <p class="mx-muted" style="margin-top:10px !important;max-width:780px">{m['tech']}</p>
+    <div class="lc-tech ss-rv">{''.join(f'<div class="mx-card"><h3>{h}</h3><p>{p}</p></div>' for h, p in TECH_CARDS)}</div>
+    <div class="mx-btns" style="margin-top:26px">{cta('tech', 'Get pre-approved')}<a class="mx-btn mx-btn-o" data-cta="tech_guide" href="/tech-employee-mortgage">Tech pay loan guide</a></div>
+  </div>
+</section>"""
     md_note = {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.',
                'MN': ' Minnesota deed and mortgage registry tax rates from the Minnesota Department of Revenue; down payment programs from Minnesota Housing.',
-               'OH': ' Ohio conveyance fee rates from Ohio Revised Code 319.54 and 322.02; down payment programs from the Ohio Housing Finance Agency.'}.get(m['st'], '')
+               'OH': ' Ohio conveyance fee rates from Ohio Revised Code 319.54 and 322.02; down payment programs from the Ohio Housing Finance Agency.',
+               'CA': ' Transfer tax rates from the cities of San Jose and Mountain View and county recorders; RSU rules from the Fannie Mae and Freddie Mac guides.'}.get(m['st'], '')
     src = m.get('src') or ('Median prices: October 2026 single-family medians from local MLS and title company reports.' if m['hi']
            else 'Median prices: Redfin, three months ending November 2026.')
     body = f"""
-<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{LOC_CSS.strip()}</style>
+<style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{LOC_CSS.strip()}{TECH_CSS if tech else ''}</style>
 <section class="ss-hero" aria-labelledby="lc-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>
   <div class="mx-wrap">
     <div>
@@ -517,7 +542,7 @@ def build(m):
       <h1 id="lc-h1" class="ss-h1 lc-h1" data-es="Prestamista hipotecario en&nbsp;<span class=&quot;ss-grad&quot;>{m['es']}</span>"><span class="ss-grad">{m['h1a']}</span> {m['h1b']}</h1>
       <p class="ss-lede">{m['lede']}</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
-      <a class="lc-jump" href="#lc-se" data-cta="se_jump">Self-employed? Skip the tax returns&nbsp;↓</a>
+      {'<a class="lc-jump" href="#lc-tech" data-cta="tech_jump">Paid in RSUs? See how they count&nbsp;↓</a>' if tech else '<a class="lc-jump" href="#lc-se" data-cta="se_jump">Self-employed? Skip the tax returns&nbsp;↓</a>'}
       <p class="ss-trust">{''.join(f'<span>{t}</span>' for t in m['trust'])}</p>
     </div>
     <div class="ss-stage">
@@ -533,6 +558,7 @@ def build(m):
     <ul class="ss-stats ss-rv">{stats}</ul>
   </div>
 </section>
+{tech}
 {se}
 {isl}
 <section class="mx-sec {bg[0]}" aria-labelledby="lc-loans">
@@ -638,6 +664,12 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
        "areaServed": {"@type": "State", "name": STATE_NAME[m['st']]}},
       {"@type": "BreadcrumbList", "@id": SITE + path + "#breadcrumb", "itemListElement": crumbs},
       faq_schema([(q, plain(a)) for q, a in m['faqs']])]
+    if m.get('tech'):
+        graph[1]["about"].append({"@id": SITE + path + "#tech"})
+        graph.insert(4, {"@type": "Service", "@id": SITE + path + "#tech", "serviceType": "Mortgage loans for tech employees",
+          "name": "RSU and tech pay home loans " + m['pre'], "description": "Home loans that count vested RSUs, bonuses and stock for tech employees " + m['pre'] + ".",
+          "provider": {"@id": SITE + "/#org"}, "url": SITE + path + "#lc-tech", "audience": {"@type": "Audience", "audienceType": "Technology employees"},
+          "areaServed": {"@type": "State", "name": STATE_NAME[m['st']]}})
     out = wrap(root, body, script, jsonld(graph), f'{m["area"].upper()} LOCAL PAGE ({path})')
     out = out.replace(f'<div class="mxp" id="{root}">', f'<div class="mxp ss-js" id="{root}">', 1)
     fn = f'/home/claude/build/out/moxie-local-{page}-embed.html'
