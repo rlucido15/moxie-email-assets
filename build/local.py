@@ -367,6 +367,7 @@ DESC = {'hawaii-mortgage': 'Hawaii home loans on every island, including self-em
 SE.update({'arizona-mortgage': ('Arizona runs on builders, contractors, Realtors and small business owners, and their tax returns rarely show what they really earn.', ['Contractors and builders', 'Realtors and agents', 'Small business owners', 'Solar and trades', 'Rideshare and gig workers', 'Investors']), 'mesa-az-mortgage': ('Mesa is home to us and to plenty of self-employed buyers, from East Valley contractors and builders to Realtors and small business owners.', ['Contractors and builders', 'Small business owners', 'Realtors and agents', 'Sales professionals', 'Tech and consultants', '1099 workers']), 'phoenix-az-mortgage': ('From Scottsdale business owners to Phoenix contractors, Realtors and 1099 tech workers, we finance self-employed buyers across Maricopa County.', ['Business owners', 'Realtors and agents', 'Contractors and trades', 'Tech and consultants', 'Rideshare and gig workers', 'Investors']), 'tucson-az-mortgage': ('From Tucson contractors and small business owners to 1099 healthcare workers and Realtors, we finance self-employed buyers across Pima County.', ['Small business owners', 'Contractors and trades', '1099 healthcare workers', 'Realtors and agents', 'Consultants', 'Investors'])})
 exec(open('/home/claude/build/mnoh_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/ca_data.py', encoding='utf-8').read())
+exec(open('/home/claude/build/md_data.py', encoding='utf-8').read())
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -388,7 +389,7 @@ for _m in M:
        "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
 
 STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio', 'CA': 'California'}
-ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage'), 'CA': ('Silicon Valley', '/silicon-valley-mortgage')}
+ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage'), 'CA': ('Silicon Valley', '/silicon-valley-mortgage'), 'MD': ('Maryland', '/maryland-mortgage')}
 NO_NODOC = ('MD', 'MN', 'OH', 'CA')
 TECH_CARDS = [
  ("RSUs", "Vested RSUs in a publicly traded company can count as income, usually after 12 months of history at your current employer and with at least three more years on your vesting schedule."),

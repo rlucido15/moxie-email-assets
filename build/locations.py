@@ -17,7 +17,7 @@ STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", 
           "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee",
           "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming"]
 assert len(STATES) == 48
-LINKED = {"Hawaii": "/hawaii-mortgage", "Arizona": "/arizona-mortgage", "Maryland": "/baltimore-md-mortgage", "Minnesota": "/minnesota-mortgage", "Ohio": "/ohio-mortgage", "California": "/silicon-valley-mortgage"}
+LINKED = {"Hawaii": "/hawaii-mortgage", "Arizona": "/arizona-mortgage", "Maryland": "/maryland-mortgage", "Minnesota": "/minnesota-mortgage", "Ohio": "/ohio-mortgage", "California": "/silicon-valley-mortgage"}
 GROUPS = [
  ("Hawaii", "/hawaii-mortgage", "Every island, with a Hawaii loan team at 808.818.5618.",
   [("Oahu", "/oahu-mortgage"), ("Maui", "/maui-mortgage"), ("Big Island", "/big-island-mortgage"), ("Kauai", "/kauai-mortgage"),
@@ -29,9 +29,11 @@ GROUPS = [
   [("San Jose", "/san-jose-mortgage"), ("Palo Alto and Menlo Park", "/palo-alto-menlo-park-mortgage"),
    ("Mountain View and Sunnyvale", "/mountain-view-sunnyvale-mortgage"), ("Cupertino and Santa Clara", "/cupertino-santa-clara-mortgage"),
    ("Home loans for tech employees", "/tech-employee-mortgage"), ("Self-employed loans in California", "/self-employed-loans-california")]),
- ("Maryland", None, "From Baltimore to Howard and Carroll counties.",
-  [("Baltimore", "/baltimore-md-mortgage"), ("Ellicott City", "/ellicott-city-md-mortgage"), ("Eldersburg", "/eldersburg-md-mortgage"),
-   ("Self-employed loans in Maryland", "/self-employed-loans-maryland")]),
+ ("Maryland", "/maryland-mortgage", "From Bethesda and Potomac to Annapolis and Baltimore.",
+  [("Bethesda and Chevy Chase", "/bethesda-chevy-chase-md-mortgage"), ("Potomac and Rockville", "/potomac-rockville-md-mortgage"),
+   ("Annapolis and Severna Park", "/annapolis-severna-park-md-mortgage"), ("Columbia and Clarksville", "/columbia-clarksville-md-mortgage"),
+   ("Ellicott City", "/ellicott-city-md-mortgage"), ("Towson and Lutherville", "/towson-lutherville-md-mortgage"), ("Frederick", "/frederick-md-mortgage"),
+   ("Baltimore", "/baltimore-md-mortgage"), ("Eldersburg", "/eldersburg-md-mortgage"), ("Self-employed loans in Maryland", "/self-employed-loans-maryland")]),
  ("Minnesota", "/minnesota-mortgage", "Across the Twin Cities metro.",
   [("Minneapolis and Hennepin County", "/minneapolis-mn-mortgage"), ("St. Paul and Ramsey County", "/st-paul-mn-mortgage"),
    ("Lakeville and Dakota County", "/lakeville-mn-mortgage"), ("Shakopee and Scott County", "/shakopee-mn-mortgage"),
@@ -45,7 +47,7 @@ FAQS = [
  ("Do I need to live near your office to work with you?",
   "<p>No. Our headquarters is in Mesa, Arizona, but most of our clients never visit an office. You can apply online, sign electronically and close with a local title or escrow company where you're buying.</p>"),
  ("Do you have local loan guides for my area?",
-  "<p>We have guides for <a href=\"/hawaii-mortgage\">Hawaii</a>, <a href=\"/arizona-mortgage\">Arizona</a>, <a href=\"/silicon-valley-mortgage\">California</a>, Maryland, <a href=\"/minnesota-mortgage\">Minnesota</a> and <a href=\"/ohio-mortgage\">Ohio</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
+  "<p>We have guides for <a href=\"/hawaii-mortgage\">Hawaii</a>, <a href=\"/arizona-mortgage\">Arizona</a>, <a href=\"/silicon-valley-mortgage\">California</a>, <a href=\"/maryland-mortgage\">Maryland</a>, <a href=\"/minnesota-mortgage\">Minnesota</a> and <a href=\"/ohio-mortgage\">Ohio</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
  ("Can I get a self-employed loan in my state?",
   "<p>Bank statement, 1099, P&amp;L and DSCR loans are available in most of the places we lend. No doc loans aren't available in every state, including Maryland. See <a href=\"/nonqm\">self-employed loans</a> or call 480.660.2518.</p>"),
 ]
