@@ -37,6 +37,9 @@ FAQS = [
  ("What is a no doc loan?",
   "<p>A no doc loan is a mortgage that doesn't require income documentation. You won't provide tax returns, W-2s, pay stubs or bank statements to prove income, and there's no debt-to-income ratio to meet.</p>"
   "<p>Instead, you qualify on your credit history, the assets you have for the down payment and reserves, and the home itself.</p>"),
+ ("How do I get a no doc home loan?",
+  "<p>Apply online or call us. We review your credit and the assets for your down payment, closing costs and reserves, then order a full appraisal plus a desk review of the home. Every borrower completes a $75 online homebuyer course, then you close on a 30-year fixed rate.</p>"
+  "<p>You'll need a 640 or higher credit score and 20% to 35% down on a primary home, depending on your score.</p>"),
  ("Do I need to show any income?",
   "<p>No. Your income isn't stated on the application or calculated. You will document your assets with a recent statement or a secure account connection, and you'll sign the program's standard forms, including IRS Forms 4506-C and 8821.</p>"),
  ("What credit score do I need for a no doc loan?",
@@ -49,11 +52,12 @@ FAQS = [
   "<p>Six to nine months of your full payment, including taxes, insurance and HOA dues. If you own other financed homes, add 1.5% of their mortgage balances.</p>"
   "<p>Retirement and investment accounts count at full value. Gift funds can't be used for reserves.</p>"),
  ("Can I get a no doc refinance?",
-  "<p>Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.</p>"),
+  "<p>Yes. A no doc refinance qualifies you the same way as a no doc purchase, on your credit, your equity and your reserves, with no tax returns, W-2s or pay stubs.</p>"
+  "<p>It's available on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.</p>"),
  ("Can I get a mortgage without tax returns?",
   "<p>Yes. A no doc loan doesn't use tax returns, W-2s or pay stubs at all. If you'd rather show some income, a <a href=\"/nonqm\">bank statement loan</a> qualifies you on 12 or 24 months of deposits instead of tax returns, and a <a href=\"/dscr\">DSCR loan</a> qualifies a rental on its rent.</p>"),
- ("Is there a mortgage with no income verification?",
-  "<p>Yes. With a no doc loan, your income isn't stated on the application or verified, and there's no debt-to-income ratio. The lender verifies your credit, your assets and the home's value instead.</p>"
+ ("What is a no income verification mortgage?",
+  "<p>A no income verification mortgage is a home loan that doesn't verify your income. With our no doc loan, your income isn't stated on the application or verified, and there's no debt-to-income ratio. The lender verifies your credit, your assets and the home's value instead.</p>"
   "<p>It's a 30-year fixed loan with escrow for taxes and insurance, and no balloon payment or prepayment penalty.</p>"),
  ("What's the difference between a no doc loan and a bank statement loan?",
   "<p>A bank statement loan still verifies your income, using 12 or 24 months of personal or business deposits, and you need to meet a debt-to-income ratio. A no doc loan skips income entirely, so it usually needs a larger down payment.</p>"),
