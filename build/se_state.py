@@ -82,6 +82,8 @@ S = [
           "<p>Possibly. If your company is private, its stock usually can't count as income. An asset-based loan can qualify you on your savings and investment accounts instead, and a bank statement loan can work if you take regular draws from your business.</p>")]),
 ]
 
+exec(open('/home/claude/build/nat_se.py', encoding='utf-8').read())
+
 COMMON_FAQ = lambda n: [
  (f"Can I get a mortgage in {n} if I'm self-employed?",
   f"<p>Yes. Self-employed buyers in {n} can qualify with 12 or 24 months of bank statements, 1099s, a CPA-prepared profit and loss statement or their assets, instead of tax returns. Traditional loans work too if your tax returns show enough income.</p>"),
@@ -117,7 +119,8 @@ def build(m):
     n = m['name']
     cta = lambda pos, text, cls='mx-btn mx-btn-p': f'<a class="{cls}" data-cta="{pos}" href="{APPLY}?src={page}_{pos}">{text}</a>'
     call = lambda pos, cls='mx-btn mx-btn-o', pre='Call ': f'<a class="{cls}" data-call="{pos}" href="tel:{tel}">{pre}{ph}</a>'
-    opts = SE_OPTS + [SE_CALC if m['st'] in ('MD', 'MN', 'OH', 'CA') else SE_NODOC]
+    _nd = SE_NODOC if m['st'] not in ('TX', 'CO') else ("No doc loans", f"No income documents. {n} adds some state-specific rules, which we'll walk you through.", "/no-doc-loans")
+    opts = SE_OPTS + [SE_CALC if m['st'] in ('MD', 'MN', 'OH', 'CA', 'WA') else _nd]
     glance = [("Tax returns", "Not required"), ("Bank statements", "12 or 24 months"), ("Time in business", "Usually 2 years"), ("Call us", ph)]
     glance_html = ''.join(f'<div><dt>{a}</dt><dd>{f"<a data-call=\"card\" href=\"tel:{tel}\">{b}</a>" if b == ph else b}</dd></div>' for a, b in glance)
     faqs = COMMON_FAQ(n)[:1] + m['extra'] + COMMON_FAQ(n)[1:]
@@ -131,7 +134,7 @@ def build(m):
     table = ('<div class="mx-tbl-box" style="overflow-x: auto"><table class="se-cmp"><thead><tr><th scope="col"><span style="position: absolute; left: -9999px">Feature</span></th>'
              '<th scope="col">Traditional loan</th><th scope="col">Bank statement loan</th></tr></thead><tbody>' +
              ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td><td class="se-us">{c}</td></tr>' for a, b, c in rows) + '</tbody></table></div>')
-    src_note = ' No doc loans are not offered in Maryland.' if m['st'] == 'MD' else ''
+    src_note = f' No doc loans are not offered in {n}.' if m['st'] in ('MD', 'WA') else (f' No doc loans in {n} carry extra state-specific rules.' if m['st'] in ('TX', 'CO') else '')
     body = f"""
 <style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{LOC_CSS.strip()}{SE_CSS.strip()}</style>
 <section class="ss-hero" aria-labelledby="se-h1"><span class="ss-orb a" aria-hidden="true"></span><span class="ss-orb b" aria-hidden="true"></span><span class="ss-orb c" aria-hidden="true"></span>

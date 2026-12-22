@@ -370,6 +370,7 @@ SE.update({'arizona-mortgage': ('Arizona runs on builders, contractors, Realtors
 exec(open('/home/claude/build/mnoh_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/ca_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/md_data.py', encoding='utf-8').read())
+exec(open('/home/claude/build/nat_data.py', encoding='utf-8').read())
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -390,9 +391,14 @@ for _m in M:
       (f"What do self-employed buyers {_m['pre']} need to apply?",
        "<p>Usually 12 or 24 months of personal or business bank statements, proof that you're in business (such as a business license, CPA letter or website) and savings for the down payment and reserves. Credit, down payment and reserve requirements vary by program, so we compare them across lenders for you.</p>")] + _m['faqs'][1:]
 
-STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio', 'CA': 'California'}
-ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage'), 'CA': ('Silicon Valley', '/silicon-valley-mortgage'), 'MD': ('Maryland', '/maryland-mortgage')}
-NO_NODOC = ('MD', 'MN', 'OH', 'CA')
+STATE_NAME = {'HI': 'Hawaii', 'MD': 'Maryland', 'AZ': 'Arizona', 'MN': 'Minnesota', 'OH': 'Ohio', 'CA': 'California', 'FL': 'Florida', 'TX': 'Texas',
+              'WA': 'Washington', 'VA': 'Virginia', 'DC': 'District of Columbia', 'NC': 'North Carolina', 'CO': 'Colorado', 'TN': 'Tennessee', 'UT': 'Utah'}
+ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mortgage'), 'MN': ('Minnesota', '/minnesota-mortgage'), 'OH': ('Ohio', '/ohio-mortgage'), 'CA': ('Silicon Valley', '/silicon-valley-mortgage'), 'MD': ('Maryland', '/maryland-mortgage'),
+          'FL': ('Florida', '/florida-mortgage'), 'TX': ('Texas', '/texas-mortgage'), 'WA': ('Washington State', '/washington-mortgage'), 'VA': ('Virginia', '/virginia-mortgage'),
+          'NC': ('North Carolina', '/north-carolina-mortgage'), 'CO': ('Colorado', '/colorado-mortgage'), 'TN': ('Tennessee', '/tennessee-mortgage'), 'UT': ('Utah', '/utah-mortgage')}
+NO_NODOC = ('MD', 'MN', 'OH', 'CA', 'WA', 'DC')
+NODOC_RULES = {'TX': 'Texas', 'CO': 'Colorado'}
+SE_GUIDE = {'DC': ('/nonqm', 'Full guide: self-employed loans&nbsp;→')}
 TECH_CARDS = [
  ("RSUs", "Vested RSUs in a publicly traded company can count as income, usually after 12 months of history at your current employer and with at least three more years on your vesting schedule."),
  ("Bonuses", "Annual bonuses usually count once you have a two-year history with them. With a strong file, a shorter history can work."),
@@ -505,7 +511,9 @@ def build(m):
 </section>"""
     bg = ['mx-soft', ''] if isl else ['', 'mx-soft']
     se_lede, who = SE[page]
-    opts = SE_OPTS + [SE_CALC if m['st'] in NO_NODOC else SE_NODOC]
+    _nd = SE_NODOC if m['st'] not in NODOC_RULES else ("No doc loans", f"No income documents. {NODOC_RULES[m['st']]} adds some state-specific rules, which we'll walk you through.", "/no-doc-loans")
+    opts = SE_OPTS + [SE_CALC if m['st'] in NO_NODOC else _nd]
+    _sg = SE_GUIDE.get(m['st'], ('/self-employed-loans-' + STATE_NAME[m['st']].lower().replace(' ', '-'), f"Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→"))
     se = f"""
 <section id="lc-se" class="mx-sec lc-se" aria-labelledby="lc-se-h">
   <div class="mx-wrap" style="display:block">
@@ -515,7 +523,7 @@ def build(m):
     <div class="lc-who"><b>Who we help</b>{''.join(f'<span>{w}</span>' for w in who)}</div>
     <div class="lc-seg ss-rv">{''.join(f'<a href="{u}"><h3>{h}</h3><p>{p}</p><span>Learn more →</span></a>' for h, p, u in opts)}</div>
     <div class="mx-btns">{cta('se', 'See if you qualify')}<a class="mx-btn mx-btn-w" data-cta="se_calc" href="/self-employed-calculator">Self-employed calculator</a></div>
-    <a class="lc-jump" href="/self-employed-loans-{STATE_NAME[m['st']].lower()}">Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→</a>
+    <a class="lc-jump" href="{_sg[0]}">{_sg[1]}</a>
   </div>
 </section>"""
     tech = ''
@@ -530,7 +538,7 @@ def build(m):
     <div class="mx-btns" style="margin-top:26px">{cta('tech', 'Get pre-approved')}<a class="mx-btn mx-btn-o" data-cta="tech_guide" href="/tech-employee-mortgage">Tech pay loan guide</a></div>
   </div>
 </section>"""
-    md_note = {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.',
+    md_note = m.get('note') or {'MD': ' Maryland transfer tax rules from the Annotated Code of Maryland.', 'AZ': ' Arizona transfer tax: Arizona Constitution, Art. IX, Sec. 24.',
                'MN': ' Minnesota deed and mortgage registry tax rates from the Minnesota Department of Revenue; down payment programs from Minnesota Housing.',
                'OH': ' Ohio conveyance fee rates from Ohio Revised Code 319.54 and 322.02; down payment programs from the Ohio Housing Finance Agency.',
                'CA': ' Transfer tax rates from the cities of San Jose and Mountain View and county recorders; RSU rules from the Fannie Mae and Freddie Mac guides.'}.get(m['st'], '')
@@ -644,7 +652,7 @@ root.querySelectorAll('.mx-faq details').forEach(function (d) {{
 }});
 {SS_JS.strip()}
 """
-    hub = ST_HUB.get(m['st'])
+    hub = m['hub'] if 'hub' in m else ST_HUB.get(m['st'])
     hi_crumb = [{"@type": "ListItem", "position": 2, "name": hub[0], "item": SITE + hub[1]}] if hub and path != hub[1] else []
     crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}] + hi_crumb
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": m['area'], "item": SITE + path})

@@ -51,3 +51,29 @@ T.update({
 "Cupertino and Santa Clara": "Cupertino y Santa Clara", "Home loans for tech employees": "Préstamos para empleados de tecnología",
 "Self-employed loans in California": "Préstamos para independientes en California",
 })
+# National expansion (Dec 21, 2026)
+T.update({
+"Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for 14 states and Washington, D.C.":
+  "Moxie Mortgage es un prestamista al por mayor con sede en Mesa, Arizona. Ayudamos a compradores y propietarios en todo el país, con guías locales para 14 estados y Washington,\u00a0D.C.",
+"Scottsdale and Paradise Valley": "Scottsdale y Paradise Valley",
+"Silicon Valley, Orange County, San Diego and San Francisco.": "Silicon Valley, Orange County, San Diego y San Francisco.",
+"Orange County and Irvine": "Orange County e Irvine", "San Diego": "San Diego", "San Francisco": "San Francisco", "Edina and Wayzata": "Edina y Wayzata",
+"Condos, waterfront homes and second homes in South Florida.": "Condominios, casas frente al agua y segundas viviendas en el sur de Florida.",
+"Miami": "Miami", "Fort Lauderdale": "Fort Lauderdale", "Boca Raton and Palm Beach": "Boca Raton y Palm Beach",
+"From Austin tech to the Dallas suburbs and Houston.": "De la tecnología de Austin a los suburbios de Dallas y Houston.",
+"Austin": "Austin", "Frisco and Plano": "Frisco y Plano", "Houston": "Houston",
+"Seattle and the Eastside, with loans built for tech pay.": "Seattle y el Eastside, con préstamos pensados para el sueldo tecnológico.",
+"Seattle": "Seattle", "Bellevue and Redmond": "Bellevue y Redmond",
+"Virginia and D.C.": "Virginia y D.C.", "Northern Virginia and the District.": "El norte de Virginia y el Distrito.",
+"Arlington": "Arlington", "McLean and Great Falls": "McLean y Great Falls", "Loudoun County": "Condado de Loudoun", "Washington, D.C.": "Washington, D.C.",
+"The Research Triangle and beyond.": "El Research Triangle y más allá.", "Raleigh-Durham and Cary": "Raleigh-Durham y Cary",
+"Denver, Boulder and the Front Range.": "Denver, Boulder y el Front Range.", "Denver and Boulder": "Denver y Boulder",
+"Nashville, Brentwood and Franklin.": "Nashville, Brentwood y Franklin.", "Nashville and Brentwood": "Nashville y Brentwood",
+"Salt Lake City and the Silicon Slopes.": "Salt Lake City y Silicon Slopes.", "Salt Lake City and Lehi": "Salt Lake City y Lehi",
+"We have guides for 14 states and Washington, D.C., including": "Tenemos guías para 14 estados y Washington, D.C., entre ellos",
+"Bank statement, 1099, P&L and DSCR loans are available in most of the places we lend. No doc loans aren't available in every state, including Maryland, Washington and D.C. See":
+  "Los préstamos con estados de cuenta, 1099, pérdidas y ganancias y DSCR están disponibles en la mayoría de los lugares donde prestamos. Los préstamos sin documentos no están disponibles en todos los estados, incluidos Maryland, Washington y D.C. Consulta los",
+})
+for _n, _e in [("Florida", "Florida"), ("Texas", "Texas"), ("Washington", "Washington"), ("Virginia", "Virginia"), ("North Carolina", "Carolina del Norte"),
+               ("Colorado", "Colorado"), ("Tennessee", "Tennessee"), ("Utah", "Utah")]:
+    T[f"Self-employed loans in {_n}"] = f"Préstamos para independientes en {_e}"
