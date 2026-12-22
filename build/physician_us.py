@@ -63,7 +63,7 @@ FAQS = [
   "<p>One program can finance leasehold when the lease runs at least five years past the end of the loan, so send us the listing before you write an offer.</p>"
   "<p>Buying a rental or a non-warrantable condo instead? See our <a href=\"/dscr\">DSCR loans</a> and <a href=\"/nonwarrantable\">non-warrantable condo loans</a>.</p>"),
  ("Where can I get a doctor loan with Moxie?",
-  "<p>In the 50 states and Washington, DC, except New York and Massachusetts, where Moxie can't lend yet. Doctor loans aren't available for homes in U.S. territories.</p>"
+  "<p>In the 50 states and Washington, DC, except New York and Massachusetts. In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet. Doctor loans aren't available for homes in U.S. territories.</p>"
   "<p>Buying in Hawaii? See our <a href=\"/doctor-loans-hawaii\">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>"),
 ]
 def plain(s):
@@ -137,7 +137,7 @@ body = f"""
         <p class="ss-hint">Doctor loans go up to $2 million, for one-unit primary homes.</p>
         <p class="ss-note" data-when="over" hidden>Doctor loans are for homes priced up to $2 million. Above that, ask us about jumbo options.</p>
         <p class="ss-note" data-when="hi" hidden>Buying in Hawaii? See our <a href="/doctor-loans-hawaii">Hawaii doctor loan guide</a> for island prices, leasehold and lava zones.</p>
-        <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
+        <p class="ss-note ss-warn" data-when="nolend" hidden>In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet.</p>
       </div>
       <div class="ss-out" aria-live="polite"><span id="mxp-inel" hidden>Ineligible</span>
         <div><small>Your down payment</small><div class="ss-q" id="mxp-pd">$0</div></div>

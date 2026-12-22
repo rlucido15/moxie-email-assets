@@ -221,8 +221,8 @@ T = {
   "guía de préstamos para médicos en Hawái",
  "for island prices, leasehold and lava zones.":
   "para ver precios en las islas, leasehold y zonas de lava.",
- "Moxie can't lend in New York or Massachusetts yet.":
-  "Moxie todavía no puede prestar en Nueva York ni en Massachusetts.",
+ "In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet.":
+  "En Nueva York, por ahora Moxie solo ofrece préstamos con fines comerciales, y todavía no podemos prestar en Massachusetts.",
  "Estimates for a one-unit primary home, based on FHFA's 2027 conforming loan limits and our doctor loan programs' terms. Not a loan offer.":
   "Estimaciones para una residencia principal de una unidad, según los límites de préstamo conforme 2027 de la FHFA y las condiciones de nuestros programas para médicos. No es una oferta de préstamo.",
  "Borrow up to $2 million, well past the 2027 conforming limit of $855,400 in most counties, with debt-to-income ratios up to 50% and without the 10%–20% down most jumbo loans ask for.":
@@ -297,8 +297,8 @@ T = {
   "Un programa puede financiar leasehold cuando el arrendamiento dura al menos cinco años más que el préstamo. Si el condominio es non-warrantable, consulta nuestros",
  "Where can I get a doctor loan with Moxie?":
   "¿Dónde puedo obtener un préstamo para médicos con Moxie?",
- "In the 50 states and Washington, DC, except New York and Massachusetts, where Moxie can't lend yet. Doctor loans aren't available for homes in U.S. territories.":
-  "En los 50 estados y Washington, DC, excepto Nueva York y Massachusetts, donde Moxie todavía no puede prestar. Los préstamos para médicos no están disponibles para propiedades en los territorios de EE. UU.",
+ "In the 50 states and Washington, DC, except New York and Massachusetts. In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet. Doctor loans aren't available for homes in U.S. territories.":
+  "En los 50 estados y Washington, DC, excepto Nueva York y Massachusetts. En Nueva York, por ahora Moxie solo ofrece préstamos con fines comerciales, y todavía no podemos prestar en Massachusetts. Los préstamos para médicos no están disponibles para propiedades en los territorios de EE. UU.",
  "Starting a new position?":
   "¿Empiezas un nuevo puesto?",
  "Program terms reflect the doctor loan programs available through Moxie as of December 2026 and can change. Doctor loans are for one-unit primary residences, for purchases and rate-and-term refinances. Conforming loan limits are FHFA's 2027 one-unit limits. This is not a commitment to lend; all loans are subject to credit approval.":

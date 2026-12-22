@@ -16,7 +16,7 @@ PATH = "/" + PAGE
 TITLE = "No Doc Loans & Refinance Without Tax Returns | Moxie"
 DESC = ("No doc mortgages and refinances with no income verification. Qualify on credit, assets and the home "
         "instead of tax returns, W-2s or pay stubs. Up to $2.5M.")
-NOLEND = ["NY", "MA"]                                   # NEXA not licensed yet (as of Nov 2026)
+NOLEND = ["NY", "MA"]                                   # MA: not licensed; NY: business-purpose loans only (Dec 2026)
 NOPROG = ["DC", "ME", "MD", "NV", "PA", "WA", "WV"]      # program's ineligible states
 
 STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut",
@@ -71,7 +71,7 @@ FAQS = [
  ("Who is eligible for a no doc loan?",
   "<p>U.S. citizens, permanent residents and non-permanent residents with a Social Security number and an eligible visa with at least one year remaining. Every borrower must live in the home, and you can hold title in your own name or a revocable trust, but not an LLC.</p>"),
  ("Where are no doc loans available?",
-  "<p>In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.</p>"),
+  "<p>In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia. Moxie can't lend in Massachusetts yet, and in New York we offer business-purpose loans only for now. In Connecticut, loans start at $417,000.</p>"),
  ("Are rates higher on no doc loans?",
   "<p>Generally, yes. No doc loans cost a little more than conventional loans because they skip income verification. They come with a 30-year fixed rate, no prepayment penalty and no balloon payment, and taxes and insurance are paid through an escrow account.</p>"),
 ]
@@ -202,7 +202,7 @@ body = f"""
         <p class="ss-note" data-when="cap" hidden>Above the loan limit, the difference is added to your down payment.</p>
         <p class="ss-note" data-when="min" hidden>No doc loans start at $100,000.</p>
         <p class="ss-note ss-warn" data-when="noprog" hidden>Our no doc program isn't permitted by law in this state. Call us about other options.</p>
-        <p class="ss-note ss-warn" data-when="nolend" hidden>Moxie can't lend in New York or Massachusetts yet.</p>
+        <p class="ss-note ss-warn" data-when="nolend" hidden>In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet.</p>
       </div>
       <div class="ss-out" aria-live="polite"><span id="nd-na" hidden>Not available</span>
         <div><small>Your down payment</small><div class="ss-q" id="nd-dp">$120,000</div></div>

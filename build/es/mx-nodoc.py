@@ -16,8 +16,8 @@ T = {
 
  "Yes, on a primary home. Rate-and-term refinances go up to 80% of your home's value and cash-out refinances up to 75%, including paying off debt. You'll need to have owned the home for at least six months to take cash out, and cash-out isn't permitted by law in Texas.":
   "Sí, en una residencia principal. Los refinanciamientos de tasa y plazo llegan hasta el 80% del valor de tu casa y los de retiro de efectivo hasta el 75%, incluso para pagar deudas. Debes haber sido dueño de la casa por al menos seis meses para retirar efectivo, y la ley no permite el retiro de efectivo en Texas.",
- "In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.":
-  "En la mayoría de los estados. La ley no permite nuestro programa sin documentos en Washington, DC, Maine, Maryland, Nevada, Pensilvania, Washington ni Virginia Occidental, y Moxie todavía no puede prestar en Nueva York ni en Massachusetts. En Connecticut, los préstamos empiezan en $417,000.",
+ "In most states. Our no doc program isn't permitted by law in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia. Moxie can't lend in Massachusetts yet, and in New York we offer business-purpose loans only for now. In Connecticut, loans start at $417,000.":
+  "En la mayoría de los estados. La ley no permite nuestro programa sin documentos en Washington, DC, Maine, Maryland, Nevada, Pensilvania, Washington ni Virginia Occidental. Moxie todavía no puede prestar en Massachusetts, y en Nueva York por ahora solo ofrecemos préstamos con fines comerciales. En Connecticut, los préstamos empiezan en $417,000.",
  "Our no doc program isn't permitted by law in this state. Call us about other options.":
   "La ley no permite nuestro programa sin documentos en este estado. Llámanos para conocer otras opciones.",
  "Program terms reflect the no doc program available through Moxie as of December 2026 and can change. No doc loans are for primary residences and second homes, where permitted by law. A homebuyer education course is required. A future refinance depends on qualifying at that time, including your credit, income and the home's value, and on rates then; a lower payment isn't guaranteed. This is not a commitment to lend; all loans are subject to credit approval.":
@@ -187,8 +187,8 @@ T = {
   "Los préstamos sin documentos empiezan en $100,000.",
  "Our no doc program isn't available in this state. Call us about other options.":
   "Nuestro programa sin documentos no está disponible en este estado. Llámanos para conocer otras opciones.",
- "Moxie can't lend in New York or Massachusetts yet.":
-  "Moxie todavía no puede prestar en Nueva York ni en Massachusetts.",
+ "In New York, Moxie offers business-purpose loans only for now, and we can't lend in Massachusetts yet.":
+  "En Nueva York, por ahora Moxie solo ofrece préstamos con fines comerciales, y todavía no podemos prestar en Massachusetts.",
  "Not available":
   "No disponible",
  "Your down payment":
@@ -409,8 +409,8 @@ T = {
   "Ciudadanos estadounidenses, residentes permanentes y residentes no permanentes con número de Seguro Social y una visa elegible con al menos un año de vigencia. Todos los prestatarios deben vivir en la propiedad, y puedes poner el título a tu nombre o en un fideicomiso revocable, pero no en una LLC.",
  "Where are no doc loans available?":
   "¿Dónde están disponibles los préstamos sin documentos?",
- "In most states. Our no doc program isn't available in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia, and Moxie can't lend in New York or Massachusetts yet. In Connecticut, loans start at $417,000.":
-  "En la mayoría de los estados. Nuestro programa sin documentos no está disponible en Washington, DC, Maine, Maryland, Nevada, Pensilvania, Washington ni Virginia Occidental, y Moxie todavía no puede prestar en Nueva York ni en Massachusetts. En Connecticut, los préstamos empiezan en $417,000.",
+ "In most states. Our no doc program isn't available in Washington, DC, Maine, Maryland, Nevada, Pennsylvania, Washington or West Virginia. Moxie can't lend in Massachusetts yet, and in New York we offer business-purpose loans only for now. In Connecticut, loans start at $417,000.":
+  "En la mayoría de los estados. Nuestro programa sin documentos no está disponible en Washington, DC, Maine, Maryland, Nevada, Pensilvania, Washington ni Virginia Occidental. Moxie todavía no puede prestar en Massachusetts, y en Nueva York por ahora solo ofrecemos préstamos con fines comerciales. En Connecticut, los préstamos empiezan en $417,000.",
  "Are rates higher on no doc loans?":
   "¿Las tasas son más altas en los préstamos sin documentos?",
  "Generally, yes. No doc loans cost a little more than conventional loans because they skip income verification. They come with a 30-year fixed rate, no prepayment penalty and no balloon payment, and taxes and insurance are paid through an escrow account.":

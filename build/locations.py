@@ -65,7 +65,7 @@ GROUPS = [
 ]
 FAQS = [
  ("Where does Moxie Mortgage lend?",
-  "<p>Moxie lends in 51 states and U.S. territories, including Puerto Rico. We're not licensed in New York or Massachusetts yet.</p>"),
+  "<p>Moxie lends in 51 states and U.S. territories, including Puerto Rico. In New York, we offer business-purpose loans only for now, like DSCR loans for rentals. We're not licensed in Massachusetts yet.</p>"),
  ("Do I need to live near your office to work with you?",
   "<p>No. Our headquarters is in Mesa, Arizona, but most of our clients never visit an office. You can apply online, sign electronically and close with a local title or escrow company where you're buying.</p>"),
  ("Do you have local loan guides for my area?",
@@ -133,7 +133,7 @@ def build():
     <p class="mx-eyebrow">Coverage</p>
     <h2 id="lo-states" class="mx-h2">States we lend in</h2>
     <ul class="lo-states">{states}</ul>
-    <p class="lo-note">Plus Puerto Rico and other U.S. territories. We're not licensed in New York or Massachusetts yet.</p>
+    <p class="lo-note">Plus Puerto Rico and other U.S. territories. In New York, we offer business-purpose loans only for now, like DSCR loans for rentals. We're not licensed in Massachusetts yet.</p>
   </div>
 </section>
 
