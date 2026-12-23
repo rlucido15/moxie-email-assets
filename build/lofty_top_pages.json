@@ -1,0 +1,482 @@
+{
+ "nj": {
+  "name": "New Jersey Mortgage",
+  "slug": "new-jersey-mortgage",
+  "title": "New Jersey Mortgage Lender: Home Loans Across NJ | Moxie",
+  "desc": "New Jersey home loans from Hoboken to Princeton, including self-employed and no doc loans. High-balance limits up to $1,224,750 in 2027.",
+  "kw": "new jersey mortgage lender, new jersey home loans, new jersey self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-new-jersey-mortgage.jpg",
+  "file": "moxie-local-new-jersey-mortgage-embed.html",
+  "root": "mx-loc-nj"
+ },
+ "hjc": {
+  "name": "Hoboken & Jersey City Mortgage",
+  "slug": "hoboken-jersey-city-nj-mortgage",
+  "title": "Hoboken & Jersey City Mortgage Lender: Condo Loans | Moxie",
+  "desc": "Hoboken and Jersey City home loans for condos, brownstones and high-balance purchases, plus self-employed and no doc loans. Hudson limit $1,224,750.",
+  "kw": "hoboken jersey city mortgage lender, hoboken jersey city home loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-hoboken-jersey-city-nj-mortgage.jpg",
+  "file": "moxie-local-hoboken-jersey-city-nj-mortgage-embed.html",
+  "root": "mx-loc-hjc"
+ },
+ "prn": {
+  "name": "Princeton Mortgage",
+  "slug": "princeton-nj-mortgage",
+  "title": "Princeton NJ Mortgage Lender: Jumbo & Relocation Loans | Moxie",
+  "desc": "Princeton home loans for faculty, pharma and finance relocations: jumbo, conventional and self-employed loans. Mercer County 2027 limit $855,400.",
+  "kw": "princeton mortgage lender, princeton home loans, princeton self-employed loans, princeton jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-princeton-nj-mortgage.jpg",
+  "file": "moxie-local-princeton-nj-mortgage-embed.html",
+  "root": "mx-loc-prn"
+ },
+ "brg": {
+  "name": "Bergen County Mortgage",
+  "slug": "bergen-county-nj-mortgage",
+  "title": "Bergen County NJ Mortgage Lender: High-Balance Loans | Moxie",
+  "desc": "Bergen County home loans in Ridgewood, Tenafly, Saddle River and beyond: high-balance, jumbo and self-employed loans. 2027 limit $1,224,750.",
+  "kw": "bergen county mortgage lender, bergen county home loans, bergen county self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-bergen-county-nj-mortgage.jpg",
+  "file": "moxie-local-bergen-county-nj-mortgage-embed.html",
+  "root": "mx-loc-brg"
+ },
+ "penn": {
+  "name": "Pennsylvania Mortgage",
+  "slug": "pennsylvania-mortgage",
+  "title": "Pennsylvania Mortgage Lender: Home Loans Across PA | Moxie",
+  "desc": "Pennsylvania home loans from Philadelphia to Pittsburgh, including self-employed loans without tax returns. Keystone Advantage help and 2027 limits.",
+  "kw": "pennsylvania mortgage lender, pennsylvania home loans, pennsylvania self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-pennsylvania-mortgage.jpg",
+  "file": "moxie-local-pennsylvania-mortgage-embed.html",
+  "root": "mx-loc-penn"
+ },
+ "phl": {
+  "name": "Philadelphia Mortgage",
+  "slug": "philadelphia-mortgage",
+  "title": "Philadelphia Mortgage Lender: Home Loans in Philly | Moxie",
+  "desc": "Philadelphia home loans for rowhomes, condos and first homes: FHA, conventional, renovation and self-employed loans, with Keystone Advantage help.",
+  "kw": "philadelphia mortgage lender, philadelphia home loans, philadelphia self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-philadelphia-mortgage.jpg",
+  "file": "moxie-local-philadelphia-mortgage-embed.html",
+  "root": "mx-loc-phl"
+ },
+ "mainline": {
+  "name": "Main Line Mortgage",
+  "slug": "main-line-pa-mortgage",
+  "title": "Main Line PA Mortgage Lender: Bryn Mawr to Villanova | Moxie",
+  "desc": "Main Line home loans in Bryn Mawr, Villanova, Haverford, Wayne and Gladwyne: jumbo, conventional, doctor and self-employed loans.",
+  "kw": "main line mortgage lender, main line home loans, main line self-employed loans, main line jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-main-line-pa-mortgage.jpg",
+  "file": "moxie-local-main-line-pa-mortgage-embed.html",
+  "root": "mx-loc-mainline"
+ },
+ "pit": {
+  "name": "Pittsburgh Mortgage",
+  "slug": "pittsburgh-mortgage",
+  "title": "Pittsburgh Mortgage Lender: Allegheny County Loans | Moxie",
+  "desc": "Pittsburgh home loans for first-time buyers, doctors and investors: FHA, conventional, renovation, doctor and self-employed loans.",
+  "kw": "pittsburgh mortgage lender, pittsburgh home loans, pittsburgh self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-pittsburgh-mortgage.jpg",
+  "file": "moxie-local-pittsburgh-mortgage-embed.html",
+  "root": "mx-loc-pit"
+ },
+ "ga": {
+  "name": "Georgia Mortgage",
+  "slug": "georgia-mortgage",
+  "title": "Georgia Mortgage Lender: Home Loans Across Georgia | Moxie",
+  "desc": "Georgia home loans from Atlanta to Savannah, including self-employed and no doc loans. Georgia Dream help up to $12,500 and new construction loans.",
+  "kw": "georgia mortgage lender, georgia home loans, georgia self-employed loans, georgia jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-georgia-mortgage.jpg",
+  "file": "moxie-local-georgia-mortgage-embed.html",
+  "root": "mx-loc-ga"
+ },
+ "atl": {
+  "name": "Atlanta Mortgage",
+  "slug": "atlanta-mortgage",
+  "title": "Atlanta Mortgage Lender: Buckhead, Midtown & Intown Loans | Moxie",
+  "desc": "Atlanta home loans in Buckhead, Midtown and intown neighborhoods: condo, jumbo, doctor and self-employed loans, plus Georgia Dream help.",
+  "kw": "atlanta mortgage lender, atlanta home loans, atlanta self-employed loans, atlanta jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-atlanta-mortgage.jpg",
+  "file": "moxie-local-atlanta-mortgage-embed.html",
+  "root": "mx-loc-atl"
+ },
+ "alph": {
+  "name": "Alpharetta & Milton Mortgage",
+  "slug": "alpharetta-milton-ga-mortgage",
+  "title": "Alpharetta & Milton GA Mortgage Lender: Home Loans | Moxie",
+  "desc": "Alpharetta, Milton and Johns Creek home loans: conventional, jumbo, new construction and self-employed loans, including no doc loans.",
+  "kw": "alpharetta milton mortgage lender, alpharetta milton home loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-alpharetta-milton-ga-mortgage.jpg",
+  "file": "moxie-local-alpharetta-milton-ga-mortgage-embed.html",
+  "root": "mx-loc-alph"
+ },
+ "ct": {
+  "name": "Connecticut Mortgage",
+  "slug": "connecticut-mortgage",
+  "title": "Connecticut Mortgage Lender: Home Loans Across CT | Moxie",
+  "desc": "Connecticut home loans from Greenwich to Hartford, including self-employed and no doc loans. High-balance limits up to $1,023,500 in 2027.",
+  "kw": "connecticut mortgage lender, connecticut home loans, connecticut self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-connecticut-mortgage.jpg",
+  "file": "moxie-local-connecticut-mortgage-embed.html",
+  "root": "mx-loc-ct"
+ },
+ "gst": {
+  "name": "Greenwich & Stamford Mortgage",
+  "slug": "greenwich-stamford-ct-mortgage",
+  "title": "Greenwich & Stamford CT Mortgage Lender: Jumbo Loans | Moxie",
+  "desc": "Greenwich and Stamford home loans: jumbo, high-balance, asset-based and self-employed loans for finance professionals. 2027 limit $1,023,500.",
+  "kw": "greenwich stamford mortgage lender, greenwich stamford home loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-greenwich-stamford-ct-mortgage.jpg",
+  "file": "moxie-local-greenwich-stamford-ct-mortgage-embed.html",
+  "root": "mx-loc-gst"
+ },
+ "wh": {
+  "name": "West Hartford Mortgage",
+  "slug": "west-hartford-ct-mortgage",
+  "title": "West Hartford CT Mortgage Lender: Home Loans | Moxie",
+  "desc": "West Hartford home loans for first-time and move-up buyers: conventional, FHA, VA, doctor and self-employed loans, plus CHFA Time To Own help.",
+  "kw": "west hartford mortgage lender, west hartford home loans, west hartford self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-west-hartford-ct-mortgage.jpg",
+  "file": "moxie-local-west-hartford-ct-mortgage-embed.html",
+  "root": "mx-loc-wh"
+ },
+ "mt": {
+  "name": "Montana Mortgage",
+  "slug": "montana-mortgage",
+  "title": "Montana Mortgage Lender: Home Loans Across Montana | Moxie",
+  "desc": "Montana home loans from Bozeman to Whitefish, including second homes, acreage, self-employed and no doc loans. No transfer tax in Montana.",
+  "kw": "montana mortgage lender, montana home loans, montana self-employed loans, montana jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-montana-mortgage.jpg",
+  "file": "moxie-local-montana-mortgage-embed.html",
+  "root": "mx-loc-mt"
+ },
+ "bzn": {
+  "name": "Bozeman & Big Sky Mortgage",
+  "slug": "bozeman-big-sky-mt-mortgage",
+  "title": "Bozeman & Big Sky Mortgage Lender: Home & Condo Loans | Moxie",
+  "desc": "Bozeman and Big Sky home loans: second homes, resort condos, acreage, jumbo and self-employed loans, including no doc and DSCR loans.",
+  "kw": "bozeman big sky mortgage lender, bozeman big sky home loans, bozeman big sky self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-bozeman-big-sky-mt-mortgage.jpg",
+  "file": "moxie-local-bozeman-big-sky-mt-mortgage-embed.html",
+  "root": "mx-loc-bzn"
+ },
+ "wfk": {
+  "name": "Whitefish & Kalispell Mortgage",
+  "slug": "whitefish-kalispell-mt-mortgage",
+  "title": "Whitefish & Kalispell Mortgage Lender: Flathead Loans | Moxie",
+  "desc": "Whitefish, Kalispell and Flathead Valley home loans: second homes, lake homes, acreage, jumbo and self-employed loans, including no doc loans.",
+  "kw": "whitefish kalispell mortgage lender, whitefish kalispell home loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-whitefish-kalispell-mt-mortgage.jpg",
+  "file": "moxie-local-whitefish-kalispell-mt-mortgage-embed.html",
+  "root": "mx-loc-wfk"
+ },
+ "hnl": {
+  "name": "Honolulu Mortgage",
+  "slug": "honolulu-mortgage",
+  "title": "Honolulu Mortgage Lender: Home & Condo Loans | Moxie",
+  "desc": "Honolulu home and condo loans from Kakaako to Manoa: high-balance, VA, condo, leasehold and self-employed loans from Moxie's Hawaii loan team.",
+  "kw": "honolulu mortgage lender, honolulu home loans, honolulu self-employed loans, honolulu jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-honolulu-mortgage.jpg",
+  "file": "moxie-local-honolulu-mortgage-embed.html",
+  "root": "mx-loc-hnl"
+ },
+ "kai": {
+  "name": "Kailua & Kaneohe Mortgage",
+  "slug": "kailua-kaneohe-mortgage",
+  "title": "Kailua & Kaneohe Mortgage Lender: Windward Oahu Loans | Moxie",
+  "desc": "Kailua and Kaneohe home loans on Windward Oahu: high-balance, jumbo, VA and self-employed loans from Moxie's Hawaii loan team.",
+  "kw": "kailua kaneohe mortgage lender, kailua kaneohe home loans, kailua kaneohe self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-kailua-kaneohe-mortgage.jpg",
+  "file": "moxie-local-kailua-kaneohe-mortgage-embed.html",
+  "root": "mx-loc-kai"
+ },
+ "hkai": {
+  "name": "Hawaii Kai Mortgage",
+  "slug": "hawaii-kai-mortgage",
+  "title": "Hawaii Kai Mortgage Lender: Home & Condo Loans | Moxie",
+  "desc": "Hawaii Kai home and condo loans: high-balance, jumbo, condo, VA and self-employed loans from Moxie's Hawaii loan team.",
+  "kw": "hawaii kai mortgage lender, hawaii kai home loans, hawaii kai self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-hawaii-kai-mortgage.jpg",
+  "file": "moxie-local-hawaii-kai-mortgage-embed.html",
+  "root": "mx-loc-hkai"
+ },
+ "tpa": {
+  "name": "Tampa & St. Petersburg Mortgage",
+  "slug": "tampa-st-petersburg-mortgage",
+  "title": "Tampa & St. Petersburg Mortgage Lender: Home Loans | Moxie",
+  "desc": "Tampa Bay home loans in Tampa, St. Petersburg and Clearwater: conventional, FHA, VA, condo, self-employed and no doc loans, plus Hometown Heroes help.",
+  "kw": "tampa st. petersburg mortgage lender, tampa st. petersburg home loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-tampa-st-petersburg-mortgage.jpg",
+  "file": "moxie-local-tampa-st-petersburg-mortgage-embed.html",
+  "root": "mx-loc-tpa"
+ },
+ "orl": {
+  "name": "Orlando Mortgage",
+  "slug": "orlando-mortgage",
+  "title": "Orlando Mortgage Lender: Home Loans in Central Florida | Moxie",
+  "desc": "Orlando home loans for first-time, move-up and investor buyers: FHA, conventional, new construction, DSCR, self-employed and no doc loans.",
+  "kw": "orlando mortgage lender, orlando home loans, orlando self-employed loans, orlando jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-orlando-mortgage.jpg",
+  "file": "moxie-local-orlando-mortgage-embed.html",
+  "root": "mx-loc-orl"
+ },
+ "npl": {
+  "name": "Naples Mortgage",
+  "slug": "naples-mortgage",
+  "title": "Naples FL Mortgage Lender: Jumbo & Second Homes | Moxie",
+  "desc": "Naples home loans for second homes, retirees and luxury buyers: jumbo, condo, asset-based, self-employed and no doc loans.",
+  "kw": "naples mortgage lender, naples home loans, naples self-employed loans, naples jumbo loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-naples-mortgage.jpg",
+  "file": "moxie-local-naples-mortgage-embed.html",
+  "root": "mx-loc-npl"
+ },
+ "jax": {
+  "name": "Jacksonville Mortgage",
+  "slug": "jacksonville-mortgage",
+  "title": "Jacksonville Mortgage Lender: Northeast Florida | Moxie",
+  "desc": "Jacksonville home loans for military, first-time and beach buyers: VA, FHA, conventional, self-employed and no doc loans, plus Hometown Heroes help.",
+  "kw": "jacksonville mortgage lender, jacksonville home loans, jacksonville self-employed loans",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-jacksonville-mortgage.jpg",
+  "file": "moxie-local-jacksonville-mortgage-embed.html",
+  "root": "mx-loc-jax"
+ },
+ "doc-bmore": {
+  "name": "Doctor Loans - Baltimore",
+  "slug": "doctor-loans-baltimore",
+  "title": "Doctor Loans in Baltimore: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Baltimore for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans baltimore, physician mortgage baltimore, baltimore doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-baltimore.jpg",
+  "file": "moxie-local-doctor-loans-baltimore-embed.html",
+  "root": "mx-loc-doc-bmore"
+ },
+ "doc-beth": {
+  "name": "Doctor Loans - Bethesda",
+  "slug": "doctor-loans-bethesda",
+  "title": "Doctor Loans in Bethesda: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Bethesda for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans bethesda, physician mortgage bethesda, bethesda doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-bethesda.jpg",
+  "file": "moxie-local-doctor-loans-bethesda-embed.html",
+  "root": "mx-loc-doc-beth"
+ },
+ "doc-mia": {
+  "name": "Doctor Loans - Miami",
+  "slug": "doctor-loans-miami",
+  "title": "Doctor Loans in Miami: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Miami for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans miami, physician mortgage miami, miami doctor home loan, residents home loan miami",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-miami.jpg",
+  "file": "moxie-local-doctor-loans-miami-embed.html",
+  "root": "mx-loc-doc-mia"
+ },
+ "doc-cle": {
+  "name": "Doctor Loans - Cleveland",
+  "slug": "doctor-loans-cleveland",
+  "title": "Doctor Loans in Cleveland: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Cleveland for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans cleveland, physician mortgage cleveland, cleveland doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-cleveland.jpg",
+  "file": "moxie-local-doctor-loans-cleveland-embed.html",
+  "root": "mx-loc-doc-cle"
+ },
+ "doc-cmh": {
+  "name": "Doctor Loans - Columbus",
+  "slug": "doctor-loans-columbus",
+  "title": "Doctor Loans in Columbus: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Columbus for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans columbus, physician mortgage columbus, columbus doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-columbus.jpg",
+  "file": "moxie-local-doctor-loans-columbus-embed.html",
+  "root": "mx-loc-doc-cmh"
+ },
+ "doc-phl": {
+  "name": "Doctor Loans - Philadelphia",
+  "slug": "doctor-loans-philadelphia",
+  "title": "Doctor Loans in Philadelphia: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Philadelphia for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans philadelphia, physician mortgage philadelphia, philadelphia doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-philadelphia.jpg",
+  "file": "moxie-local-doctor-loans-philadelphia-embed.html",
+  "root": "mx-loc-doc-phl"
+ },
+ "doc-pit": {
+  "name": "Doctor Loans - Pittsburgh",
+  "slug": "doctor-loans-pittsburgh",
+  "title": "Doctor Loans in Pittsburgh: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Pittsburgh for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans pittsburgh, physician mortgage pittsburgh, pittsburgh doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-pittsburgh.jpg",
+  "file": "moxie-local-doctor-loans-pittsburgh-embed.html",
+  "root": "mx-loc-doc-pit"
+ },
+ "doc-atl": {
+  "name": "Doctor Loans - Atlanta",
+  "slug": "doctor-loans-atlanta",
+  "title": "Doctor Loans in Atlanta: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Atlanta for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans atlanta, physician mortgage atlanta, atlanta doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-atlanta.jpg",
+  "file": "moxie-local-doctor-loans-atlanta-embed.html",
+  "root": "mx-loc-doc-atl"
+ },
+ "doc-dur": {
+  "name": "Doctor Loans - Durham and Chapel Hill",
+  "slug": "doctor-loans-durham-chapel-hill",
+  "title": "Doctor Loans in Durham and Chapel Hill: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Durham and Chapel Hill for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans durham and chapel hill, physician mortgage durham and chapel hill",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-durham-chapel-hill.jpg",
+  "file": "moxie-local-doctor-loans-durham-chapel-hill-embed.html",
+  "root": "mx-loc-doc-dur"
+ },
+ "doc-hou": {
+  "name": "Doctor Loans - Houston",
+  "slug": "doctor-loans-houston",
+  "title": "Doctor Loans in Houston: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Houston for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans houston, physician mortgage houston, houston doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-houston.jpg",
+  "file": "moxie-local-doctor-loans-houston-embed.html",
+  "root": "mx-loc-doc-hou"
+ },
+ "doc-dal": {
+  "name": "Doctor Loans - Dallas",
+  "slug": "doctor-loans-dallas",
+  "title": "Doctor Loans in Dallas: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Dallas for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans dallas, physician mortgage dallas, dallas doctor home loan, residents home loan dallas",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-dallas.jpg",
+  "file": "moxie-local-doctor-loans-dallas-embed.html",
+  "root": "mx-loc-doc-dal"
+ },
+ "doc-sea": {
+  "name": "Doctor Loans - Seattle",
+  "slug": "doctor-loans-seattle",
+  "title": "Doctor Loans in Seattle: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Seattle for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans seattle, physician mortgage seattle, seattle doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-seattle.jpg",
+  "file": "moxie-local-doctor-loans-seattle-embed.html",
+  "root": "mx-loc-doc-sea"
+ },
+ "doc-rst": {
+  "name": "Doctor Loans - Rochester",
+  "slug": "doctor-loans-rochester-mn",
+  "title": "Doctor Loans in Rochester: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Rochester for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans rochester, physician mortgage rochester, rochester doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-rochester-mn.jpg",
+  "file": "moxie-local-doctor-loans-rochester-mn-embed.html",
+  "root": "mx-loc-doc-rst"
+ },
+ "doc-nhv": {
+  "name": "Doctor Loans - New Haven",
+  "slug": "doctor-loans-new-haven",
+  "title": "Doctor Loans in New Haven: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in New Haven for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans new haven, physician mortgage new haven, new haven doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-new-haven.jpg",
+  "file": "moxie-local-doctor-loans-new-haven-embed.html",
+  "root": "mx-loc-doc-nhv"
+ },
+ "doc-nbw": {
+  "name": "Doctor Loans - New Brunswick",
+  "slug": "doctor-loans-new-brunswick",
+  "title": "Doctor Loans in New Brunswick: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in New Brunswick for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans new brunswick, physician mortgage new brunswick, new brunswick doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-new-brunswick.jpg",
+  "file": "moxie-local-doctor-loans-new-brunswick-embed.html",
+  "root": "mx-loc-doc-nbw"
+ },
+ "doc-bna": {
+  "name": "Doctor Loans - Nashville",
+  "slug": "doctor-loans-nashville",
+  "title": "Doctor Loans in Nashville: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Nashville for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans nashville, physician mortgage nashville, nashville doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-nashville.jpg",
+  "file": "moxie-local-doctor-loans-nashville-embed.html",
+  "root": "mx-loc-doc-bna"
+ },
+ "doc-phx": {
+  "name": "Doctor Loans - Phoenix",
+  "slug": "doctor-loans-phoenix",
+  "title": "Doctor Loans in Phoenix: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Phoenix for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans phoenix, physician mortgage phoenix, phoenix doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-phoenix.jpg",
+  "file": "moxie-local-doctor-loans-phoenix-embed.html",
+  "root": "mx-loc-doc-phx"
+ },
+ "doc-slc": {
+  "name": "Doctor Loans - Salt Lake City",
+  "slug": "doctor-loans-salt-lake-city",
+  "title": "Doctor Loans in Salt Lake City: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Salt Lake City for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans salt lake city, physician mortgage salt lake city, salt lake city doctor home loan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-salt-lake-city.jpg",
+  "file": "moxie-local-doctor-loans-salt-lake-city-embed.html",
+  "root": "mx-loc-doc-slc"
+ },
+ "doc-den": {
+  "name": "Doctor Loans - Denver",
+  "slug": "doctor-loans-denver",
+  "title": "Doctor Loans in Denver: 0% Down, No PMI | Moxie",
+  "desc": "Doctor loans in Denver for physicians, dentists and residents: 0% down to $1.5M, no PMI, and close before your start date.",
+  "kw": "doctor loans denver, physician mortgage denver, denver doctor home loan, residents home loan denver",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-local-doctor-loans-denver.jpg",
+  "file": "moxie-local-doctor-loans-denver-embed.html",
+  "root": "mx-loc-doc-den"
+ },
+ "se-nj": {
+  "name": "Self-Employed Loans - New Jersey",
+  "slug": "self-employed-loans-new-jersey",
+  "title": "New Jersey Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  "desc": "Self-employed in New Jersey? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. No doc loans too.",
+  "kw": "new jersey self-employed mortgage, bank statement loan new jersey",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-self-employed-loans-new-jersey.jpg",
+  "file": "moxie-se-nj-embed.html",
+  "root": "mx-se-nj"
+ },
+ "se-pa": {
+  "name": "Self-Employed Loans - Pennsylvania",
+  "slug": "self-employed-loans-pennsylvania",
+  "title": "Pennsylvania Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  "desc": "Self-employed in Pennsylvania? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Philly to Pittsburgh.",
+  "kw": "pennsylvania self-employed mortgage, bank statement loan pennsylvania",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-self-employed-loans-pennsylvania.jpg",
+  "file": "moxie-se-pa-embed.html",
+  "root": "mx-se-pa"
+ },
+ "se-ga": {
+  "name": "Self-Employed Loans - Georgia",
+  "slug": "self-employed-loans-georgia",
+  "title": "Georgia Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  "desc": "Self-employed in Georgia? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Atlanta and beyond.",
+  "kw": "georgia self-employed mortgage, bank statement loan georgia, georgia mortgage without tax returns",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-self-employed-loans-georgia.jpg",
+  "file": "moxie-se-ga-embed.html",
+  "root": "mx-se-ga"
+ },
+ "se-ct": {
+  "name": "Self-Employed Loans - Connecticut",
+  "slug": "self-employed-loans-connecticut",
+  "title": "Connecticut Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  "desc": "Self-employed in Connecticut? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Greenwich to Hartford.",
+  "kw": "connecticut self-employed mortgage, bank statement loan connecticut",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-self-employed-loans-connecticut.jpg",
+  "file": "moxie-se-ct-embed.html",
+  "root": "mx-se-ct"
+ },
+ "se-mt": {
+  "name": "Self-Employed Loans - Montana",
+  "slug": "self-employed-loans-montana",
+  "title": "Montana Self-Employed Mortgage Loans: No Tax Returns | Moxie",
+  "desc": "Self-employed in Montana? Qualify for a mortgage with bank statements, 1099s, a P&L or your assets instead of tax returns. Bozeman to Whitefish.",
+  "kw": "montana self-employed mortgage, bank statement loan montana, montana mortgage without tax returns",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@6e115f0/website/og/moxie-share-self-employed-loans-montana.jpg",
+  "file": "moxie-se-mt-embed.html",
+  "root": "mx-se-mt"
+ }
+}
