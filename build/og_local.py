@@ -9,7 +9,7 @@ from se_state import S
 def esc(s): return s.replace('&nbsp;', ' ')
 def glance_card(m):
     rows = ''.join(f'<div class="li" style="font-size:20px"><span style="color:#5b6b7d;font-weight:500">{a}</span><span>{b}</span></div>' for a, b in m['glance'][:3])
-    return f'<div class="card"><small>{("At a glance · " if len(m["area"]) <= 22 else "") + esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; {"RSU and bonus income" if m.get("tech") else "Self-employed loans"}</span></div>'
+    return f'<div class="card"><small>{("At a glance · " if len(m["area"]) <= 22 else "") + esc(m["area"])}</small><div style="margin-top:10px">{rows}</div><span class="pill">&#10003; {"0% down, no PMI" if m.get("doc") else "RSU and bonus income" if m.get("tech") else "Self-employed loans"}</span></div>'
 
 PAGES = {}
 for m in M:
@@ -19,8 +19,8 @@ for m in M:
     card = '' if m['hi'] else glance_card(m)
     chip = f'<div class="chip">Call <span>{ph}</span></div>' if m['hi'] else ''
     PAGES['local-' + m['slug']] = f'''<div class="s">{bg}<img class="l" src="{LOGO}">
-  <div class="t"><h1><em>{name}</em> mortgage&nbsp;lender</h1>
-  <p>{"We count your RSUs and bonus. Jumbo, high-balance and self-employed loans too." if m.get("tech") else "Conventional, FHA, VA and jumbo loans, plus self-employed loans without tax&nbsp;returns."}</p></div>
+  <div class="t"><h1>{("<em>Doctor loans</em> " + m["h1b"]) if m.get("doc") else ("<em>" + name + "</em> mortgage&nbsp;lender")}</h1>
+  <p>{"0% down to $1.5M, no PMI, and close up to 150 days before your start&nbsp;date." if m.get("doc") else "We count your RSUs and bonus. Jumbo, high-balance and self-employed loans too." if m.get("tech") else "Conventional, FHA, VA and jumbo loans, plus self-employed loans without tax&nbsp;returns."}</p></div>
   {card}{chip}<div class="f">{FOOT}</div></div>'''
 for s in S:
     PAGES[s['slug']] = f'''<div class="s"><img class="l" src="{LOGO}">

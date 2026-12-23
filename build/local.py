@@ -371,6 +371,7 @@ exec(open('/home/claude/build/mnoh_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/ca_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/md_data.py', encoding='utf-8').read())
 exec(open('/home/claude/build/nat_data.py', encoding='utf-8').read())
+exec(open('/home/claude/build/top_data.py', encoding='utf-8').read())
 SE_OPTS = [
  ("Bank statement loans", "Qualify on 12 or 24 months of personal or business bank deposits. No tax returns needed.", "/nonqm"),
  ("1099 loans", "Paid on 1099s? Qualify on what your 1099s show, not what's left after write-offs.", "/nonqm"),
@@ -399,6 +400,12 @@ ST_HUB = {'HI': ('Hawaii', '/hawaii-mortgage'), 'AZ': ('Arizona', '/arizona-mort
 NO_NODOC = ('MD', 'MN', 'OH', 'CA', 'WA', 'DC')
 NODOC_RULES = {'TX': 'Texas', 'CO': 'Colorado'}
 SE_GUIDE = {'DC': ('/nonqm', 'Full guide: self-employed loans&nbsp;→')}
+STATE_NAME.update({'NJ': 'New Jersey', 'PA': 'Pennsylvania', 'GA': 'Georgia', 'CT': 'Connecticut', 'MT': 'Montana'})
+ST_HUB.update({'NJ': ('New Jersey', '/new-jersey-mortgage'), 'PA': ('Pennsylvania', '/pennsylvania-mortgage'), 'GA': ('Georgia', '/georgia-mortgage'),
+               'CT': ('Connecticut', '/connecticut-mortgage'), 'MT': ('Montana', '/montana-mortgage')})
+NO_NODOC = NO_NODOC + ('PA',)
+NODOC_RULES.update({'CT': 'Connecticut'})
+M += DOC_M
 TECH_CARDS = [
  ("RSUs", "Vested RSUs in a publicly traded company can count as income, usually after 12 months of history at your current employer and with at least three more years on your vesting schedule."),
  ("Bonuses", "Annual bonuses usually count once you have a two-year history with them. With a strong file, a shorter history can work."),
@@ -510,10 +517,10 @@ def build(m):
   </div>
 </section>"""
     bg = ['mx-soft', ''] if isl else ['', 'mx-soft']
-    se_lede, who = SE[page]
+    se_lede, who = SE[page] if not m.get('doc') else ('', [])
     _nd = SE_NODOC if m['st'] not in NODOC_RULES else ("No doc loans", f"No income documents. {NODOC_RULES[m['st']]} adds some state-specific rules, which we'll walk you through.", "/no-doc-loans")
     opts = SE_OPTS + [SE_CALC if m['st'] in NO_NODOC else _nd]
-    _sg = SE_GUIDE.get(m['st'], ('/self-employed-loans-' + STATE_NAME[m['st']].lower().replace(' ', '-'), f"Full guide: self-employed loans in {STATE_NAME[m['st']]}&nbsp;→"))
+    _sg = SE_GUIDE.get(m['st'], ('/self-employed-loans-' + STATE_NAME.get(m['st'], '').lower().replace(' ', '-'), f"Full guide: self-employed loans in {STATE_NAME.get(m['st'], '')}&nbsp;→"))
     se = f"""
 <section id="lc-se" class="mx-sec lc-se" aria-labelledby="lc-se-h">
   <div class="mx-wrap" style="display:block">
@@ -524,6 +531,20 @@ def build(m):
     <div class="lc-seg ss-rv">{''.join(f'<a href="{u}"><h3>{h}</h3><p>{p}</p><span>Learn more →</span></a>' for h, p, u in opts)}</div>
     <div class="mx-btns">{cta('se', 'See if you qualify')}<a class="mx-btn mx-btn-w" data-cta="se_calc" href="/self-employed-calculator">Self-employed calculator</a></div>
     <a class="lc-jump" href="{_sg[0]}">{_sg[1]}</a>
+  </div>
+</section>"""
+    if m.get('doc'):
+        d = m['doc']
+        se = f"""
+<section id="lc-doc" class="mx-sec lc-se" aria-labelledby="lc-doc-h">
+  <div class="mx-wrap" style="display:block">
+    <p class="mx-eyebrow">{d['eyebrow']}</p>
+    <h2 id="lc-doc-h" class="mx-h2">{d['h2']}</h2>
+    <p class="lc-se-lede">{d['lede']}</p>
+    <div class="lc-who"><b>{d['who_h']}</b>{''.join(f'<span data-mx-noi18n>{w}</span>' for w in d['meds'])}</div>
+    <div class="lc-seg ss-rv">{''.join(f'<a href="{u}"><h3>{h}</h3><p>{p}</p><span>Learn more →</span></a>' for h, p, u in d['cards'])}</div>
+    <div class="mx-btns">{cta('doc', 'See if you qualify')}<a class="mx-btn mx-btn-w" data-cta="doc_guide" href="/doctor-loans">Doctor loan guide</a></div>
+    <a class="lc-jump" href="/doctor-loans">{d['guide']}</a>
   </div>
 </section>"""
     tech = ''
@@ -550,10 +571,10 @@ def build(m):
   <div class="mx-wrap">
     <div>
       <p class="ss-eyebrow">{m['eyebrow']}</p>
-      <h1 id="lc-h1" class="ss-h1 lc-h1" data-es="Prestamista hipotecario en&nbsp;<span class=&quot;ss-grad&quot;>{m['es']}</span>"><span class="ss-grad">{m['h1a']}</span> {m['h1b']}</h1>
+      <h1 id="lc-h1" class="ss-h1 lc-h1" data-es="{m.get('h1es') or ('Prestamista hipotecario en&nbsp;<span class=&quot;ss-grad&quot;>' + m['es'] + '</span>')}"><span class="ss-grad">{m['h1a']}</span> {m['h1b']}</h1>
       <p class="ss-lede">{m['lede']}</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
-      {'<a class="lc-jump" href="#lc-tech" data-cta="tech_jump">Paid in RSUs? See how they count&nbsp;↓</a>' if tech else '<a class="lc-jump" href="#lc-se" data-cta="se_jump">Self-employed? Skip the tax returns&nbsp;↓</a>'}
+      {('<a class="lc-jump" href="#lc-doc" data-cta="doc_jump">' + m['doc']['jump'] + '</a>') if m.get('doc') else ('<a class="lc-jump" href="#lc-tech" data-cta="tech_jump">Paid in RSUs? See how they count&nbsp;↓</a>' if tech else '<a class="lc-jump" href="#lc-se" data-cta="se_jump">Self-employed? Skip the tax returns&nbsp;↓</a>')}
       <p class="ss-trust">{''.join(f'<span>{t}</span>' for t in m['trust'])}</p>
     </div>
     <div class="ss-stage">
@@ -605,7 +626,7 @@ def build(m):
   <div class="mx-wrap mx-two mx-two-faq">
     <div>
       <p class="mx-eyebrow">FAQs</p>
-      <h2 id="lc-faq" class="mx-h2">{m['name'][0].upper() + m['name'][1:]} mortgage&nbsp;questions</h2>
+      <h2 id="lc-faq" class="mx-h2">{m.get('faqh') or (m['name'][0].upper() + m['name'][1:] + ' mortgage&nbsp;questions')}</h2>
       <p class="mx-muted" style="margin-top:14px !important">Don't see yours? Call {call('faq', 'mx-nowrap', '')}.</p>
       <p class="lc-rev">Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Scotsman Guide Top Originator and 40 Under 40 Top Emerging Star. Updated December&nbsp;2026.</p>
     </div>

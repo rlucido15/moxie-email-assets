@@ -10,7 +10,7 @@ from local import LOC_CSS, PIN, plain, tie, DATE
 
 PAGE, ROOT, PATH = 'locations', 'mx-locations', '/locations'
 TITLE = "Where We Lend: 51 States & Territories | Moxie Mortgage"
-DESC = "Moxie Mortgage lends in 51 states and territories from our Mesa, AZ headquarters, with local loan guides for 14 states and Washington, D.C."
+DESC = "Moxie Mortgage lends in 51 states and territories from our Mesa, AZ headquarters, with local loan guides for 19 states and Washington, D.C."
 STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii",
           "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Michigan", "Minnesota",
           "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire", "New Jersey", "New Mexico", "North Carolina",
@@ -19,10 +19,11 @@ STATES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", 
 assert len(STATES) == 48
 LINKED = {"Hawaii": "/hawaii-mortgage", "Arizona": "/arizona-mortgage", "Maryland": "/maryland-mortgage", "Minnesota": "/minnesota-mortgage", "Ohio": "/ohio-mortgage", "California": "/silicon-valley-mortgage",
           "Florida": "/florida-mortgage", "Texas": "/texas-mortgage", "Washington": "/washington-mortgage", "Virginia": "/virginia-mortgage",
-          "North Carolina": "/north-carolina-mortgage", "Colorado": "/colorado-mortgage", "Tennessee": "/tennessee-mortgage", "Utah": "/utah-mortgage"}
+          "North Carolina": "/north-carolina-mortgage", "Colorado": "/colorado-mortgage", "Tennessee": "/tennessee-mortgage", "Utah": "/utah-mortgage",
+          "New Jersey": "/new-jersey-mortgage", "Pennsylvania": "/pennsylvania-mortgage", "Georgia": "/georgia-mortgage", "Connecticut": "/connecticut-mortgage", "Montana": "/montana-mortgage"}
 GROUPS = [
  ("Hawaii", "/hawaii-mortgage", "Every island, with a Hawaii loan team at 808.818.5618.",
-  [("Oahu", "/oahu-mortgage"), ("Maui", "/maui-mortgage"), ("Big Island", "/big-island-mortgage"), ("Kauai", "/kauai-mortgage"),
+  [("Oahu", "/oahu-mortgage"), ("Honolulu", "/honolulu-mortgage"), ("Kailua and Kaneohe", "/kailua-kaneohe-mortgage"), ("Hawaii Kai", "/hawaii-kai-mortgage"), ("Maui", "/maui-mortgage"), ("Big Island", "/big-island-mortgage"), ("Kauai", "/kauai-mortgage"),
    ("Self-employed loans in Hawaii", "/self-employed-loans-hawaii")]),
  ("Arizona", "/arizona-mortgage", "Our headquarters is in Mesa, so Arizona is home.",
   [("Mesa", "/mesa-az-mortgage"), ("Phoenix and Maricopa County", "/phoenix-az-mortgage"), ("Tucson and Pima County", "/tucson-az-mortgage"), ("Scottsdale and Paradise Valley", "/scottsdale-az-mortgage"),
@@ -43,8 +44,9 @@ GROUPS = [
    ("Blaine and Anoka County", "/blaine-mn-mortgage"), ("Edina and Wayzata", "/edina-wayzata-mn-mortgage"), ("Self-employed loans in Minnesota", "/self-employed-loans-minnesota")]),
  ("Ohio", "/ohio-mortgage", "From the Mahoning Valley across the state.",
   [("Youngstown and Mahoning County", "/youngstown-oh-mortgage"), ("Self-employed loans in Ohio", "/self-employed-loans-ohio")]),
- ("Florida", "/florida-mortgage", "Condos, waterfront homes and second homes in South Florida.",
+ ("Florida", "/florida-mortgage", "From South Florida to Tampa Bay, Orlando, Naples and Jacksonville.",
   [("Miami", "/miami-mortgage"), ("Fort Lauderdale", "/fort-lauderdale-mortgage"), ("Boca Raton and Palm Beach", "/boca-raton-palm-beach-mortgage"),
+   ("Tampa and St. Petersburg", "/tampa-st-petersburg-mortgage"), ("Orlando", "/orlando-mortgage"), ("Naples", "/naples-mortgage"), ("Jacksonville", "/jacksonville-mortgage"),
    ("Self-employed loans in Florida", "/self-employed-loans-florida")]),
  ("Texas", "/texas-mortgage", "From Austin tech to the Dallas suburbs and Houston.",
   [("Austin", "/austin-tx-mortgage"), ("Frisco and Plano", "/frisco-plano-tx-mortgage"), ("Houston", "/houston-tx-mortgage"),
@@ -62,6 +64,24 @@ GROUPS = [
   [("Nashville and Brentwood", "/nashville-tn-mortgage"), ("Self-employed loans in Tennessee", "/self-employed-loans-tennessee")]),
  ("Utah", "/utah-mortgage", "Salt Lake City and the Silicon Slopes.",
   [("Salt Lake City and Lehi", "/salt-lake-lehi-ut-mortgage"), ("Self-employed loans in Utah", "/self-employed-loans-utah")]),
+ ("New Jersey", "/new-jersey-mortgage", "Hudson County, Princeton and Bergen County.",
+  [("Hoboken and Jersey City", "/hoboken-jersey-city-nj-mortgage"), ("Princeton", "/princeton-nj-mortgage"), ("Bergen County", "/bergen-county-nj-mortgage"),
+   ("Self-employed loans in New Jersey", "/self-employed-loans-new-jersey")]),
+ ("Pennsylvania", "/pennsylvania-mortgage", "Philadelphia, the Main Line and Pittsburgh.",
+  [("Philadelphia", "/philadelphia-mortgage"), ("The Main Line", "/main-line-pa-mortgage"), ("Pittsburgh", "/pittsburgh-mortgage"),
+   ("Self-employed loans in Pennsylvania", "/self-employed-loans-pennsylvania")]),
+ ("Georgia", "/georgia-mortgage", "Atlanta, Buckhead and North Fulton.",
+  [("Atlanta and Buckhead", "/atlanta-mortgage"), ("Alpharetta and Milton", "/alpharetta-milton-ga-mortgage"), ("Self-employed loans in Georgia", "/self-employed-loans-georgia")]),
+ ("Connecticut", "/connecticut-mortgage", "Fairfield County to the Hartford suburbs.",
+  [("Greenwich and Stamford", "/greenwich-stamford-ct-mortgage"), ("West Hartford", "/west-hartford-ct-mortgage"), ("Self-employed loans in Connecticut", "/self-employed-loans-connecticut")]),
+ ("Montana", "/montana-mortgage", "Bozeman, Big Sky and the Flathead Valley.",
+  [("Bozeman and Big Sky", "/bozeman-big-sky-mt-mortgage"), ("Whitefish and Kalispell", "/whitefish-kalispell-mt-mortgage"), ("Self-employed loans in Montana", "/self-employed-loans-montana")]),
+ ("Doctor loans", "/doctor-loans", "0% down and no PMI near major medical centers.",
+  [("Baltimore", "/doctor-loans-baltimore"), ("Bethesda", "/doctor-loans-bethesda"), ("Philadelphia", "/doctor-loans-philadelphia"), ("Pittsburgh", "/doctor-loans-pittsburgh"),
+   ("New Brunswick", "/doctor-loans-new-brunswick"), ("New Haven", "/doctor-loans-new-haven"), ("Cleveland", "/doctor-loans-cleveland"), ("Columbus", "/doctor-loans-columbus"),
+   ("Atlanta", "/doctor-loans-atlanta"), ("Durham and Chapel Hill", "/doctor-loans-durham-chapel-hill"), ("Miami", "/doctor-loans-miami"), ("Nashville", "/doctor-loans-nashville"),
+   ("Houston", "/doctor-loans-houston"), ("Dallas", "/doctor-loans-dallas"), ("Rochester, Minnesota", "/doctor-loans-rochester-mn"), ("Denver", "/doctor-loans-denver"),
+   ("Salt Lake City", "/doctor-loans-salt-lake-city"), ("Phoenix", "/doctor-loans-phoenix"), ("Seattle", "/doctor-loans-seattle"), ("Hawaii", "/doctor-loans-hawaii")]),
 ]
 FAQS = [
  ("Where does Moxie Mortgage lend?",
@@ -69,7 +89,7 @@ FAQS = [
  ("Do I need to live near your office to work with you?",
   "<p>No. Our headquarters is in Mesa, Arizona, but most of our clients never visit an office. You can apply online, sign electronically and close with a local title or escrow company where you're buying.</p>"),
  ("Do you have local loan guides for my area?",
-  "<p>We have guides for 14 states and Washington, D.C., including <a href=\"/florida-mortgage\">Florida</a>, <a href=\"/texas-mortgage\">Texas</a>, <a href=\"/silicon-valley-mortgage\">California</a>, <a href=\"/virginia-mortgage\">Virginia</a>, <a href=\"/maryland-mortgage\">Maryland</a> and <a href=\"/hawaii-mortgage\">Hawaii</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
+  "<p>We have guides for 19 states and Washington, D.C., including <a href=\"/florida-mortgage\">Florida</a>, <a href=\"/texas-mortgage\">Texas</a>, <a href=\"/silicon-valley-mortgage\">California</a>, <a href=\"/virginia-mortgage\">Virginia</a>, <a href=\"/maryland-mortgage\">Maryland</a> and <a href=\"/hawaii-mortgage\">Hawaii</a>, with more on the way. Wherever you are, we compare loan programs across wholesale lenders for you.</p>"),
  ("Can I get a self-employed loan in my state?",
   "<p>Bank statement, 1099, P&amp;L and DSCR loans are available in most of the places we lend. No doc loans aren't available in every state, including Maryland, Washington and D.C. See <a href=\"/nonqm\">self-employed loans</a> or call 480.660.2518.</p>"),
 ]
@@ -107,7 +127,7 @@ def build():
     <div>
       <p class="ss-eyebrow">Where we lend</p>
       <h1 id="lo-h1" class="ss-h1 lc-h1" data-es="Prestamista hipotecario en <span class=&quot;ss-grad&quot;>51 estados y&nbsp;territorios</span>">Mortgage lender in <span class="ss-grad">51 states and territories</span></h1>
-      <p class="ss-lede">Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for 14 states and Washington,&nbsp;D.C.</p>
+      <p class="ss-lede">Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for 19 states and Washington,&nbsp;D.C.</p>
       <div class="mx-btns">{cta('hero', 'Get pre-approved')}{call('hero', 'mx-btn mx-btn-w')}</div>
       <p class="ss-trust"><span>48 states</span><span>Puerto Rico and U.S. territories</span><span>Self-employed loans</span></p>
     </div>

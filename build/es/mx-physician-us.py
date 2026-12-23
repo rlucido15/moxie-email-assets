@@ -638,3 +638,11 @@ T = {
   "Las condiciones corresponden a los programas de préstamos para médicos disponibles a través de Moxie a diciembre de 2026 y pueden cambiar. Los préstamos para médicos son para residencias principales de una unidad, para compras y refinanciamientos de tasa y plazo. Los precios medianos corresponden a octubre de 2026. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a la aprobación de crédito.",
 }
 R = [["^Call (\\d{3}\\.\\d{3}\\.\\d{4})$", "Llama al $1"]]
+
+T.update({"By city": "Por ciudad", "Doctor loans near major medical centers": "Préstamos para médicos cerca de los principales centros\u00a0médicos",
+ "Matching, starting a fellowship or taking an attending job? See local prices, loan limits and closing costs where doctors are moving.":
+ "¿Te asignaron una residencia, empiezas una beca o aceptas un puesto de médico de planta? Consulta precios locales, límites de préstamo y costos de cierre donde se mudan los\u00a0médicos.",
+ "Baltimore, MD": "Baltimore, MD", "Bethesda, MD": "Bethesda, MD", "Philadelphia, PA": "Filadelfia, PA", "Pittsburgh, PA": "Pittsburgh, PA", "New Brunswick, NJ": "New Brunswick, NJ",
+ "New Haven, CT": "New Haven, CT", "Cleveland, OH": "Cleveland, OH", "Columbus, OH": "Columbus, OH", "Atlanta, GA": "Atlanta, GA", "Durham and Chapel Hill, NC": "Durham y Chapel Hill, NC",
+ "Miami, FL": "Miami, FL", "Nashville, TN": "Nashville, TN", "Houston, TX": "Houston, TX", "Dallas, TX": "Dallas, TX", "Rochester, MN": "Rochester, MN", "Denver, CO": "Denver, CO",
+ "Salt Lake City, UT": "Salt Lake City, UT", "Phoenix, AZ": "Phoenix, AZ", "Seattle, WA": "Seattle, WA", "Hawaii": "Hawái"})

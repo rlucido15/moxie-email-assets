@@ -53,8 +53,8 @@ T.update({
 })
 # National expansion (Dec 21, 2026)
 T.update({
-"Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for 14 states and Washington, D.C.":
-  "Moxie Mortgage es un prestamista al por mayor con sede en Mesa, Arizona. Ayudamos a compradores y propietarios en todo el país, con guías locales para 14 estados y Washington,\u00a0D.C.",
+"Moxie Mortgage is a wholesale lender headquartered in Mesa, Arizona. We help buyers and homeowners across the country, with local guides for 19 states and Washington, D.C.":
+  "Moxie Mortgage es un prestamista al por mayor con sede en Mesa, Arizona. Ayudamos a compradores y propietarios en todo el país, con guías locales para 19 estados y Washington,\u00a0D.C.",
 "Scottsdale and Paradise Valley": "Scottsdale y Paradise Valley",
 "Silicon Valley, Orange County, San Diego and San Francisco.": "Silicon Valley, Orange County, San Diego y San Francisco.",
 "Orange County and Irvine": "Orange County e Irvine", "San Diego": "San Diego", "San Francisco": "San Francisco", "Edina and Wayzata": "Edina y Wayzata",
@@ -70,10 +70,26 @@ T.update({
 "Denver, Boulder and the Front Range.": "Denver, Boulder y el Front Range.", "Denver and Boulder": "Denver y Boulder",
 "Nashville, Brentwood and Franklin.": "Nashville, Brentwood y Franklin.", "Nashville and Brentwood": "Nashville y Brentwood",
 "Salt Lake City and the Silicon Slopes.": "Salt Lake City y Silicon Slopes.", "Salt Lake City and Lehi": "Salt Lake City y Lehi",
-"We have guides for 14 states and Washington, D.C., including": "Tenemos guías para 14 estados y Washington, D.C., entre ellos",
+"We have guides for 19 states and Washington, D.C., including": "Tenemos guías para 19 estados y Washington, D.C., entre ellos",
 "Bank statement, 1099, P&L and DSCR loans are available in most of the places we lend. No doc loans aren't available in every state, including Maryland, Washington and D.C. See":
   "Los préstamos con estados de cuenta, 1099, pérdidas y ganancias y DSCR están disponibles en la mayoría de los lugares donde prestamos. Los préstamos sin documentos no están disponibles en todos los estados, incluidos Maryland, Washington y D.C. Consulta los",
 })
-for _n, _e in [("Florida", "Florida"), ("Texas", "Texas"), ("Washington", "Washington"), ("Virginia", "Virginia"), ("North Carolina", "Carolina del Norte"),
+T.update({
+"From South Florida to Tampa Bay, Orlando, Naples and Jacksonville.": "Del sur de Florida a la bahía de Tampa, Orlando, Naples y Jacksonville.",
+"Tampa and St. Petersburg": "Tampa y St. Petersburg", "Orlando": "Orlando", "Naples": "Naples", "Jacksonville": "Jacksonville",
+"Honolulu": "Honolulu", "Kailua and Kaneohe": "Kailua y Kaneohe", "Hawaii Kai": "Hawaii Kai",
+"New Jersey": "Nueva Jersey", "Hudson County, Princeton and Bergen County.": "El condado de Hudson, Princeton y el condado de Bergen.",
+"Hoboken and Jersey City": "Hoboken y Jersey City", "Princeton": "Princeton", "Bergen County": "Condado de Bergen",
+"Pennsylvania": "Pensilvania", "Philadelphia, the Main Line and Pittsburgh.": "Filadelfia, el Main Line y Pittsburgh.",
+"Philadelphia": "Filadelfia", "The Main Line": "El Main Line", "Pittsburgh": "Pittsburgh",
+"Georgia": "Georgia", "Atlanta, Buckhead and North Fulton.": "Atlanta, Buckhead y el norte de Fulton.", "Atlanta and Buckhead": "Atlanta y Buckhead", "Alpharetta and Milton": "Alpharetta y Milton",
+"Connecticut": "Connecticut", "Fairfield County to the Hartford suburbs.": "Del condado de Fairfield a los suburbios de Hartford.", "Greenwich and Stamford": "Greenwich y Stamford", "West Hartford": "West Hartford",
+"Montana": "Montana", "Bozeman, Big Sky and the Flathead Valley.": "Bozeman, Big Sky y el valle de Flathead.", "Bozeman and Big Sky": "Bozeman y Big Sky", "Whitefish and Kalispell": "Whitefish y Kalispell",
+"Doctor loans": "Préstamos para médicos", "0% down and no PMI near major medical centers.": "0% de pago inicial y sin PMI cerca de los principales centros médicos.",
+"Baltimore": "Baltimore", "Bethesda": "Bethesda", "New Brunswick": "New Brunswick", "New Haven": "New Haven", "Cleveland": "Cleveland", "Columbus": "Columbus", "Atlanta": "Atlanta",
+"Durham and Chapel Hill": "Durham y Chapel Hill", "Nashville": "Nashville", "Dallas": "Dallas", "Rochester, Minnesota": "Rochester, Minnesota", "Denver": "Denver",
+"Salt Lake City": "Salt Lake City", "Phoenix": "Phoenix", "Hawaii": "Hawái",
+})
+for _n, _e in [("New Jersey", "Nueva Jersey"), ("Pennsylvania", "Pensilvania"), ("Georgia", "Georgia"), ("Connecticut", "Connecticut"), ("Montana", "Montana"), ("Florida", "Florida"), ("Texas", "Texas"), ("Washington", "Washington"), ("Virginia", "Virginia"), ("North Carolina", "Carolina del Norte"),
                ("Colorado", "Colorado"), ("Tennessee", "Tennessee"), ("Utah", "Utah")]:
     T[f"Self-employed loans in {_n}"] = f"Préstamos para independientes en {_e}"
