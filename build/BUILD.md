@@ -42,3 +42,8 @@ on Dec 6, 2026 (Non-Warrantable Condo card, "Learn more" links). Compare with th
 The "Check your area" card picks the visitor's state from MX.region's geo lookup (or `?state=XX`) and shows the county's
 conforming limit from `cll2027.json` (high-cost counties only; built from the 2027 tab of "Database: Conforming Loan Limits
 By County"). Rebuild that file each December. Phones switch to 808.818.5618 when the state is Hawaii. Spanish: `es/mx-physician-us.py`.
+
+## State HELOC pages (/<state>-heloc)
+`heloc_state.py` (template, first states, limits) + `heloc_states_data.py` (other states, exec'd). Limits come from the Aven At-A-Glance dated 08/04/2026:
+offered everywhere except NY, NV, MA, HI, MO; $400K cap in ID, NM, OK, SD, WY, AR, LA; Texas has its own rules. `ZHVI` holds typical home values (Nov 2026).
+/hawaii-heloc is drafted in the same file but not published. Lofty metadata: `lofty_heloc_pages.json`.

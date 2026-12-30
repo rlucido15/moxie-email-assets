@@ -1,0 +1,462 @@
+{
+ "md": {
+  "name": "HELOC - Maryland",
+  "slug": "maryland-heloc",
+  "title": "Maryland HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Maryland homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing. Keep your first mortgage. Check your offer online.",
+  "kw": "maryland heloc, fixed rate heloc maryland, home equity line of credit maryland",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-maryland-heloc.jpg",
+  "file": "moxie-heloc-md-embed.html",
+  "root": "mx-heloc-md"
+ },
+ "fl": {
+  "name": "HELOC - Florida",
+  "slug": "florida-heloc",
+  "title": "Florida HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Florida homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing. Fund a roof, pool or payoff. Check your offer online.",
+  "kw": "florida heloc, fixed rate heloc florida, home equity line of credit florida",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-florida-heloc.jpg",
+  "file": "moxie-heloc-fl-embed.html",
+  "root": "mx-heloc-fl"
+ },
+ "oh": {
+  "name": "HELOC - Ohio",
+  "slug": "ohio-heloc",
+  "title": "Ohio HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Ohio homeowners: lines from $5K, no appraisal up to $400K, $0 at closing. Update your home or pay off debt. Check your offer online.",
+  "kw": "ohio heloc, fixed rate heloc ohio, home equity line of credit ohio",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-ohio-heloc.jpg",
+  "file": "moxie-heloc-oh-embed.html",
+  "root": "mx-heloc-oh"
+ },
+ "nj": {
+  "name": "HELOC - New Jersey",
+  "slug": "new-jersey-heloc",
+  "title": "New Jersey HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for New Jersey homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer online.",
+  "kw": "new jersey heloc, fixed rate heloc new jersey, home equity line of credit new jersey",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-new-jersey-heloc.jpg",
+  "file": "moxie-heloc-nj-embed.html",
+  "root": "mx-heloc-nj"
+ },
+ "pa": {
+  "name": "HELOC - Pennsylvania",
+  "slug": "pennsylvania-heloc",
+  "title": "Pennsylvania HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Pennsylvania homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer online.",
+  "kw": "pennsylvania heloc, fixed rate heloc pennsylvania, home equity line of credit pennsylvania",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-pennsylvania-heloc.jpg",
+  "file": "moxie-heloc-pa-embed.html",
+  "root": "mx-heloc-pa"
+ },
+ "al": {
+  "name": "HELOC - Alabama",
+  "slug": "alabama-heloc",
+  "title": "Alabama HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Alabama homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "alabama heloc, fixed rate heloc alabama, home equity line of credit alabama",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-alabama-heloc.jpg",
+  "file": "moxie-heloc-al-embed.html",
+  "root": "mx-heloc-al"
+ },
+ "ak": {
+  "name": "HELOC - Alaska",
+  "slug": "alaska-heloc",
+  "title": "Alaska HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Alaska homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "alaska heloc, fixed rate heloc alaska, home equity line of credit alaska",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-alaska-heloc.jpg",
+  "file": "moxie-heloc-ak-embed.html",
+  "root": "mx-heloc-ak"
+ },
+ "az": {
+  "name": "HELOC - Arizona",
+  "slug": "arizona-heloc",
+  "title": "Arizona HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Arizona homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "arizona heloc, fixed rate heloc arizona, home equity line of credit arizona",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-arizona-heloc.jpg",
+  "file": "moxie-heloc-az-embed.html",
+  "root": "mx-heloc-az"
+ },
+ "ar": {
+  "name": "HELOC - Arkansas",
+  "slug": "arkansas-heloc",
+  "title": "Arkansas HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Arkansas homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "arkansas heloc, fixed rate heloc arkansas, home equity line of credit arkansas",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-arkansas-heloc.jpg",
+  "file": "moxie-heloc-ar-embed.html",
+  "root": "mx-heloc-ar"
+ },
+ "ca": {
+  "name": "HELOC - California",
+  "slug": "california-heloc",
+  "title": "California HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for California homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "california heloc, fixed rate heloc california, home equity line of credit california",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-california-heloc.jpg",
+  "file": "moxie-heloc-ca-embed.html",
+  "root": "mx-heloc-ca"
+ },
+ "co": {
+  "name": "HELOC - Colorado",
+  "slug": "colorado-heloc",
+  "title": "Colorado HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Colorado homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "colorado heloc, fixed rate heloc colorado, home equity line of credit colorado",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-colorado-heloc.jpg",
+  "file": "moxie-heloc-co-embed.html",
+  "root": "mx-heloc-co"
+ },
+ "ct": {
+  "name": "HELOC - Connecticut",
+  "slug": "connecticut-heloc",
+  "title": "Connecticut HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Connecticut homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "connecticut heloc, fixed rate heloc connecticut, home equity line of credit connecticut",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-connecticut-heloc.jpg",
+  "file": "moxie-heloc-ct-embed.html",
+  "root": "mx-heloc-ct"
+ },
+ "de": {
+  "name": "HELOC - Delaware",
+  "slug": "delaware-heloc",
+  "title": "Delaware HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Delaware homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "delaware heloc, fixed rate heloc delaware, home equity line of credit delaware",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-delaware-heloc.jpg",
+  "file": "moxie-heloc-de-embed.html",
+  "root": "mx-heloc-de"
+ },
+ "dc": {
+  "name": "HELOC - Washington, D.C.",
+  "slug": "washington-dc-heloc",
+  "title": "Washington, D.C. HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Washington, D.C. homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "washington, d.c. heloc, fixed rate heloc washington, d.c., home equity line of credit washington, d.c.",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-washington-dc-heloc.jpg",
+  "file": "moxie-heloc-dc-embed.html",
+  "root": "mx-heloc-dc"
+ },
+ "ga": {
+  "name": "HELOC - Georgia",
+  "slug": "georgia-heloc",
+  "title": "Georgia HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Georgia homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "georgia heloc, fixed rate heloc georgia, home equity line of credit georgia",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-georgia-heloc.jpg",
+  "file": "moxie-heloc-ga-embed.html",
+  "root": "mx-heloc-ga"
+ },
+ "id": {
+  "name": "HELOC - Idaho",
+  "slug": "idaho-heloc",
+  "title": "Idaho HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Idaho homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "idaho heloc, fixed rate heloc idaho, home equity line of credit idaho",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-idaho-heloc.jpg",
+  "file": "moxie-heloc-id-embed.html",
+  "root": "mx-heloc-id"
+ },
+ "il": {
+  "name": "HELOC - Illinois",
+  "slug": "illinois-heloc",
+  "title": "Illinois HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Illinois homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "illinois heloc, fixed rate heloc illinois, home equity line of credit illinois",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-illinois-heloc.jpg",
+  "file": "moxie-heloc-il-embed.html",
+  "root": "mx-heloc-il"
+ },
+ "in": {
+  "name": "HELOC - Indiana",
+  "slug": "indiana-heloc",
+  "title": "Indiana HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Indiana homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "indiana heloc, fixed rate heloc indiana, home equity line of credit indiana",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-indiana-heloc.jpg",
+  "file": "moxie-heloc-in-embed.html",
+  "root": "mx-heloc-in"
+ },
+ "ia": {
+  "name": "HELOC - Iowa",
+  "slug": "iowa-heloc",
+  "title": "Iowa HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Iowa homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "iowa heloc, fixed rate heloc iowa, home equity line of credit iowa",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-iowa-heloc.jpg",
+  "file": "moxie-heloc-ia-embed.html",
+  "root": "mx-heloc-ia"
+ },
+ "ks": {
+  "name": "HELOC - Kansas",
+  "slug": "kansas-heloc",
+  "title": "Kansas HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Kansas homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "kansas heloc, fixed rate heloc kansas, home equity line of credit kansas",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-kansas-heloc.jpg",
+  "file": "moxie-heloc-ks-embed.html",
+  "root": "mx-heloc-ks"
+ },
+ "ky": {
+  "name": "HELOC - Kentucky",
+  "slug": "kentucky-heloc",
+  "title": "Kentucky HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Kentucky homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "kentucky heloc, fixed rate heloc kentucky, home equity line of credit kentucky",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-kentucky-heloc.jpg",
+  "file": "moxie-heloc-ky-embed.html",
+  "root": "mx-heloc-ky"
+ },
+ "la": {
+  "name": "HELOC - Louisiana",
+  "slug": "louisiana-heloc",
+  "title": "Louisiana HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Louisiana homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "louisiana heloc, fixed rate heloc louisiana, home equity line of credit louisiana",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-louisiana-heloc.jpg",
+  "file": "moxie-heloc-la-embed.html",
+  "root": "mx-heloc-la"
+ },
+ "me": {
+  "name": "HELOC - Maine",
+  "slug": "maine-heloc",
+  "title": "Maine HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Maine homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "maine heloc, fixed rate heloc maine, home equity line of credit maine",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-maine-heloc.jpg",
+  "file": "moxie-heloc-me-embed.html",
+  "root": "mx-heloc-me"
+ },
+ "mi": {
+  "name": "HELOC - Michigan",
+  "slug": "michigan-heloc",
+  "title": "Michigan HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Michigan homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "michigan heloc, fixed rate heloc michigan, home equity line of credit michigan",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-michigan-heloc.jpg",
+  "file": "moxie-heloc-mi-embed.html",
+  "root": "mx-heloc-mi"
+ },
+ "mn": {
+  "name": "HELOC - Minnesota",
+  "slug": "minnesota-heloc",
+  "title": "Minnesota HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Minnesota homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "minnesota heloc, fixed rate heloc minnesota, home equity line of credit minnesota",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-minnesota-heloc.jpg",
+  "file": "moxie-heloc-mn-embed.html",
+  "root": "mx-heloc-mn"
+ },
+ "ms": {
+  "name": "HELOC - Mississippi",
+  "slug": "mississippi-heloc",
+  "title": "Mississippi HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Mississippi homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "mississippi heloc, fixed rate heloc mississippi, home equity line of credit mississippi",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-mississippi-heloc.jpg",
+  "file": "moxie-heloc-ms-embed.html",
+  "root": "mx-heloc-ms"
+ },
+ "mt": {
+  "name": "HELOC - Montana",
+  "slug": "montana-heloc",
+  "title": "Montana HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Montana homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "montana heloc, fixed rate heloc montana, home equity line of credit montana",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-montana-heloc.jpg",
+  "file": "moxie-heloc-mt-embed.html",
+  "root": "mx-heloc-mt"
+ },
+ "ne": {
+  "name": "HELOC - Nebraska",
+  "slug": "nebraska-heloc",
+  "title": "Nebraska HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Nebraska homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "nebraska heloc, fixed rate heloc nebraska, home equity line of credit nebraska",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-nebraska-heloc.jpg",
+  "file": "moxie-heloc-ne-embed.html",
+  "root": "mx-heloc-ne"
+ },
+ "nh": {
+  "name": "HELOC - New Hampshire",
+  "slug": "new-hampshire-heloc",
+  "title": "New Hampshire HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for New Hampshire homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "new hampshire heloc, fixed rate heloc new hampshire, home equity line of credit new hampshire",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-new-hampshire-heloc.jpg",
+  "file": "moxie-heloc-nh-embed.html",
+  "root": "mx-heloc-nh"
+ },
+ "nm": {
+  "name": "HELOC - New Mexico",
+  "slug": "new-mexico-heloc",
+  "title": "New Mexico HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for New Mexico homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "new mexico heloc, fixed rate heloc new mexico, home equity line of credit new mexico",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-new-mexico-heloc.jpg",
+  "file": "moxie-heloc-nm-embed.html",
+  "root": "mx-heloc-nm"
+ },
+ "nc": {
+  "name": "HELOC - North Carolina",
+  "slug": "north-carolina-heloc",
+  "title": "North Carolina HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for North Carolina homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "north carolina heloc, fixed rate heloc north carolina, home equity line of credit north carolina",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-north-carolina-heloc.jpg",
+  "file": "moxie-heloc-nc-embed.html",
+  "root": "mx-heloc-nc"
+ },
+ "nd": {
+  "name": "HELOC - North Dakota",
+  "slug": "north-dakota-heloc",
+  "title": "North Dakota HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for North Dakota homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "north dakota heloc, fixed rate heloc north dakota, home equity line of credit north dakota",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-north-dakota-heloc.jpg",
+  "file": "moxie-heloc-nd-embed.html",
+  "root": "mx-heloc-nd"
+ },
+ "ok": {
+  "name": "HELOC - Oklahoma",
+  "slug": "oklahoma-heloc",
+  "title": "Oklahoma HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Oklahoma homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "oklahoma heloc, fixed rate heloc oklahoma, home equity line of credit oklahoma",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-oklahoma-heloc.jpg",
+  "file": "moxie-heloc-ok-embed.html",
+  "root": "mx-heloc-ok"
+ },
+ "or": {
+  "name": "HELOC - Oregon",
+  "slug": "oregon-heloc",
+  "title": "Oregon HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Oregon homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "oregon heloc, fixed rate heloc oregon, home equity line of credit oregon",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-oregon-heloc.jpg",
+  "file": "moxie-heloc-or-embed.html",
+  "root": "mx-heloc-or"
+ },
+ "ri": {
+  "name": "HELOC - Rhode Island",
+  "slug": "rhode-island-heloc",
+  "title": "Rhode Island HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Rhode Island homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "rhode island heloc, fixed rate heloc rhode island, home equity line of credit rhode island",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-rhode-island-heloc.jpg",
+  "file": "moxie-heloc-ri-embed.html",
+  "root": "mx-heloc-ri"
+ },
+ "sc": {
+  "name": "HELOC - South Carolina",
+  "slug": "south-carolina-heloc",
+  "title": "South Carolina HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for South Carolina homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "south carolina heloc, fixed rate heloc south carolina, home equity line of credit south carolina",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-south-carolina-heloc.jpg",
+  "file": "moxie-heloc-sc-embed.html",
+  "root": "mx-heloc-sc"
+ },
+ "sd": {
+  "name": "HELOC - South Dakota",
+  "slug": "south-dakota-heloc",
+  "title": "South Dakota HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for South Dakota homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "south dakota heloc, fixed rate heloc south dakota, home equity line of credit south dakota",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-south-dakota-heloc.jpg",
+  "file": "moxie-heloc-sd-embed.html",
+  "root": "mx-heloc-sd"
+ },
+ "tn": {
+  "name": "HELOC - Tennessee",
+  "slug": "tennessee-heloc",
+  "title": "Tennessee HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Tennessee homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "tennessee heloc, fixed rate heloc tennessee, home equity line of credit tennessee",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-tennessee-heloc.jpg",
+  "file": "moxie-heloc-tn-embed.html",
+  "root": "mx-heloc-tn"
+ },
+ "tx": {
+  "name": "HELOC - Texas",
+  "slug": "texas-heloc",
+  "title": "Texas HELOC: Rules, Limits and Fixed-Rate Offers | Moxie",
+  "desc": "Texas HELOC for your primary home: fixed rate, up to 80% of your home's value, no appraisal up to $400K. See the state's rules and check your offer.",
+  "kw": "texas heloc, fixed rate heloc texas, home equity line of credit texas",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-texas-heloc.jpg",
+  "file": "moxie-heloc-tx-embed.html",
+  "root": "mx-heloc-tx"
+ },
+ "ut": {
+  "name": "HELOC - Utah",
+  "slug": "utah-heloc",
+  "title": "Utah HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Utah homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "utah heloc, fixed rate heloc utah, home equity line of credit utah",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-utah-heloc.jpg",
+  "file": "moxie-heloc-ut-embed.html",
+  "root": "mx-heloc-ut"
+ },
+ "vt": {
+  "name": "HELOC - Vermont",
+  "slug": "vermont-heloc",
+  "title": "Vermont HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Vermont homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "vermont heloc, fixed rate heloc vermont, home equity line of credit vermont",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-vermont-heloc.jpg",
+  "file": "moxie-heloc-vt-embed.html",
+  "root": "mx-heloc-vt"
+ },
+ "va": {
+  "name": "HELOC - Virginia",
+  "slug": "virginia-heloc",
+  "title": "Virginia HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Virginia homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "virginia heloc, fixed rate heloc virginia, home equity line of credit virginia",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-virginia-heloc.jpg",
+  "file": "moxie-heloc-va-embed.html",
+  "root": "mx-heloc-va"
+ },
+ "wa": {
+  "name": "HELOC - Washington",
+  "slug": "washington-heloc",
+  "title": "Washington HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Washington homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "washington heloc, fixed rate heloc washington, home equity line of credit washington",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-washington-heloc.jpg",
+  "file": "moxie-heloc-wa-embed.html",
+  "root": "mx-heloc-wa"
+ },
+ "wv": {
+  "name": "HELOC - West Virginia",
+  "slug": "west-virginia-heloc",
+  "title": "West Virginia HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for West Virginia homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "west virginia heloc, fixed rate heloc west virginia, home equity line of credit west virginia",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-west-virginia-heloc.jpg",
+  "file": "moxie-heloc-wv-embed.html",
+  "root": "mx-heloc-wv"
+ },
+ "wi": {
+  "name": "HELOC - Wisconsin",
+  "slug": "wisconsin-heloc",
+  "title": "Wisconsin HELOC: Fixed Rate, Fast Funding | Moxie",
+  "desc": "Fixed-rate HELOC for Wisconsin homeowners: $5K to $1M, no appraisal up to $400K, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "wisconsin heloc, fixed rate heloc wisconsin, home equity line of credit wisconsin",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-wisconsin-heloc.jpg",
+  "file": "moxie-heloc-wi-embed.html",
+  "root": "mx-heloc-wi"
+ },
+ "wy": {
+  "name": "HELOC - Wyoming",
+  "slug": "wyoming-heloc",
+  "title": "Wyoming HELOC: Fixed Rate, Funds in as Few as 3 Days | Moxie",
+  "desc": "Fixed-rate HELOC for Wyoming homeowners: $5K to $400K, no appraisal, $0 at closing, funds in as few as 3 days. Check your offer.",
+  "kw": "wyoming heloc, fixed rate heloc wyoming, home equity line of credit wyoming",
+  "img": "https://cdn.jsdelivr.net/gh/rlucido15/moxie-email-assets@db03d7e/website/og/moxie-share-wyoming-heloc.jpg",
+  "file": "moxie-heloc-wy-embed.html",
+  "root": "mx-heloc-wy"
+ }
+}
