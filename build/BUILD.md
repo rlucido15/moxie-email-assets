@@ -47,3 +47,5 @@ By County"). Rebuild that file each December. Phones switch to 808.818.5618 when
 `heloc_state.py` (template, first states, limits) + `heloc_states_data.py` (other states, exec'd). Limits come from the Aven At-A-Glance dated 08/04/2026:
 offered everywhere except NY, NV, MA, HI, MO; $400K cap in ID, NM, OK, SD, WY, AR, LA; Texas has its own rules. `ZHVI` holds typical home values (Nov 2026).
 /hawaii-heloc is drafted in the same file but not published. Lofty metadata: `lofty_heloc_pages.json`.
+Publishing note: publishing from an editor session that was already open resets SEO fields saved through the SEO API, so publish all pages first, then save SEO
+(`sitemapSetting: true` in /api-cms/seo/page-tab/save turns the sitemap switch on). /heloc carries `moxie-heloc-states-section.html` just above "REQUEST A TIME".
