@@ -91,5 +91,32 @@
    "r": "Enroll during account opening.</p>\n        <p><sup>3</sup> Online signing isn’t available in every state. In Texas, and anywhere else online signing isn’t allowed, you’ll sign in person instead.</p>",
    "n": 1
   }
+ ],
+ "lien": [
+  {
+   "f": "<div class=\"est-sec\">",
+   "r": "<!-- FIRST / SECOND LIEN -->\n  <div id=\"lien-options\" style=\"padding:72px 0 0\"><style>#lien-options .ln-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}\n#lien-options .ln-g.two{grid-template-columns:repeat(2,minmax(0,1fr))}\n#lien-options .ln-c{border:1px solid #DCE6EB;border-radius:18px;background:#fff;padding:22px}\n#lien-options .ln-v{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;height:124px;margin-bottom:20px;padding:12px;border-radius:12px;background:#EAF6F8}\n#lien-options .ln-b{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 14px;height:46px;border-radius:8px;background:#0E2A47;color:#fff;font-size:15px;font-weight:700;line-height:1.2}\n#lien-options .ln-b.h{background:#127C8F}\n#lien-options .ln-b.old{background:#fff;color:#4A5868;border:2px dashed #9DB2BF;text-decoration:line-through}\n#lien-options .ln-b i{font-style:normal;font-size:13px;font-weight:800;opacity:.95;white-space:nowrap}\n#lien-options .ln-k{display:block;margin:0 0 6px;font-size:14px;font-weight:700;color:#127C8F}\n#lien-options h3{margin:0;font-size:21px;line-height:1.25;font-weight:800;color:#0E2A47;text-transform:none;letter-spacing:0;text-wrap:balance}\n#lien-options .ln-c p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#4A5868;text-wrap:pretty}\n@media (max-width:860px){#lien-options .ln-g,#lien-options .ln-g.two{grid-template-columns:minmax(0,1fr)}#lien-options .ln-v{height:auto;justify-content:flex-start}}#lien-options .ln-s{margin:12px 0 0;font-size:18px;line-height:1.55;color:#4A5868}#lien-options h2.ln-h{margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.1;font-weight:800;color:#0E2A47;text-transform:none;letter-spacing:-.01em;text-wrap:balance}</style>\n  <div class=\"wrap rv\"><span class=\"ln-k\">Lien position</span><h2 class=\"ln-h\">First lien or second lien: both work</h2><p class=\"ln-s\">Still paying a mortgage, or own your home outright? You can use your equity either way.</p><div class=\"ln-g\"><div class=\"ln-c\"><div class=\"ln-v\" aria-hidden=\"true\"><div class=\"ln-b h\"><span>Your HELOC</span><i>2nd</i></div><div class=\"ln-b \"><span>Your mortgage</span><i>1st</i></div></div><span class=\"ln-k\">Second lien</span><h3>Keep your current mortgage</h3><p>The HELOC sits behind it, so your first mortgage and its rate stay as they are.</p></div><div class=\"ln-c\"><div class=\"ln-v\" aria-hidden=\"true\"><div class=\"ln-b h\"><span>Your HELOC</span><i>1st</i></div></div><span class=\"ln-k\">First lien</span><h3>Own your home outright?</h3><p>With no mortgage ahead of it, the HELOC becomes the only loan on your home.</p></div><div class=\"ln-c\"><div class=\"ln-v\" aria-hidden=\"true\"><div class=\"ln-b old\"><span>Old HELOC</span></div><div class=\"ln-b h\"><span>Your HELOC</span></div></div><span class=\"ln-k\">Replace a HELOC</span><h3>Pay off the one you have</h3><p>Use the new line to pay off an existing HELOC and move that balance to a fixed rate.</p></div></div></div></div>\n  <div class=\"est-sec\">",
+   "n": 1
+  },
+  {
+   "f": "<summary>Are there fees?",
+   "r": "<summary>Can I get a HELOC if my home is paid off?<span class=\"pm\" aria-hidden=\"true\"></span></summary>\n            <p>Yes. With no mortgage on the home, your HELOC becomes the first lien, meaning the only loan secured by it. First-lien lines over $100,000 need title insurance, which our HELOC partner Aven pays for, and proof of homeowners insurance.</p>\n          </details>\n          <details class=\"q\">\n            <summary>Are there fees?",
+   "n": 1
+  },
+  {
+   "f": "\"name\":\"Are there fees?\"",
+   "r": "\"name\":\"Can I get a HELOC if my home is paid off?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. With no mortgage on the home, your HELOC becomes the first lien, meaning the only loan secured by it. First-lien lines over $100,000 need title insurance, which our HELOC partner Aven pays for, and proof of homeowners insurance.\"}},{\"@type\":\"Question\",\"name\":\"Are there fees?\"",
+   "n": 1
+  },
+  {
+   "f": "<summary>What kinds of homes qualify?",
+   "r": "<summary>Can I replace a HELOC I already have?<span class=\"pm\" aria-hidden=\"true\"></span></summary>\n            <p>Yes. The new line can pay off your existing HELOC and take its place, with a fixed rate on that balance. You'll confirm your current loans when you apply, so have a recent statement handy.</p>\n          </details>\n          <details class=\"q\">\n            <summary>What kinds of homes qualify?",
+   "n": 1
+  },
+  {
+   "f": "\"name\":\"What kinds of homes qualify?\"",
+   "r": "\"name\":\"Can I replace a HELOC I already have?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The new line can pay off your existing HELOC and take its place, with a fixed rate on that balance. You'll confirm your current loans when you apply, so have a recent statement handy.\"}},{\"@type\":\"Question\",\"name\":\"What kinds of homes qualify?\"",
+   "n": 1
+  }
  ]
 }

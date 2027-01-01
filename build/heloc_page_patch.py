@@ -66,7 +66,17 @@ sign = [{"f": "Apply in minutes and sign online from home.</p>", "r": "Apply in 
   {"f": "Either way, you sign from home with an online notary.</p>", "r": "Either way, you sign from home with an online notary.<sup>3</sup></p>", "n": 1},
   {"f": "Enroll during account opening.</p>", "r": "Enroll during account opening.</p>\n        <p><sup>3</sup> " + SIGN3 + "</p>", "n": 1}]
 line = [{"f": "margin:12px 0 0;max-width:760px;text-wrap:pretty}", "r": "margin:12px 0 0;max-width:none;text-wrap:balance}", "n": 1}]
-json.dump({'heloc': ops, 'loc': faq, 'heloc2': sign + line, 'loc2': sign}, open('/home/claude/build/out/heloc-page-patch.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# Jan 1, 2027 (third pass): first/second lien section and two FAQs
+import lien_block as LB
+en = lambda a, b: a
+sec = ('<!-- FIRST / SECOND LIEN -->\n  <div id="lien-options" style="padding:72px 0 0"><style>' + LB.LN_CSS.strip() + '#lien-options .ln-s{margin:12px 0 0;font-size:18px;line-height:1.55;color:#4A5868}#lien-options h2.ln-h{margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.1;font-weight:800;color:#0E2A47;text-transform:none;letter-spacing:-.01em;text-wrap:balance}</style>\n'
+  + f'  <div class="wrap rv"><span class="ln-k">{LB.K[0]}</span><h2 class="ln-h">{LB.H[0]}</h2><p class="ln-s">{LB.SUB[0]}</p>{LB.cards(en)}</div></div>\n  ')
+def addq(q, before):
+    v = f'<summary>{q[0]}<span class="pm" aria-hidden="true"></span></summary>\n            <p>{q[2]}</p>\n          </details>\n          <details class="q">\n            <summary>{before}'
+    j = f'"name":"{q[0]}","acceptedAnswer":{{"@type":"Answer","text":"{q[2]}"}}}},{{"@type":"Question","name":"{before}"'
+    return [{"f": '<summary>' + before, "r": v, "n": 1}, {"f": f'"name":"{before}"', "r": j, "n": 1}]
+lien = [{"f": '<div class="est-sec">', "r": sec + '<div class="est-sec">', "n": 1}] + addq(LB.Q1, "Are there fees?") + addq(LB.Q2, "What kinds of homes qualify?")
+json.dump({'heloc': ops, 'loc': faq, 'heloc2': sign + line, 'loc2': sign, 'lien': lien}, open('/home/claude/build/out/heloc-page-patch.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 N = '\u00a0'
 ES = {SIGN3: "La firma en línea no está disponible en todos los estados. En Texas, y donde no se permita la firma en línea, firmarás en persona.",
  NEED1: "Tu licencia de conducir, tu número de Seguro Social y tu acceso a la banca en línea, que te permite vincular tu cuenta bancaria de forma segura. La mayoría termina en minutos.",
@@ -91,6 +101,8 @@ ES = {SIGN3: "La firma en línea no está disponible en todos los estados. En Te
  "toward your pre-listing updates": "para tus mejoras antes de vender", "How much could you put toward pre-listing updates?": f"¿Cuánto podrías destinar a mejoras antes de{N}vender?"}
 p = '/home/claude/build/es/heloc.json'
 d = json.load(open(p, encoding='utf-8'))
+for a, b in [LB.H, LB.SUB, LB.K, LB.M, LB.N1, LB.N2, LB.HE, LB.OLD] + [x for c in LB.CARDS3 for x in c[1:]]: ES[a] = b
+for q in (LB.Q1, LB.Q2): ES[q[0]], ES[q[2]] = q[1], q[3]
 for k in list(d['t']):
     if 'as little as' in k: d['t'][k.replace('as little as', 'as few as')] = d['t'][k]
 d['t'].update(ES)

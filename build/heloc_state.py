@@ -12,7 +12,7 @@ from phys_shared import EXTRA_CSS
 from ss_style import SS_CSS, SS_JS
 from local import LOC_CSS, PIN, TIP_IC, plain, tie
 from se_state import SE_CSS, PERSON
-import natr
+import natr, lien_block as LB
 from natr import tr
 natr.ES.clear()
 
@@ -147,6 +147,8 @@ def common_faq(m):
      QA("What loan terms can I choose?", "¿Qué plazos puedo elegir?",
         "You can choose 10, 15, 20 or 30 years. The 30-year term is available on lines over $25,000. A longer term lowers the monthly payment but usually costs more interest overall.",
         "Puedes elegir 10, 15, 20 o 30 años. El plazo de 30 años está disponible en líneas de más de $25,000. Un plazo más largo baja el pago mensual, pero normalmente cuesta más intereses en total."),
+     QA(*LB.Q1),
+     *([] if tx else [QA(*LB.Q2)]),
      QA("Can I get a HELOC if an LLC owns my property?", "¿Puedo obtener un HELOC si mi propiedad está a nombre de una LLC?",
         "Yes, through a different HELOC. The online line on this page is for homes titled to you or your revocable family trust. We have other options for investment properties and LLC owners, and availability varies by state. Call us and we'll match you with one.",
         "Sí, con otro tipo de HELOC. La línea en línea de esta página es para casas a tu nombre o al de tu fideicomiso familiar revocable. Tenemos otras opciones para propiedades de inversión y dueños de LLC, y la disponibilidad varía según el estado. Llámanos y te ayudamos a encontrar una."),
@@ -235,6 +237,7 @@ def build(m):
         glance = [(tr("Line size", "Monto de la línea"), "$5K – $400K" if cap else "$5K – $1M"), (tr("Appraisal", "Avalúo"), tr("Not required", "No se requiere") if cap else tr("None to $400K", "No hasta $400K")),
                   (tr("Cash at closing", "Efectivo al cierre"), "$0"), (tr("Funds in as few as", "Fondos en tan solo"), tr("3 days", "3 días"))]
         if tx: glance[2:] = [(tr("Total borrowed", "Deuda total"), tr("Up to 80%", "Hasta 80%")), (tr("Home type", "Tipo de casa"), tr("Primary only", "Solo principal"))]
+        glance.insert(1, (tr(*LB.K), tr("1st or 2nd", "1.º o 2.º")))
         trust = [tr("Fixed rate", "Tasa fija"), tr("No credit impact to check", "Revisar no afecta tu crédito"), tr("Apply online", "Solicita en línea") if tx else tr("Apply and sign online", "Solicita y firma en línea")]
         qh = tr(f"How does a HELOC work in {n}?", f"¿Cómo funciona un HELOC en {es}?")
         quick = tr(f"A HELOC lets {n} homeowners borrow against their equity without replacing their first mortgage. With Moxie, lines run from $5,000 to {MAXL} at a fixed rate, with no appraisal {'required' if cap else 'up to $400,000'} and funds in as few as 3 days after signing, once the 3-day rescission period ends.",
@@ -290,6 +293,10 @@ def build(m):
     <p class="hs-foot"><span>{foot}</span> <span>{src}</span></p>
   </div>
 </section>"""
+    liens = '' if hi else f"""
+<section class="mx-sec" id="lien-options" aria-labelledby="hs-ln" style="padding-top:8px"><style>{LB.LN_CSS.strip()}</style>
+  <div class="mx-wrap" style="display:block"><p class="mx-eyebrow">{tr(*LB.K)}</p><h2 id="hs-ln" class="mx-h2">{tr(*LB.H)}</h2><p class="hs-lead">{tr(*LB.SUB)}</p>{LB.cards(tr, 2 if tx else 3)}</div>
+</section>"""
     steps = ([(tr("Tell us your goal", "Cuéntanos tu meta"), tr("Share your home's rough value, what you owe and how much you need.", "Comparte el valor aproximado de tu casa, lo que debes y cuánto necesitas.")),
               (tr("We match your income", "Evaluamos tus ingresos"), tr("Use pay stubs, bank statements, a P&amp;L or your assets, whichever fits you best.", "Usa recibos de pago, estados de cuenta, un estado de pérdidas y ganancias o tus activos, lo que mejor te funcione.")),
               (tr("Close and draw", "Cierra y dispón"), tr("An underwriter reviews your file, then you close and your funds are wired to you.", "Un evaluador revisa tu expediente, luego cierras y te transferimos los fondos."))] if hi else
@@ -320,7 +327,7 @@ def build(m):
 </section>
 <section class="mx-sec" aria-labelledby="hs-quick" style="padding-top:48px;padding-bottom:48px">
   <div class="mx-wrap" style="display:block"><div class="se-quick"><h2 id="hs-quick" class="mx-h2">{qh}</h2><p class="se-speak">{quick}</p></div></div>
-</section>{calc}
+</section>{liens}{calc}
 <section class="mx-sec mx-soft" aria-labelledby="hs-use">
   <div class="mx-wrap" style="display:block"><p class="mx-eyebrow">{tr("Ways to use it", "Formas de usarlo")}</p><h2 id="hs-use" class="mx-h2">{tr("Put your equity to work", "Pon a trabajar el valor de tu casa")}</h2><div class="ss-ways ss-rv">{uses}</div></div>
 </section>

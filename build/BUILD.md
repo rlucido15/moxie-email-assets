@@ -60,3 +60,5 @@ header + newline + `moxie-heloc-<st>-embed.html`. On /heloc the header is its ow
 The /heloc and /loc blocks live in Lofty, not here. `heloc_page_patch.py` records the edits made to them (toggle, FAQ wording) and updates `es/heloc.json`.
 Toggle keys: renovation, debt, keep, sell, equity; also work as links (/heloc?angle=debt). Each pick sends `heloc_reason_select` (reason) to G-QK728GG22P.
 /loc is edited at cms.lofty.com/cmsnew/landing-page/preview?url=%2Floc&id=31981199. Guidelines: Aven At-A-Glance v1.3 (09/01/2026).
+
+`lien_block.py`: first/second lien section and FAQs, shared by the state pages (built in) and /heloc + /loc (patch key "lien").
