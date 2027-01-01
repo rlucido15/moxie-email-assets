@@ -59,9 +59,17 @@ faq = [{"f": NEED0, "r": NEED1, "n": 2}, {"f": RATE0, "r": RATE1, "n": 2}]
 ops = faq + [{"f": '<div class="hero">', "r": WHY + '<div class="hero">', "n": 1}, {"f": "var A={", "r": RENO, "n": 1},
   {"f": "eh:'How much of your equity could you put to work?'}", "r": "eh:'How much of your equity could you put to work?',s3h:'Put your equity to work',s3:'Funds arrive days after the 3&#8209;day rescission period, ready for what’s next.',fin:'Lock in a low fixed rate'}", "n": 1},
   {"from": "var q=new URLSearchParams(location.search), k=", "to": "})();", "r": JS}]
-json.dump({'heloc': ops, 'loc': faq}, open('/home/claude/build/out/heloc-page-patch.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+# Jan 1, 2027 (second pass): in-person signing footnote on /heloc and /loc; Hawaii/Missouri/Nevada line on one line (/heloc only)
+SIGN3 = "Online signing isn’t available in every state. In Texas, and anywhere else online signing isn’t allowed, you’ll sign in person instead."
+sign = [{"f": "Apply in minutes and sign online from home.</p>", "r": "Apply in minutes and sign online from home.<sup>3</sup></p>", "n": 1},
+  {"f": "Close with an online notary from your couch.</p>", "r": "Close with an online notary from your couch.<sup>3</sup></p>", "n": 1},
+  {"f": "Either way, you sign from home with an online notary.</p>", "r": "Either way, you sign from home with an online notary.<sup>3</sup></p>", "n": 1},
+  {"f": "Enroll during account opening.</p>", "r": "Enroll during account opening.</p>\n        <p><sup>3</sup> " + SIGN3 + "</p>", "n": 1}]
+line = [{"f": "margin:12px 0 0;max-width:760px;text-wrap:pretty}", "r": "margin:12px 0 0;max-width:none;text-wrap:balance}", "n": 1}]
+json.dump({'heloc': ops, 'loc': faq, 'heloc2': sign + line, 'loc2': sign}, open('/home/claude/build/out/heloc-page-patch.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 N = '\u00a0'
-ES = {NEED1: "Tu licencia de conducir, tu número de Seguro Social y tu acceso a la banca en línea, que te permite vincular tu cuenta bancaria de forma segura. La mayoría termina en minutos.",
+ES = {SIGN3: "La firma en línea no está disponible en todos los estados. En Texas, y donde no se permita la firma en línea, firmarás en persona.",
+ NEED1: "Tu licencia de conducir, tu número de Seguro Social y tu acceso a la banca en línea, que te permite vincular tu cuenta bancaria de forma segura. La mayoría termina en minutos.",
  RATE1: "Sí, excepto en las compras con tarjeta. Tu primera disposición, las disposiciones de efectivo posteriores y las transferencias de saldo tienen tasa fija, que se define cuando las tomas. Puedes elegir un plazo de 10, 15, 20 o 30 años (30 años es para líneas de más de $25,000). Las compras con la tarjeta del HELOC tienen una tasa variable basada en la tasa Prime del WSJ.",
  "What’s your HELOC for?": "¿Para qué quieres tu HELOC?", "Home renovation": "Remodelar mi casa", "Pay off debt": "Pagar deudas", "Get cash, keep my rate": "Efectivo con mi misma tasa", "Prep to sell": "Preparar la venta", "Something else": "Otra cosa",
  "Pay Off High-Interest Debt With Your Home’s Equity.": f"Paga deudas con intereses altos con el valor de tu{N}casa.",

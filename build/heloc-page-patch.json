@@ -42,5 +42,54 @@
    "r": "Yes, except on card purchases. Your first draw, later cash draws and balance transfers each get a fixed rate, set when you take them. You can choose a 10, 15, 20, or 30-year term (30 years is for lines over $25,000). Purchases made with the HELOC card have a variable rate based on the WSJ Prime Rate.",
    "n": 2
   }
+ ],
+ "heloc2": [
+  {
+   "f": "Apply in minutes and sign online from home.</p>",
+   "r": "Apply in minutes and sign online from home.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Close with an online notary from your couch.</p>",
+   "r": "Close with an online notary from your couch.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Either way, you sign from home with an online notary.</p>",
+   "r": "Either way, you sign from home with an online notary.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Enroll during account opening.</p>",
+   "r": "Enroll during account opening.</p>\n        <p><sup>3</sup> Online signing isn’t available in every state. In Texas, and anywhere else online signing isn’t allowed, you’ll sign in person instead.</p>",
+   "n": 1
+  },
+  {
+   "f": "margin:12px 0 0;max-width:760px;text-wrap:pretty}",
+   "r": "margin:12px 0 0;max-width:none;text-wrap:balance}",
+   "n": 1
+  }
+ ],
+ "loc2": [
+  {
+   "f": "Apply in minutes and sign online from home.</p>",
+   "r": "Apply in minutes and sign online from home.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Close with an online notary from your couch.</p>",
+   "r": "Close with an online notary from your couch.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Either way, you sign from home with an online notary.</p>",
+   "r": "Either way, you sign from home with an online notary.<sup>3</sup></p>",
+   "n": 1
+  },
+  {
+   "f": "Enroll during account opening.</p>",
+   "r": "Enroll during account opening.</p>\n        <p><sup>3</sup> Online signing isn’t available in every state. In Texas, and anywhere else online signing isn’t allowed, you’ll sign in person instead.</p>",
+   "n": 1
+  }
  ]
 }
