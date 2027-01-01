@@ -49,3 +49,14 @@ offered everywhere except NY, NV, MA, HI, MO; $400K cap in ID, NM, OK, SD, WY, A
 /hawaii-heloc is drafted in the same file but not published. Lofty metadata: `lofty_heloc_pages.json`.
 Publishing note: publishing from an editor session that was already open resets SEO fields saved through the SEO API, so publish all pages first, then save SEO
 (`sitemapSetting: true` in /api-cms/seo/page-tab/save turns the sitemap switch on). /heloc carries `moxie-heloc-states-section.html` just above "REQUEST A TIME".
+
+## Two headers: SITE HEADER and HELOC HEADER (Jan 1, 2027)
+`python3 header.py` writes both `moxie-header-embed.html` (all pages) and `moxie-heloc-header-embed.html` (/heloc and the 46 Aven-state HELOC pages).
+The HELOC one is derived from the same source; only the buttons differ ("Get HELOC Now" -> Aven, tracked as `heloc_apply_click`, position site_header / phone_bar).
+ANY header change must be published in both, keeping each one's own buttons. On the state pages the header and the page embed share ONE Lofty block: paste
+header + newline + `moxie-heloc-<st>-embed.html`. On /heloc the header is its own block. Hawaii (draft) keeps the SITE HEADER.
+
+## /heloc reason toggle and /loc (Jan 1, 2027)
+The /heloc and /loc blocks live in Lofty, not here. `heloc_page_patch.py` records the edits made to them (toggle, FAQ wording) and updates `es/heloc.json`.
+Toggle keys: renovation, debt, keep, sell, equity; also work as links (/heloc?angle=debt). Each pick sends `heloc_reason_select` (reason) to G-QK728GG22P.
+/loc is edited at cms.lofty.com/cmsnew/landing-page/preview?url=%2Floc&id=31981199. Guidelines: Aven At-A-Glance v1.3 (09/01/2026).

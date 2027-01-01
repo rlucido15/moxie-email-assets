@@ -21,6 +21,7 @@ WHY = f'''<!-- Reason toggle: swaps the headline, picture, estimator wording and
   .mxfh .why-b button[aria-pressed="true"]{{background:var(--navy);color:#fff}}
   .mxfh .why-b button[aria-pressed="true"] svg{{color:#7FD6E4}}
   .mxfh .why+.hero{{padding-top:44px}}
+  .mxfh .offer-top .ot-in{{padding-top:18px;padding-bottom:18px}}
   @media (max-width:1000px){{.mxfh .why-b svg{{display:none}}.mxfh .why-b button{{font-size:15px}}}}
   @media (max-width:700px){{.mxfh .why{{padding-top:24px}}.mxfh .why-q{{font-size:17px;margin-bottom:10px}}.mxfh .why-b{{grid-template-columns:repeat(2,minmax(0,1fr))}}.mxfh .why-b button{{min-height:46px;padding:6px 8px}}.mxfh .why-b button:last-child{{grid-column:1/-1}}.mxfh .why+.hero{{padding-top:28px}}}}
   @media (prefers-reduced-motion:no-preference){{.mxfh.why-in #mxfh-h1,.mxfh.why-in #mxfh-subhead,.mxfh.why-in .photo,.mxfh.why-in .debtviz,.mxfh.why-in .keepviz,.mxfh.why-in .eqviz{{animation:mxwhy .35s ease-out}}@keyframes mxwhy{{from{{opacity:0;transform:translateY(6px)}}to{{opacity:1;transform:none}}}}}}
