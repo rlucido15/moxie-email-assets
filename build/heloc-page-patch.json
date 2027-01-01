@@ -1,0 +1,46 @@
+{
+ "heloc": [
+  {
+   "f": "Just your driver’s license and your online banking login, which lets you securely link your bank account. Most people finish in minutes.",
+   "r": "Your driver’s license, your Social Security number and your online banking login, which lets you securely link your bank account. Most people finish in minutes.",
+   "n": 2
+  },
+  {
+   "f": "Yes. Your initial draw has a fixed rate, with your choice of a 10, 15, 20, or 30-year term. Any later draws are priced at the time you take them.",
+   "r": "Yes, except on card purchases. Your first draw, later cash draws and balance transfers each get a fixed rate, set when you take them. You can choose a 10, 15, 20, or 30-year term (30 years is for lines over $25,000). Purchases made with the HELOC card have a variable rate based on the WSJ Prime Rate.",
+   "n": 2
+  },
+  {
+   "f": "<div class=\"hero\">",
+   "r": "<!-- Reason toggle: swaps the headline, picture, estimator wording and closing copy (see the script under the hero) -->\n  <style>\n  .mxfh .why{padding:40px 0 0}\n  .mxfh .why-q{margin:0 0 12px;font-size:18px;font-weight:700;color:var(--navy);line-height:1.3}\n  .mxfh .why-b{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:6px;border-radius:16px;background:var(--tint)}\n  .mxfh .why-b button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin:0;padding:8px 10px;border:0;border-radius:11px;background:transparent;color:var(--navy);font:600 16px/1.2 Barlow,system-ui,sans-serif;letter-spacing:0;text-transform:none;text-align:center;cursor:pointer;transition:background .15s,color .15s}\n  .mxfh .why-b button span{text-wrap:balance}\n  .mxfh .why-b svg{flex:none;width:20px;height:20px;color:var(--teal-d)}\n  .mxfh .why-b button:hover{background:#fff}\n  .mxfh .why-b button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}\n  .mxfh .why-b button[aria-pressed=\"true\"]{background:var(--navy);color:#fff}\n  .mxfh .why-b button[aria-pressed=\"true\"] svg{color:#7FD6E4}\n  .mxfh .why+.hero{padding-top:44px}\n  @media (max-width:1000px){.mxfh .why-b svg{display:none}.mxfh .why-b button{font-size:15px}}\n  @media (max-width:700px){.mxfh .why{padding-top:24px}.mxfh .why-q{font-size:17px;margin-bottom:10px}.mxfh .why-b{grid-template-columns:repeat(2,minmax(0,1fr))}.mxfh .why-b button{min-height:46px;padding:6px 8px}.mxfh .why-b button:last-child{grid-column:1/-1}.mxfh .why+.hero{padding-top:28px}}\n  @media (prefers-reduced-motion:no-preference){.mxfh.why-in #mxfh-h1,.mxfh.why-in #mxfh-subhead,.mxfh.why-in .photo,.mxfh.why-in .debtviz,.mxfh.why-in .keepviz,.mxfh.why-in .eqviz{animation:mxwhy .35s ease-out}@keyframes mxwhy{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}\n  </style>\n  <div class=\"why\"><div class=\"wrap\"><p class=\"why-q\" id=\"mxfh-why-q\">What’s your HELOC for?</p><div class=\"why-b\" role=\"group\" aria-labelledby=\"mxfh-why-q\"><button type=\"button\" data-why=\"renovation\" aria-pressed=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"14\" height=\"5\" rx=\"1\"/><path d=\"M17 6.5h3.5v5H12v3\"/><rect x=\"10.5\" y=\"14.5\" width=\"3\" height=\"6\" rx=\"1\"/></svg><span>Home renovation</span></button><button type=\"button\" data-why=\"debt\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M3 10h18M7 15h4\"/></svg><span>Pay off debt</span></button><button type=\"button\" data-why=\"keep\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/></svg><span>Get cash, keep my rate</span></button><button type=\"button\" data-why=\"sell\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3H4v8l9 9 8-8z\"/><path d=\"M8 7.5h.01\"/></svg><span>Prep to sell</span></button><button type=\"button\" data-why=\"equity\" aria-pressed=\"false\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h.01M12 12h.01M19 12h.01\" stroke-width=\"3.2\"/></svg><span>Something else</span></button></div></div></div>\n  <div class=\"hero\">",
+   "n": 1
+  },
+  {
+   "f": "var A={",
+   "r": "var A={\n    renovation:{h:'Start Your Renovation in Days, Not&nbsp;Months.',s:'Turn your home’s equity into your project budget at a low fixed rate, with funds in as few as 3&nbsp;days, and $0 out of pocket.',e:'toward your project',eh:'How much can you put toward your project?',s3h:'Start your project',s3:'Funds arrive days after the 3&#8209;day rescission period, so your project can get started.',fin:'Lock in your project budget'},",
+   "n": 1
+  },
+  {
+   "f": "eh:'How much of your equity could you put to work?'}",
+   "r": "eh:'How much of your equity could you put to work?',s3h:'Put your equity to work',s3:'Funds arrive days after the 3&#8209;day rescission period, ready for what’s next.',fin:'Lock in a low fixed rate'}",
+   "n": 1
+  },
+  {
+   "from": "var q=new URLSearchParams(location.search), k=",
+   "to": "})();",
+   "r": "var q=new URLSearchParams(location.search), k=(q.get('angle')||q.get('utm_content')||'').toLowerCase();\n  if(!Object.prototype.hasOwnProperty.call(A,k)) k='renovation';\n  var root=document.querySelector('.mxfh'), btns=root.querySelectorAll('[data-why]');\n  function show(key){\n    var a=A[key], d=A.renovation;\n    window.mxfhAngle=key; window.mxfhEstLabel=a.e;\n    ['debt','keep','equity','sell'].forEach(function(x){ root.classList.toggle('a-'+x,x===key); });\n    btns.forEach(function(b){ b.setAttribute('aria-pressed',b.getAttribute('data-why')===key?'true':'false'); });\n    var set=function(id,v){ var el=document.getElementById(id); if(el) el.innerHTML=v; };\n    set('mxfh-h1',a.h); set('mxfh-subhead',a.s); set('mxfh-est-h',a.eh||d.eh); set('mxfh-s3h',a.s3h||d.s3h); set('mxfh-s3',a.s3||d.s3); set('mxfh-fin1',a.fin||d.fin);\n    var amt=document.getElementById('mxfh-amt'), sub=document.getElementById('mxfh-sub'); if(amt&&sub&&amt.className==='est-amt') sub.textContent=a.e;\n  }\n  window.mxfhAngle=k;\n  if(k!=='renovation'){ show(k); if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){ show(window.mxfhAngle); }); }\n  btns.forEach(function(b){ b.addEventListener('click',function(){\n    var key=b.getAttribute('data-why'); if(key===window.mxfhAngle) return;\n    show(key); root.classList.remove('why-in'); void root.offsetWidth; root.classList.add('why-in');\n    try{ var u=new URL(location.href); if(key==='renovation') u.searchParams.delete('angle'); else u.searchParams.set('angle',key); history.replaceState(history.state,'',u.href); }catch(e){}\n    try{ if(typeof window.gtag==='function') window.gtag('event','heloc_reason_select',{page:'heloc',reason:key,send_to:'G-QK728GG22P'}); }catch(e){}\n  }); });\n})();"
+  }
+ ],
+ "loc": [
+  {
+   "f": "Just your driver’s license and your online banking login, which lets you securely link your bank account. Most people finish in minutes.",
+   "r": "Your driver’s license, your Social Security number and your online banking login, which lets you securely link your bank account. Most people finish in minutes.",
+   "n": 2
+  },
+  {
+   "f": "Yes. Your initial draw has a fixed rate, with your choice of a 10, 15, 20, or 30-year term. Any later draws are priced at the time you take them.",
+   "r": "Yes, except on card purchases. Your first draw, later cash draws and balance transfers each get a fixed rate, set when you take them. You can choose a 10, 15, 20, or 30-year term (30 years is for lines over $25,000). Purchases made with the HELOC card have a variable rate based on the WSJ Prime Rate.",
+   "n": 2
+  }
+ ]
+}

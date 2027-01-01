@@ -306,3 +306,29 @@ html = f"""<!--
 out = os.path.join(HERE, 'out', 'moxie-header-embed.html')
 open(out, 'w', encoding='utf-8').write(optimize(html))
 print('header ok', os.path.getsize(out), 'bytes')
+
+# ---------------------------------------------------------------------------------------------------------------
+# HELOC HEADER: the same header with its own buttons. It is derived from the header above, so every header change
+# lands in both files; only the button text, its link and its click tracking differ. Used on /heloc and the
+# Aven-state /<state>-heloc pages.
+# ---------------------------------------------------------------------------------------------------------------
+AVEN = 'https://flow.avenfoundry.com?i=62253538-27c4-4af9-952d-a10eb6a3fe34'
+h2 = html
+def sw(a, b, n):
+    global h2
+    assert h2.count(a) == n, (h2.count(a), n, a[:80]); h2 = h2.replace(a, b)
+LABEL = '<span data-es="Obtén tu HELOC ahora">Get HELOC Now</span></a>'
+sw('MOXIE MORTGAGE · SITE HEADER (English / Español)', 'MOXIE MORTGAGE · HELOC HEADER (English / Español)\n  Same as the SITE HEADER except the buttons: "Get HELOC Now" opens the Aven application. Update both headers together.', 1)
+sw(apply_cta, f'<a href="{AVEN}" class="mxh-cta" data-heloc-cta="site_header" data-mx-nolang>' + LABEL, 2)
+sw(f'<a href="{APPLY}" class="mxh-go" data-mx-nolang><span data-es="Obtén tu aprobación">Get approved</span></a>', f'<a href="{AVEN}" class="mxh-go" data-heloc-cta="phone_bar" data-mx-nolang>' + LABEL, 1)
+i, j = h2.index('  // returning applicants: anyone'), h2.index('  // Spanish suggestion: once')
+h2 = h2[:i] + '''  // HELOC buttons: count each click in Moxie's own GA4 property as heloc_apply_click
+  document.querySelectorAll('[data-heloc-cta]').forEach(function (l) { l.addEventListener('click', function () {
+    var c = window.MX_HELOC || {};
+    if (typeof window.gtag === 'function') window.gtag('event', 'heloc_apply_click', { page: c.page || location.pathname.replace(/[/]/g, '') || 'home', state: c.state || '',
+      position: l.getAttribute('data-heloc-cta'), destination: 'aven', send_to: 'G-QK728GG22P' });
+  }); });
+''' + h2[j:]
+out2 = os.path.join(HERE, 'out', 'moxie-heloc-header-embed.html')
+open(out2, 'w', encoding='utf-8').write(optimize(h2))
+print('HELOC header ok', os.path.getsize(out2), 'bytes')

@@ -17,7 +17,7 @@ from natr import tr
 natr.ES.clear()
 
 AVEN = "https://flow.avenfoundry.com?i=62253538-27c4-4af9-952d-a10eb6a3fe34"
-DATE = "2026-12-30"
+DATE = "2027-01-01"
 L = lambda en, es: tr(en, es)
 QA = lambda q, qs, a, as_: (tr(q, qs), tr(f"<p>{a}</p>", f"<p>{as_}</p>"))
 CITY = lambda name, es, u: (tr(name, es), u)
@@ -125,6 +125,8 @@ def common_faq(m):
     fee = QA("What fees will I pay in Texas?", "¿Qué cargos pagaré en Texas?",
         "There's a 2% origination fee instead of the draw fee used in other states. Later draws have no draw fee, and there's no prepayment penalty. Your offer shows every cost before you sign.",
         "Hay un cargo de originación del 2% en lugar del cargo por disposición de otros estados. Las disposiciones posteriores no tienen cargo y no hay penalidad por pago anticipado. Tu oferta muestra cada costo antes de firmar.") if tx else None
+    card = (("If your line comes with a card, purchases made with it have a variable rate based on the WSJ Prime Rate.", "Si tu línea incluye una tarjeta, las compras que hagas con ella tienen una tasa variable basada en la tasa Prime del WSJ.") if tx else
+            ("Purchases made with the HELOC card have a variable rate based on the WSJ Prime Rate.", "Las compras con la tarjeta del HELOC tienen una tasa variable basada en la tasa Prime del WSJ."))
     need = QA("What do I need to apply for a HELOC?", "¿Qué necesito para solicitar un HELOC?",
         "To see your offer: your name, date of birth, address, household income and Social Security number, or just its last 4 digits to start. To finish, you'll verify your ID and income. You apply on a secure page from Aven, our HELOC partner, with Moxie's Robert Lucido listed as your loan officer.",
         "Para ver tu oferta: tu nombre, fecha de nacimiento, dirección, ingresos del hogar y número de Seguro Social, o solo los últimos 4 dígitos para empezar. Para terminar, verificas tu identidad e ingresos. Solicitas en una página segura de Aven, nuestro socio de HELOC, con Robert Lucido de Moxie como tu oficial de préstamos.")
@@ -140,8 +142,14 @@ def common_faq(m):
         "There's a one-time fee on your first draw, plus recording charges. Both are added to your balance, so you pay $0 out of pocket at closing. Later draws have no draw fee, and there's no prepayment penalty.",
         "Hay un cargo único en tu primera disposición, más los cargos de registro. Ambos se agregan a tu saldo, así que pagas $0 de tu bolsillo al cierre. Las disposiciones posteriores no tienen cargo y no hay penalidad por pago anticipado."),
      QA("Is the rate fixed?", "¿La tasa es fija?",
-        "Yes. The full line is drawn at closing at a fixed rate, with terms up to 30 years. As you pay it down, you can draw again for 5 years, and each new draw is priced when you take it.",
-        "Sí. La línea completa se dispone al cierre con tasa fija y plazos de hasta 30 años. A medida que la pagas, puedes volver a disponer durante 5 años, y cada nueva disposición se cotiza cuando la tomas."),
+        "Yes, except on card purchases. Your first draw, later cash draws and balance transfers each get a fixed rate, set when you take them, and you can keep drawing for 5 years as you pay the line down. " + card[0],
+        "Sí, excepto en las compras con tarjeta. Tu primera disposición, las disposiciones de efectivo posteriores y las transferencias de saldo tienen tasa fija, que se define cuando las tomas, y puedes seguir disponiendo durante 5 años a medida que pagas la línea. " + card[1]),
+     QA("What loan terms can I choose?", "¿Qué plazos puedo elegir?",
+        "You can choose 10, 15, 20 or 30 years. The 30-year term is available on lines over $25,000. A longer term lowers the monthly payment but usually costs more interest overall.",
+        "Puedes elegir 10, 15, 20 o 30 años. El plazo de 30 años está disponible en líneas de más de $25,000. Un plazo más largo baja el pago mensual, pero normalmente cuesta más intereses en total."),
+     QA("Can I get a HELOC if an LLC owns my property?", "¿Puedo obtener un HELOC si mi propiedad está a nombre de una LLC?",
+        "Yes, through a different HELOC. The online line on this page is for homes titled to you or your revocable family trust. We have other options for investment properties and LLC owners, and availability varies by state. Call us and we'll match you with one.",
+        "Sí, con otro tipo de HELOC. La línea en línea de esta página es para casas a tu nombre o al de tu fideicomiso familiar revocable. Tenemos otras opciones para propiedades de inversión y dueños de LLC, y la disponibilidad varía según el estado. Llámanos y te ayudamos a encontrar una."),
      QA("Is a HELOC better than a cash-out refinance?", "¿Es mejor un HELOC que un refinanciamiento con retiro de efectivo?",
         "Often, if your current mortgage rate is lower than today's, because a HELOC leaves that loan alone. If your rate is higher, a <a href=\"/refinance\">cash-out refinance</a> may cost less overall. We'll compare both.",
         "A menudo sí, si la tasa de tu hipoteca actual es más baja que las de hoy, porque un HELOC no toca ese préstamo. Si tu tasa es más alta, un <a href=\"/refinance\">refinanciamiento con retiro de efectivo</a> puede costar menos en total. Comparamos ambos.")]
@@ -293,8 +301,8 @@ def build(m):
               "Tu casa se usa como garantía de esta línea de crédito. Aplican límites y requisitos de crédito, ingresos y propiedad, que pueden cambiar. Esto no es un compromiso de préstamo; todos los préstamos están sujetos a aprobación de crédito.")
     lic = tr("Moxie Mortgage is a dba of NEXA Mortgage, LLC, NMLS #1660690. Equal Opportunity Lender. Serving 51 states and territories.",
              "Moxie Mortgage es un nombre comercial de NEXA Mortgage, LLC, NMLS #1660690. Prestamista con igualdad de oportunidades. Servimos en 51 estados y territorios.")
-    rev = tr("Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Scotsman Guide Top Originator and 40 Under 40 Top Emerging Star. Updated December 2026.",
-             "Revisado por Robert Lucido Jr., fundador, NMLS #2549484. Top Originator y 40 Under 40 Top Emerging Star de Scotsman Guide. Actualizado en diciembre de 2026.")
+    rev = tr("Reviewed by Robert Lucido Jr., Founder, NMLS #2549484. Scotsman Guide Top Originator and 40 Under 40 Top Emerging Star. Updated January 2027.",
+             "Revisado por Robert Lucido Jr., fundador, NMLS #2549484. Top Originator y 40 Under 40 Top Emerging Star de Scotsman Guide. Actualizado en enero de 2027.")
     h1 = tr(f"{n} HELOC:", f"HELOC en {es}:") + ' <span class="ss-grad">' + tr("keep your rate, use your&nbsp;equity", "conserva tu tasa, usa el valor de tu&nbsp;casa") + '</span>'
     body = f"""
 <style>{EXTRA_CSS.strip()}{SS_CSS.strip()}{LOC_CSS.strip()}{SE_CSS.strip()}{HS_CSS.strip()}</style>
@@ -345,7 +353,7 @@ def build(m):
     body = re.sub(r'<(h1|h2|h3)([^>]*)>(.*?)</\1>', tie, body, flags=re.S)
     script = f"""
 root.classList.add('ss-js');
-var PAGE = '{page}', ST = '{m['st']}';
+var PAGE = '{page}', ST = '{m['st']}'; window.MX_HELOC = {{ page: PAGE, state: ST }};
 root.addEventListener('click', function (e) {{
   var a = e.target.closest && e.target.closest('a'); if (!a || !root.contains(a)) return;
   if (a.hasAttribute('data-cta')) MX.track('heloc_apply_click', {{ page: PAGE, state: ST, position: a.getAttribute('data-cta'), destination: '{'moxie_application' if hi else 'aven'}' }});
