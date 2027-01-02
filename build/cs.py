@@ -42,7 +42,7 @@ CS_CSS = r"""
 .mxp .mxs-chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
 .mxs-count{color:var(--muted);font-size:15px;font-weight:600;margin-bottom:18px !important}
 .mxs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
-.mxp.mxp .mxs-grid>li{display:flex !important}
+.mxp.mxp .mxs-grid>li{display:flex !important}.mxp.mxp .mxs-grid>li[hidden]{display:none !important}
 .mxp a.mxs-card{flex:1;border:1px solid var(--line);border-radius:22px;padding:26px;color:var(--navy);display:flex;flex-direction:column;gap:12px;background:#fff;transition:transform .15s,border-color .15s}
 .mxp a.mxs-card:hover{border-color:var(--blue);transform:translateY(-2px);color:var(--navy)}
 .mxs-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
